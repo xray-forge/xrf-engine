@@ -175,6 +175,8 @@ inv_grid_height = u8
 inv_grid_width = u8
 inv_grid_x = u32
 inv_grid_y = u32
+inv_icon = ?string
+inv_icon_render = ?section
 inv_name = ?string
 inv_name_short = ?string
 inv_weight = f32
@@ -182,6 +184,41 @@ upgr_icon_height = ?u32
 upgr_icon_width = ?u32
 upgr_icon_x = ?u32
 upgr_icon_y = ?u32
+
+[$icon_render]
+; How an item's icon is drawn from a model, named by its inv_icon_render. What is left out stays as the item's sort has it.
+$strict = true
+visual = ?string
+hide_bones = ?string[]
+yaw = ?f32
+pitch = ?f32
+roll = ?f32
+field_of_view = ?f32
+margin = ?f32
+look = ?enum:neutral,warm,dark_metal
+key_angle = ?f32
+key_elevation = ?f32
+key_intensity = ?f32
+key_color = ?vector
+fill_angle = ?f32
+fill_elevation = ?f32
+fill_intensity = ?f32
+fill_color = ?vector
+rim_angle = ?f32
+rim_elevation = ?f32
+rim_intensity = ?f32
+rim_color = ?vector
+ambient_intensity = ?f32
+ambient_color = ?vector
+bounce = ?f32
+reflections = ?f32
+occlusion_radius = ?f32
+occlusion_strength = ?f32
+color_space = ?enum:gamma,linear
+display_transform = ?enum:engine,agx,pbr_neutral
+contrast = ?f32
+saturation = ?f32
+sharpness = ?f32
 
 [$item]:$spawn_object,$identity_immunities,$item_inventory_icon
 $strict = true
