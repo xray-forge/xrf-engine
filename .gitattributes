@@ -3,4 +3,4 @@
 
 # Shell entry points must remain LF so Git can execute them reliably.
 *.sh text eol=lf
-.husky/* text eol=lf
+cli/.husky/* text eol=lf
