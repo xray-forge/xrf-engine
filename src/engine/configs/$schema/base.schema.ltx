@@ -66,12 +66,12 @@ color_gray = vector
 duality_h = f32
 duality_v = f32
 gray = f32
-noise_fps = u8
+noise_fps = { type = u8, minimum = 1 }
 noise_grain = f32
 noise_intensity = f32
 time = ?f32
-time_attack = ?f32
-time_release = ?f32
+time_attack = { type = f32, minimum = 0, optional = true }
+time_release = { type = f32, minimum = 0, optional = true }
 
 [$common_ph_friction_params_on_npc_death]
 ph_after_death_velocity_factor = f32
@@ -91,10 +91,10 @@ ph_skeleton_skin_friction_start = f32
 [$alife_base]
 Health = f32
 Human = { enum = [on, off] }
-MaxSpeed = f32
-MinSpeed = f32
+MaxSpeed = { type = f32, minimum = 0 }
+MinSpeed = { type = f32, minimum = 0 }
 Scheduled = { enum = [on, off] } ; todo: Probably not used
-current_level_going_speed = ?f32
-going_speed = f32
-search_speed = f32
+current_level_going_speed = { type = f32, minimum = 0, optional = true }
+going_speed = { type = f32, minimum = 0 }
+search_speed = { type = f32, minimum = 0 }
 * = any

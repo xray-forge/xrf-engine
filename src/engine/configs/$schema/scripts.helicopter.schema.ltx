@@ -5,11 +5,11 @@ fire_point = ?string
 fire_trail = ?bool
 immortal = ?bool
 invulnerable = ?bool
-max_mgun_attack_dist = ?f32
-max_rocket_attack_dist = ?f32
+max_mgun_attack_dist = { type = f32, minimum = 0, optional = true }
+max_rocket_attack_dist = { type = f32, minimum = 0, optional = true }
 max_velocity = f32
-min_mgun_attack_dist = ?f32
-min_rocket_attack_dist = ?f32
+min_mgun_attack_dist = { type = f32, minimum = 0, optional = true }
+min_rocket_attack_dist = { type = f32, minimum = 0, optional = true }
 mute = ?bool
 path_look = ?string
 path_move = string

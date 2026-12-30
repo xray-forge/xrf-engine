@@ -1,5 +1,5 @@
 [$zone_base]
-effective_radius = f32
+effective_radius = { type = f32, minimum = 0 }
 idle_light_r1 = bool
 idle_light_shadow = bool
 idle_light_volumetric = bool
@@ -11,7 +11,7 @@ script_binding = { enum = [bind.anomaly_field, bind.campfire] }
 $def_sphere = ?f32
 accamulate_time = ?u32
 accum_sound = ?string
-actor_blowout_radius_percent = ?f32
+actor_blowout_radius_percent = { type = f32, minimum = 0, optional = true }
 attack_animation_end = ?u32
 attack_animation_start = ?u32
 attenuation = ?f32
@@ -23,7 +23,7 @@ blowout_light_time = ?u32
 blowout_once = ?bool
 blowout_particles = ?string
 blowout_particles_time = ?u32
-blowout_radius_percent = ?f32
+blowout_radius_percent = { type = f32, minimum = 0, optional = true }
 blowout_sound = ?string
 blowout_sound_time = ?u32
 blowout_time = ?u32
@@ -57,7 +57,7 @@ idle_light = { enum = [on, off], optional = true }
 idle_light_anim = ?string
 idle_light_height = ?f32
 idle_light_r1 = ?bool
-idle_light_range = ?f32
+idle_light_range = { type = f32, minimum = 0, optional = true }
 idle_light_range_delta = ?f32
 idle_particles = ?string
 idle_particles_dont_stop = ?bool
@@ -69,12 +69,12 @@ ignore_small = ?bool
 light_animation = ?string
 light_color = ?rgb
 light_height = ?f32
-light_range = ?f32
-light_time = ?f32
+light_range = { type = f32, minimum = 0, optional = true }
+light_time = { type = f32, minimum = 0, optional = true }
 max_start_power = ?f32
 min_speed_to_react = ?f32
 postprocess = ?string
-secondary_hit_power = ?f32
+secondary_hit_power = { type = f32, minimum = 0, optional = true }
 shape_edge_color = ?rgba
 shape_transp_color = ?rgba
 tearing_particles = ?string

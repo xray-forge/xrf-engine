@@ -5,9 +5,9 @@
 [$mob_home]:$scheme_common,$scheme_object_common
 aggressive = ?bool
 gulag_point = ?bool
-home_max_radius = ?f32
-home_mid_radius = ?f32
-home_min_radius = ?f32
+home_max_radius = { type = f32, minimum = 0, optional = true }
+home_mid_radius = { type = f32, minimum = 0, optional = true }
+home_min_radius = { type = f32, minimum = 0, optional = true }
 path_home = ?string
 
 [$mob_jump]:$scheme_common,$scheme_object_common

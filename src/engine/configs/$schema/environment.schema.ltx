@@ -7,11 +7,11 @@ stancia_03 = string
 
 [$thunderbolt]
 color_anim = string
-gradient_center_opacity = f32
+gradient_center_opacity = { type = f32, minimum = 0, maximum = 1 }
 gradient_center_radius = { tuple = [f32, f32] }
 gradient_center_shader = string
 gradient_center_texture = string
-gradient_top_opacity = f32
+gradient_top_opacity = { type = f32, minimum = 0, maximum = 1 }
 gradient_top_radius = { tuple = [f32, f32] }
 gradient_top_shader = string
 gradient_top_texture = string
@@ -21,27 +21,27 @@ sound = string
 [$sun]
 blend_down_time = u32
 blend_rise_time = u32
-blend_time = f32
-flare_opacity = f32[]
+blend_time = { type = f32, minimum = 0 }
+flare_opacity = { items = { type = f32, minimum = 0, maximum = 1 } }
 flare_position = f32[]
-flare_radius = f32[]
+flare_radius = { items = { type = f32, minimum = 0 } }
 flare_shader = string
 flare_textures = string
 flares = { enum = [on, off] }
 gradient = { enum = [on, off] }
-gradient_opacity = f32
-gradient_radius = f32
+gradient_opacity = { type = f32, minimum = 0, maximum = 1 }
+gradient_radius = { type = f32, minimum = 0 }
 gradient_shader = string
 gradient_texture = string
 sun = { enum = [on, off] }
 sun_ignore_color = bool
-sun_radius = f32
+sun_radius = { type = f32, minimum = 0 }
 sun_shader = string
 sun_texture = string
 
 [$sound_channel]
-max_distance = f32
-min_distance = f32
+max_distance = { type = f32, minimum = 0 }
+min_distance = { type = f32, minimum = 0 }
 period0 = u32
 period1 = u32
 period2 = u32
@@ -53,7 +53,7 @@ altitude = f32
 delta_longitude = f32
 fog_color = f32
 min_dist_factor = f32
-second_propability = f32
+second_propability = { type = f32, minimum = 0, maximum = 1 }
 sky_color = f32
 sun_color = f32
 tilt = f32
@@ -74,8 +74,8 @@ surge_state = u8 ; bool
 
 [$ambient]
 effects = ?string[]
-max_effect_period = f32
-min_effect_period = f32
+max_effect_period = { type = f32, minimum = 0 }
+min_effect_period = { type = f32, minimum = 0 }
 sound_channels = ?string[]
 
 [$fog_volume]
@@ -90,12 +90,12 @@ ApplyDensity = u8 ; bool
 ApplyImpulse = u8 ; bool
 Density = f32
 DraughtAmp = ?f32
-DraughtPeriod = ?f32
+DraughtPeriod = { type = f32, minimum = 0, optional = true }
 DraughtPhase = ?f32
 FlowDirection = vector
 FlowSpeed = f32
 Position = ?vector
-Radius = f32
+Radius = { type = f32, minimum = 0 }
 Sigma = f32
 Type = { enum = [SimpleGaussian, SimpleDraught] }
 WorldPosition = ?vector
@@ -105,13 +105,13 @@ ambient = { enum = [default, rain, night, morning, day, tuman, evening, indoor, 
 ambient_color = vector
 clouds_color = f32[]
 clouds_texture = string
-far_plane = f32
+far_plane = { type = f32, exclusive_minimum = 0 }
 fog_color = vector
 fog_density = f32
-fog_distance = f32
+fog_distance = { type = f32, minimum = 0 }
 hemisphere_color = f32[]
 rain_color = vector
-rain_density = f32
+rain_density = { type = f32, minimum = 0, maximum = 1 }
 sky_color = vector
 sky_rotation = f32
 sky_texture = string
@@ -121,8 +121,8 @@ sun_color = vector
 sun_longitude = f32
 sun_shafts_intensity = f32
 thunderbolt_collection = ?string
-thunderbolt_duration = f32
-thunderbolt_period = f32
+thunderbolt_duration = { type = f32, minimum = 0 }
+thunderbolt_period = { type = f32, minimum = 0 }
 tree_amplitude_intensity = ?f32
 water_intensity = f32
 wind_direction = f32

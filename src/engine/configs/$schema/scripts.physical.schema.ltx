@@ -24,7 +24,7 @@ tip_close = ?string
 tip_open = ?string
 
 [$ph_force]:$scheme_common
-delay = ?f32
+delay = { type = f32, minimum = 0, optional = true }
 force = f32
 point = string
 point_index = ?u32
@@ -33,7 +33,7 @@ time = f32
 [$ph_hit]:$scheme_common
 bone = string
 dir_path = string
-impulse = ?f32
+impulse = { type = f32, minimum = 0, optional = true }
 power = ?f32
 
 [$ph_idle]:$scheme_common
@@ -45,9 +45,9 @@ tips = ?string
 [$ph_minigun]:$scheme_common
 auto_fire = ?bool
 fire_angle = ?f32
-fire_range = ?f32
+fire_range = { type = f32, minimum = 0, optional = true }
 fire_repeat = ?f32
-fire_time = ?f32
+fire_time = { type = f32, minimum = 0, optional = true }
 on_target_nvis = ?string
 on_target_vis = ?string
 path_fire = ?string
@@ -63,4 +63,4 @@ track_target = ?bool
 correct_angle = ?f32
 force = f32
 joint = string
-period = f32
+period = { type = f32, minimum = 0 }

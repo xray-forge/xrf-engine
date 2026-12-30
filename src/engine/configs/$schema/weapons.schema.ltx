@@ -2,14 +2,14 @@
 tracer_shader = string
 tracer_texture = string
 fire_circle_k = f32
-tracer_width = f32
-tracer_length_max = f32
-tracer_length_min = f32
-hit_probability_max_dist = f32
+tracer_width = { type = f32, minimum = 0 }
+tracer_length_max = { type = f32, minimum = 0 }
+tracer_length_min = { type = f32, minimum = 0 }
+hit_probability_max_dist = { type = f32, minimum = 0 }
 gravity_const = f32
 air_resistance_k = f32
 time_step = u32
-min_bullet_speed = f32
+min_bullet_speed = { type = f32, minimum = 0 }
 collision_energy_min = f32
 collision_energy_max = f32
 whine_sounds = string[]
@@ -207,36 +207,36 @@ grenade_launcher_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 
 grenade_launcher_x = ?u32
 grenade_launcher_y = ?u32
 grenade_vel = ?f32
-launch_speed = ?f32
-rpm = ?u32
-rpm_empty_click = ?u32
+launch_speed = { type = f32, minimum = 0, optional = true }
+rpm = { type = u32, minimum = 1, optional = true }
+rpm_empty_click = { type = u32, minimum = 1, optional = true }
 scope_name = ?string
 scope_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 1 - permanent, 2 - attachable
 scope_x = ?i32
 scope_y = ?i32
 scopes_sect = ?string[]
-silencer_bullet_speed = ?f32
-silencer_fire_distance = ?f32
-silencer_hit_impulse = ?f32
+silencer_bullet_speed = { type = f32, exclusive_minimum = 0, optional = true }
+silencer_fire_distance = { type = f32, minimum = 0, optional = true }
+silencer_hit_impulse = { type = f32, minimum = 0, optional = true }
 silencer_hit_power = { tuple = [f32, f32, f32, f32], optional = true }
 silencer_light_color = { tuple = [f32, f32, f32], optional = true }
-silencer_light_range = ?f32
-silencer_light_time = ?f32
+silencer_light_range = { type = f32, minimum = 0, optional = true }
+silencer_light_time = { type = f32, minimum = 0, optional = true }
 silencer_light_var_color = ?f32
-silencer_light_var_range = ?f32
+silencer_light_var_range = { type = f32, minimum = 0, optional = true }
 silencer_name = ?string
 silencer_smoke_particles = { enum = [weapons\generic_shoot_00], optional = true }
 silencer_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 1 - permanent, 2 - attachable
 silencer_x = ?u32
 silencer_y = ?i32
-time_to_aim = ?f32
+time_to_aim = { type = f32, minimum = 0, optional = true }
 * = any
 
 [$default_weapon_probability]
-hit_probability_gd_master = f32
-hit_probability_gd_novice = f32
-hit_probability_gd_stalker = f32
-hit_probability_gd_veteran = f32
+hit_probability_gd_master = { type = f32, minimum = 0, maximum = 1 }
+hit_probability_gd_novice = { type = f32, minimum = 0, maximum = 1 }
+hit_probability_gd_stalker = { type = f32, minimum = 0, maximum = 1 }
+hit_probability_gd_veteran = { type = f32, minimum = 0, maximum = 1 }
 * = any
 
 [$item_weapon_params]:$default_weapon_params,$default_weapon_probability
@@ -249,14 +249,14 @@ PDM_disp_crouch_no_acc = f32
 PDM_disp_vel_factor = f32
 base_dispersioned_bullets_count = ?u32
 base_dispersioned_bullets_speed = ?f32
-bullet_speed = ?f32
+bullet_speed = { type = f32, exclusive_minimum = 0, optional = true }
 cam_dispersion = ?f32
 cam_dispersion_frac = ?f32
 cam_dispersion_inc = ?f32
-cam_max_angle = ?f32
-cam_max_angle_horz = ?f32
-cam_relax_speed = ?f32
-cam_relax_speed_ai = ?f32
+cam_max_angle = { type = f32, exclusive_minimum = 0, optional = true }
+cam_max_angle_horz = { type = f32, exclusive_minimum = 0, optional = true }
+cam_relax_speed = { type = f32, exclusive_minimum = 0, optional = true }
+cam_relax_speed_ai = { type = f32, exclusive_minimum = 0, optional = true }
 cam_return = { enum = [1, 0, on, off], optional = true } ; todo: Fix the mess
 cam_step_angle_horz = ?f32
 condition_queue_shot_dec = ?f32
@@ -267,7 +267,7 @@ disp_jump_factor = ?f32
 disp_vel_factor = ?f32
 fire_dispersion_base = ?f32
 fire_dispersion_condition_factor = ?f32
-fire_distance = ?f32
+fire_distance = { type = f32, minimum = 0, optional = true }
 fire_point = { tuple = [f32, f32, f32], optional = true }
 fire_point2 = { tuple = [f32, f32, f32], optional = true }
 first_bullet_dispertion = ?f32
@@ -275,29 +275,29 @@ first_bullet_timeout = ?u32
 first_bullet_velocity_limit = ?f32
 flame_particles = ?string
 grenade_flame_particles = ?string
-hit_impulse = ?f32
-hit_impulse_2 = ?f32
-hit_power = ?f32[]
-hit_power_2 = ?f32[]
-hit_power_critical = ?f32[]
-hit_power_critical_2 = ?f32[]
+hit_impulse = { type = f32, minimum = 0, optional = true }
+hit_impulse_2 = { type = f32, minimum = 0, optional = true }
+hit_power = { items = { type = f32, minimum = 0 }, optional = true }
+hit_power_2 = { items = { type = f32, minimum = 0 }, optional = true }
+hit_power_critical = { items = { type = f32, minimum = 0 }, optional = true }
+hit_power_critical_2 = { items = { type = f32, minimum = 0 }, optional = true }
 hit_type = { enum = [fire_wound, wound, explosion], optional = true }
 hit_type_2 = { enum = [fire_wound, wound, wound_2], optional = true }
 holder_fov_modifier = ?f32
-holder_range_modifier = ?f32
+holder_range_modifier = { type = f32, minimum = 0, optional = true }
 k_hit_critical = ?f32
 light_color = { tuple = [f32, f32, f32], optional = true }
 light_disabled = ?bool
-light_range = ?f32
-light_time = ?f32
+light_range = { type = f32, minimum = 0, optional = true }
+light_time = { type = f32, minimum = 0, optional = true }
 light_var_color = ?f32
-light_var_range = ?f32
+light_var_range = { type = f32, minimum = 0, optional = true }
 max_zoom_factor = ?f32
-misfire_end_condition = ?f32
-misfire_end_prob = ?f32
-misfire_probability = ?f32
-misfire_start_condition = ?f32
-misfire_start_prob = ?f32
+misfire_end_condition = { type = f32, minimum = 0, maximum = 1, optional = true }
+misfire_end_prob = { type = f32, minimum = 0, maximum = 1, optional = true }
+misfire_probability = { type = f32, minimum = 0, maximum = 1, optional = true }
+misfire_start_condition = { type = f32, minimum = 0, maximum = 1, optional = true }
+misfire_start_prob = { type = f32, minimum = 0, maximum = 1, optional = true }
 reload_dof = { tuple = [f32, f32, f32, f32], optional = true }
 scope_texture = ?string
 scope_zoom_factor = ?f32
@@ -310,14 +310,14 @@ strap_orientation = ?vector
 strap_position = ?vector
 use_aim_bullet = bool
 use_first_bullet = ?bool
-vis_frame_speed = ?f32
+vis_frame_speed = { type = f32, minimum = 0, optional = true }
 zoom_cam_dispersion = ?f32
 zoom_cam_dispersion_frac = ?f32
 zoom_cam_dispersion_inc = ?f32
-zoom_cam_max_angle = ?f32
-zoom_cam_max_angle_horz = ?f32
-zoom_cam_relax_speed = ?f32
-zoom_cam_relax_speed_ai = ?f32
+zoom_cam_max_angle = { type = f32, exclusive_minimum = 0, optional = true }
+zoom_cam_max_angle_horz = { type = f32, exclusive_minimum = 0, optional = true }
+zoom_cam_relax_speed = { type = f32, exclusive_minimum = 0, optional = true }
+zoom_cam_relax_speed_ai = { type = f32, exclusive_minimum = 0, optional = true }
 zoom_cam_return = ?u8 ; bool
 zoom_cam_step_angle_horz = ?f32
 zoom_dof = ?vector
@@ -340,7 +340,7 @@ ef_main_weapon_type = ?u8
 ef_weapon_type = u8
 explode_duration = ?u32
 fire_modes = { items = { enum = [-1, 1, 2, 3] }, optional = true }
-fragment_speed = ?f32
+fragment_speed = { type = f32, minimum = 0, optional = true }
 hand_dependence = ?u8 ; bool
 installed_upgrades = ?section[]
 kill_msg_height = ?u32
@@ -352,11 +352,11 @@ lens_texture_h = ?u32
 lens_texture_w = ?u32
 lens_texture_x = ?u32
 lens_texture_y = ?u32
-max_radius = ?f32
-min_radius = ?f32
+max_radius = { type = f32, minimum = 0, optional = true }
+min_radius = { type = f32, minimum = 0, optional = true }
 no_repair = ?bool
 orientation = ?vector
-ph_mass = ?f32
+ph_mass = { type = f32, exclusive_minimum = 0, optional = true }
 position = ?vector
 preffered_fire_mode = { enum = [1], optional = true }
 rocket_class = ?section
@@ -382,10 +382,10 @@ vision_present = bool
 installed_upgrades = ?section[]
 normal = ?vector
 orientation = vector
-spash1_dist = f32
-spash1_radius = f32
-spash2_dist = f32
-spash2_radius = f32
+spash1_dist = { type = f32, minimum = 0 }
+spash1_radius = { type = f32, minimum = 0 }
+spash2_dist = { type = f32, minimum = 0 }
+spash2_radius = { type = f32, minimum = 0 }
 splash1_direction = vector
 splash1_hits_count = u32
 splash1_pervictim_hcount = u32
@@ -393,14 +393,14 @@ splash2_direction = vector
 splash2_hits_count = u32
 splash_hit_divide_factor = f32
 upgrades = ?string[]
-wm_size = f32
+wm_size = { type = f32, exclusive_minimum = 0 }
 
 [$item_weapon_throwable]:$item_weapon
-destroy_time = f32
-force_const = f32
-force_grow_speed = f32
-force_max = f32
-force_min = f32
+destroy_time = { type = f32, minimum = 0 }
+force_const = { type = f32, minimum = 0 }
+force_grow_speed = { type = f32, minimum = 0 }
+force_max = { type = f32, minimum = 0 }
+force_min = { type = f32, minimum = 0 }
 installed_upgrades = ?section[]
 third_person_throw_point_offset = vector
 throw_dir = ?vector
@@ -414,18 +414,18 @@ PDM_disp_crouch = ?f32
 PDM_disp_crouch_no_acc = ?f32
 PDM_disp_vel_factor = ?f32
 angle_offset = ?vector
-blast = f32
-blast_impulse = f32
-blast_r = f32
+blast = { type = f32, minimum = 0 }
+blast_impulse = { type = f32, minimum = 0 }
+blast_r = { type = f32, minimum = 0 }
 bone_name = ?string
-detonation_threshold_hit = f32
+detonation_threshold_hit = { type = f32, minimum = 0 }
 explode_duration = ?u32
 explode_particles = string
-frag_hit = f32
-frag_hit_impulse = f32
-fragment_speed = f32
-frags = f32
-frags_r = f32
+frag_hit = { type = f32, minimum = 0 }
+frag_hit_impulse = { type = f32, minimum = 0 }
+fragment_speed = { type = f32, minimum = 0 }
+frags = { type = f32, minimum = 0 }
+frags_r = { type = f32, minimum = 0 }
 grenade_remove_time = u32
 hit_type_blast = { enum = [explosion, strike] }
 hit_type_frag = { enum = [fire_wound] }
@@ -433,37 +433,37 @@ position_offset = ?vector
 snd_checkout = string
 up_throw_factor = f32
 wallmark_section = section
-wm_size = f32
+wm_size = { type = f32, exclusive_minimum = 0 }
 
 [$weapon_mounted]:$spawn_object
 ammo_class = section
-bullet_speed = f32
+bullet_speed = { type = f32, exclusive_minimum = 0 }
 cam_dispersion = f32
-cam_max_angle = f32
-cam_max_angle_horz = f32
-cam_relax_speed = f32
+cam_max_angle = { type = f32, exclusive_minimum = 0 }
+cam_max_angle_horz = { type = f32, exclusive_minimum = 0 }
+cam_relax_speed = { type = f32, exclusive_minimum = 0 }
 cam_step_angle_horz = f32
 class = string
 condition_queue_shot_dec = f32
 condition_shot_dec = f32
 fire_dispersion_base = f32
 fire_dispersion_condition_factor = f32
-fire_distance = f32
+fire_distance = { type = f32, minimum = 0 }
 flame_particles = string
-hit_impulse = f32
-hit_power = f32
+hit_impulse = { type = f32, minimum = 0 }
+hit_power = { type = f32, minimum = 0 }
 hit_type = { enum = [fire_wound] }
 light_color = vector
-light_range = f32
-light_time = f32
+light_range = { type = f32, minimum = 0 }
+light_time = { type = f32, minimum = 0 }
 light_var_color = f32
-light_var_range = f32
-misfire_end_condition = f32
-misfire_end_prob = f32
-misfire_probability = f32
-misfire_start_condition = f32
-misfire_start_prob = f32
-rpm = f32
+light_var_range = { type = f32, minimum = 0 }
+misfire_end_condition = { type = f32, minimum = 0, maximum = 1 }
+misfire_end_prob = { type = f32, minimum = 0, maximum = 1 }
+misfire_probability = { type = f32, minimum = 0, maximum = 1 }
+misfire_start_condition = { type = f32, minimum = 0, maximum = 1 }
+misfire_start_prob = { type = f32, minimum = 0, maximum = 1 }
+rpm = { type = f32, exclusive_minimum = 0 }
 shell_particles = string
 shell_point = vector
 smoke_particles = { enum = [weapons\generic_shoot_00, weapons\generic_weapon07] }
@@ -472,30 +472,30 @@ visual = string
 
 [$stationary_mgun]:$spawn_object,$identity_immunities,$default_weapon_params,$default_weapon_probability
 ammo_class = section
-bullet_speed = f32
-cam_max_angle = f32
-cam_relax_speed = f32
+bullet_speed = { type = f32, exclusive_minimum = 0 }
+cam_max_angle = { type = f32, exclusive_minimum = 0 }
+cam_relax_speed = { type = f32, exclusive_minimum = 0 }
 class = string
 fire_dispersion_base = f32
 fire_dispersion_null = f32
-fire_distance = f32
+fire_distance = { type = f32, minimum = 0 }
 flame_particles = string
-hit_impulse = f32
-hit_power = f32
+hit_impulse = { type = f32, minimum = 0 }
+hit_power = { type = f32, minimum = 0 }
 inv_name = string
 inv_name_short = string
 light_color = { tuple = [f32, f32, f32] }
-light_range = f32
-light_time = f32
+light_range = { type = f32, minimum = 0 }
+light_time = { type = f32, minimum = 0 }
 light_var_color = f32
-light_var_range = f32
-rpm = f32
+light_var_range = { type = f32, minimum = 0 }
+rpm = { type = f32, exclusive_minimum = 0 }
 shell_particles = string
 shell_point = { tuple = [f32, f32, f32] }
 smoke_particles = { enum = [weapons\generic_shoot_00, weapons\generic_weapon07] }
 snd_shoot = string
-tracer_start_length = f32
+tracer_start_length = { type = f32, minimum = 0 }
 tracer_trail_scale = f32
-tracer_width = f32
+tracer_width = { type = f32, minimum = 0 }
 use_aim_bullet = bool
 visual = string

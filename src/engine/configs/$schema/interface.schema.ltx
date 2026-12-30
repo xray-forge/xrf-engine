@@ -7,8 +7,8 @@ font_game = string
 font_small = string
 
 [$inventory]
-take_dist = f32
-max_weight = f32
+take_dist = { type = f32, minimum = 0 }
+max_weight = { type = f32, minimum = 0 }
 max_ruck = u32
 max_belt = u32
 icon_cell_size = ?u32

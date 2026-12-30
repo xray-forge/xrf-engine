@@ -165,13 +165,13 @@ control_inertion_factor = f32
 default_to_ruck = bool
 description = string
 frag_hit_critical = u8
-hit_power_critical = f32[]
+hit_power_critical = { items = { type = f32, minimum = 0 } }
 k_hit_critical = u32
 slot = { enum = [-1, 0, 1, 2, 3, 4, 5] }
 sprint_allowed = bool
 use_aim_bullet = bool
 use_first_bullet = bool
-zoom_rotate_time = f32
+zoom_rotate_time = { type = f32, minimum = 0 }
 * = any
 
 [$item_inventory_icon]
@@ -185,7 +185,7 @@ inv_icon = ?string
 inv_icon_render = { any_of = [section, { enum = [none] }], optional = true }
 inv_name = ?string
 inv_name_short = ?string
-inv_weight = f32
+inv_weight = { type = f32, minimum = 0 }
 upgr_icon_height = ?u32
 upgr_icon_width = ?u32
 upgr_icon_x = ?u32
@@ -241,7 +241,7 @@ quest_item = ?bool
 
 [$item_scope]:$item
 holder_fov_modifier = f32
-holder_range_modifier = f32
+holder_range_modifier = { type = f32, minimum = 0 }
 scope_alive_detector = ?string
 scope_dynamic_zoom = { enum = [on, off], optional = true }
 scope_nightvision = ?string
@@ -284,19 +284,19 @@ explosive = bool
 
 [$ammo]:$default_weapon_params,$item
 allow_ricochet = ?bool ; true by default
-box_size = u8
+box_size = { type = u8, minimum = 1 }
 buck_shot = u8 ; bool
 can_be_unlimited = ?bool
 explosive = { enum = [on, off, true, false] } ; todo: Fix chaos to be valid
 fake_grenade_name = ?section
 impair = f32
 k_air_resistance = ?f32
-k_ap = f32
-k_disp = f32
-k_dist = f32
-k_hit = f32
-k_impulse = f32
-k_pierce = f32
+k_ap = { type = f32, minimum = 0 }
+k_disp = { type = f32, minimum = 0 }
+k_dist = { type = f32, minimum = 0 }
+k_hit = { type = f32, minimum = 0 }
+k_impulse = { type = f32, minimum = 0 }
+k_pierce = { type = f32, minimum = 0 }
 kill_msg_height = ?u32
 kill_msg_width = ?u32
 kill_msg_x = ?u32
@@ -305,39 +305,39 @@ magnetic_beam_shot = ?bool ; true by default
 tracer = { enum = [on, off], optional = true }
 tracer_color_ID = ?u8
 wallmark_section = ?section
-wm_size = f32
+wm_size = { type = f32, exclusive_minimum = 0 }
 
 [$fake_missile]:$default_weapon_params,$item
-blast = f32
-blast_impulse = f32
-blast_r = f32
+blast = { type = f32, minimum = 0 }
+blast_impulse = { type = f32, minimum = 0 }
+blast_r = { type = f32, minimum = 0 }
 engine_present = bool
 explode_duration = u32
 explode_particles = string
 force_explode_time = u32
-frag_hit = f32
-frag_hit_impulse = f32
-fragment_speed = f32
-frags = f32
-frags_r = f32
+frag_hit = { type = f32, minimum = 0 }
+frag_hit_impulse = { type = f32, minimum = 0 }
+fragment_speed = { type = f32, minimum = 0 }
+frags = { type = f32, minimum = 0 }
+frags_r = { type = f32, minimum = 0 }
 hit_type_blast = string
 hit_type_frag = string
-jump_height = f32
+jump_height = { type = f32, minimum = 0 }
 kill_msg_height = ?u32
 kill_msg_width = ?u32
 kill_msg_x = ?u32
 kill_msg_y = ?u32
 light_color = ?f32[]
-light_range = f32
-light_time = f32
+light_range = { type = f32, minimum = 0 }
+light_time = { type = f32, minimum = 0 }
 lights_enabled = bool
-ph_mass = f32
+ph_mass = { type = f32, exclusive_minimum = 0 }
 snd_explode = string
 trail_light_color = ?f32[]
-trail_light_range = ?f32
+trail_light_range = { type = f32, minimum = 0, optional = true }
 up_throw_factor = f32
 wallmark_section = section
-wm_size = f32
+wm_size = { type = f32, exclusive_minimum = 0 }
 
 [$artefact_spawn_zones]
 * = { tuple = [string, f32, f32] }
@@ -403,14 +403,14 @@ particles_bone = string
 [$item_artefact]:$item,$artefact_base,$artefact_params
 artefact_activation_seq = ?section
 hit_absorbation_sect = section
-impulse_threshold = ?f32
-jump_height = ?f32
+impulse_threshold = { type = f32, minimum = 0, optional = true }
+jump_height = { type = f32, minimum = 0, optional = true }
 lights_enabled = bool
 particles = ?string
-radius = ?f32
-strike_impulse = ?f32
+radius = { type = f32, minimum = 0, optional = true }
+strike_impulse = { type = f32, minimum = 0, optional = true }
 trail_light_color = { tuple = [f32, f32, f32] }
-trail_light_range = f32
+trail_light_range = { type = f32, minimum = 0 }
 
 [$vodka_hud]:$identity_immunities,$hud_base
 anim_eat = string
@@ -442,7 +442,7 @@ boost_shock_immunity = f32
 boost_strike_immunity = f32
 boost_telepat_immunity = f32
 boost_telepat_protection = f32
-boost_time = f32
+boost_time = { type = f32, minimum = 0 }
 boost_wound_immunity = f32
 eat_alcohol = f32
 eat_health = f32
@@ -451,7 +451,7 @@ eat_portions_num = u32
 eat_power = f32
 eat_radiation = f32
 eat_satiety = f32
-wounds_heal_perc = f32
+wounds_heal_perc = { type = f32, minimum = 0, maximum = 1 }
 
 [$item_booster]:$booster
 angle_offset = ?vector
@@ -462,31 +462,31 @@ position_offset = ?vector
 use_sound = string
 
 [$action_fuse]
-condition_to_explode = f32
+condition_to_explode = { type = f32, minimum = 0, maximum = 1 }
 set_timer_particles = string
-time_to_explode = f32
+time_to_explode = { type = f32, minimum = 0 }
 * = any
 
 [$item_explosive]:$item,$action_fuse,$default_weapon_params
-blast = f32
-blast_impulse = f32
-blast_r = f32
+blast = { type = f32, minimum = 0 }
+blast_impulse = { type = f32, minimum = 0 }
+blast_r = { type = f32, minimum = 0 }
 explode_duration = u32
 explode_particles = string
-frag_hit = f32
-frag_hit_impulse = f32
-fragment_speed = f32
+frag_hit = { type = f32, minimum = 0 }
+frag_hit_impulse = { type = f32, minimum = 0 }
+fragment_speed = { type = f32, minimum = 0 }
 frags = u32
 frags_r = u32
 hit_type_blast = { enum = [explosion, chemical_burn] }
 hit_type_frag = { enum = [fire_wound, light_burn, chemical_burn] }
 light_color = { tuple = [f32, f32, f32] }
-light_range = f32
-light_time = f32
+light_range = { type = f32, minimum = 0 }
+light_time = { type = f32, minimum = 0 }
 snd_explode = string
 up_throw_factor = f32
 wallmark_section = section
-wm_size = f32
+wm_size = { type = f32, exclusive_minimum = 0 }
 
 [$inventory_box]
 $spawn = string
@@ -504,8 +504,8 @@ work_time_sec = u32
 working_particles = string
 
 [$item_detector]:$item,$af_class,$af_freq,$af_sound,$zone_class,$zone_freq
-af_radius = f32
-af_vis_radius = f32
+af_radius = { type = f32, minimum = 0 }
+af_vis_radius = { type = f32, minimum = 0 }
 ef_detector_type = { enum = [1] }
 snd_draw = ?string
 snd_holster = ?string
@@ -563,7 +563,7 @@ helmet_avaliable = ?bool
 hit_fraction_actor = f32
 installed_upgrades = ?string[]
 player_hud_section = section
-power_loss = f32
+power_loss = { type = f32, minimum = 0, maximum = 1 }
 radiation_protection = f32
 shock_protection = f32
 strike_protection = f32
@@ -589,7 +589,7 @@ upgrades = ?string[]
 wound_protection = f32
 
 [$item_quest]:$item
-radius = ?f32
+radius = { type = f32, minimum = 0, optional = true }
 startup_animation = ?string
 
 [$item_quest_unstrapped]
