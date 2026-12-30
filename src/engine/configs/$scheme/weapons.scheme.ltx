@@ -55,7 +55,6 @@ anm_idle_aim_1 = ?tuple:string,?string,?f32
 anm_idle_aim_2 = ?tuple:string,?string,?f32
 anm_idle_aim_empty = ?tuple:string,?string,?f32
 anm_idle_aim_moving = ?tuple:string,?string,?f32
-anm_idle_aim_moving = ?tuple:string,?string,?f32
 anm_idle_aim_moving_0 = ?tuple:string,?string,?f32
 anm_idle_aim_moving_1 = ?tuple:string,?string,?f32
 anm_idle_aim_moving_2 = ?tuple:string,?string,?f32
@@ -79,7 +78,6 @@ anm_idle_moving_crouch_2 = ?tuple:string,?string,?f32
 anm_idle_moving_crouch_empty = ?tuple:string,?string,?f32
 anm_idle_moving_crouch_g = ?tuple:string,?string,?f32
 anm_idle_moving_crouch_g_aim = ?tuple:string,?string,?f32
-anm_idle_moving_crouch_w_gl = ?tuple:string,?string,?f32
 anm_idle_moving_crouch_w_gl = ?tuple:string,?string,?f32
 anm_idle_moving_crouch_w_gl_aim = ?tuple:string,?string,?f32
 anm_idle_moving_empty = ?tuple:string,?string,?f32
@@ -323,6 +321,11 @@ zoom_cam_step_angle_horz = ?f32
 zoom_dof = ?vector
 zoom_enabled = ?enum:on,off,true,false ; todo: fix the mess
 
+[$weapon_base]
+$strict = true
+$inventory_icon = ?bool
+script_binding = string
+
 [$item_weapon]:$item,$item_weapon_sounds,$item_weapon_attachable,$item_weapon_params
 $strict = true
 ammo_class = ?string[]
@@ -422,7 +425,6 @@ detonation_threshold_hit = f32
 explode_duration = ?u32
 explode_particles = string
 frag_hit = f32
-frag_hit = f32
 frag_hit_impulse = f32
 fragment_speed = f32
 frags = f32
@@ -494,7 +496,7 @@ light_var_color = f32
 light_var_range = f32
 rpm = f32
 shell_particles = string
-shell_point = tuple:f32,f32,f23
+shell_point = tuple:f32,f32,f32
 smoke_particles = enum:weapons\generic_shoot_00,weapons\generic_weapon07
 snd_shoot = string
 tracer_start_length = f32
