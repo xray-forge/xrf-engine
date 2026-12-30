@@ -22,7 +22,7 @@ export async function verifyParticlesUnpacked(parameters: IFormatParticlesUnpack
 
   const timeTracker: TimeTracker = new TimeTracker().start();
 
-  const args: Array<string> = ["particle", "verify", RESOURCES_PARTICLES_UNPACKED_DIR, "-u"];
+  const args: Array<string> = ["xray-particle", "verify", RESOURCES_PARTICLES_UNPACKED_DIR, "-u"];
 
   log.info("Execute:", blue([XRF_UTILS_PATH, ...args].join(" ")));
   cp.execFileSync(XRF_UTILS_PATH, args, { stdio: "inherit" });

@@ -28,7 +28,7 @@ export async function unpackParticles(parameters: IUnpackParticlesParameters = {
   const from: string = parameters.path ?? path.resolve(RESOURCES_DIR, "particles.xr");
   const to: string = parameters.dest ?? RESOURCES_PARTICLES_UNPACKED_DIR;
 
-  const args: Array<string> = ["particle", "unpack", from, "-d", to];
+  const args: Array<string> = ["xray-particle", "unpack", from, "-d", to];
 
   if (parameters.force) {
     args.push("-f");

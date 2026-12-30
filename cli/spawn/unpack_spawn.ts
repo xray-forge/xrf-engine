@@ -28,7 +28,7 @@ export async function unpackSpawn(parameters: IUnpackSpawnParameters = {}): Prom
   const from: string = parameters.path ?? path.resolve(RESOURCES_DIR, "spawns", "all.spawn");
   const to: string = parameters.dest ?? path.resolve(TARGET_DIR, "all_spawn");
 
-  const args: Array<string> = ["spawn", "unpack", from, "-d", to];
+  const args: Array<string> = ["xray-spawn", "unpack", from, "-d", to];
 
   if (parameters.force) {
     args.push("-f");

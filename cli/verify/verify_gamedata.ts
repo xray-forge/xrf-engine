@@ -9,7 +9,7 @@ import { TimeTracker } from "#/utils/timing";
 const log: NodeLogger = NodeLogger.forFile(__filename);
 
 /**
- * Verification checks supported by the `gamedata verify` CLI utility.
+ * Verification checks supported by the `xray-gamedata verify` CLI utility.
  */
 export enum EGamedataCheck {
   ANIMATIONS = "animations",
@@ -47,7 +47,7 @@ export async function verifyGamedata(parameters: IVerifyGamedataParameters = {})
 
   const timeTracker: TimeTracker = new TimeTracker().start();
 
-  const args: Array<string> = ["gamedata", "verify", TARGET_GAME_DATA_DIR];
+  const args: Array<string> = ["xray-gamedata", "verify", TARGET_GAME_DATA_DIR];
 
   if (parameters.strict) {
     args.push("--strict");

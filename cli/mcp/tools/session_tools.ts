@@ -269,7 +269,7 @@ export function createSessionTools(context: IGameToolsContext): Array<IMcpTool> 
           type: "string",
           pattern: "^[A-Za-z0-9_]+$",
           description:
-            "Root spawn a new game starts from, spawns/<spawn>.spawn without extension, such as one `xrf-cli spawn " +
+            "Root spawn a new game starts from, spawns/<spawn>.spawn without extension, such as one `xrf-cli xray-spawn " +
             "build` wrote; the game's own `all` by default. Saves made in another spawn do not load in it.",
         },
         difficulty: { type: "string", enum: Object.values(EGameDifficulty), description: "Difficulty of a new game." },

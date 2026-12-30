@@ -14,7 +14,7 @@ export function setupStartCommands(command: Command): void {
     .addOption(
       new Option(
         "-s, --spawn <spawn>",
-        "root spawn a new game starts from, spawns/<spawn>.spawn, such as one `xrf-cli spawn build` wrote; all by default"
+        "root spawn a new game starts from, spawns/<spawn>.spawn, such as one `xrf-cli xray-spawn build` wrote; all by default"
       ).conflicts("load")
     )
     .addOption(
