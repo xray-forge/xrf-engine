@@ -1,18 +1,15 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_idle@start
 
 [sr_idle@start]
-$scheme = $sr_idle
 on_info = {+pri_a18_run_cam} sr_idle@wait %+pri_a18_use_idol_done +pri_a18_found_antenna =disable_ui =run_postprocess(fade_in:2023)%
 on_info2 = {-pri_a18_actor_enemy =is_squad_enemy_to_actor(pri_a16_sokolov_squad:pri_a16_vano_squad:pri_a22_military_merkulov_squad:pri_a22_military_skelja_squad)} %+pri_a18_actor_enemy +pri_a18_get_reinforcement_done%
 
 [sr_idle@wait]
-$scheme = $sr_idle
 on_game_timer = 20 | sr_cutscene@start %=create_cutscene_actor_with_weapon(pri_a18_cutscene_actor:pri_a18_cutscene_actor_spawn:0:180) +pri_a18_task_end =run_postprocess(black:2057:true)%
 
 [sr_cutscene@start]
-$scheme = $sr_cutscene
 global_cameffect = true
 enable_ui_on_end = false
 outdoor = true
@@ -27,13 +24,10 @@ on_info2 = {+pri_a18_cam_stop} %=stop_sr_cutscene%
 on_info3 = {+pri_a18_cut_actor_hit} %=stop_sr_cutscene +pri_a18_cam_stop +pri_a18_altar_stop_cam +pri_a18_fade_in +pri_a18_koval_go_on%
 
 [sr_idle@after]
-$scheme = $sr_idle
 on_game_timer = 20 | sr_idle@check_when_reinfor_go_base %=stop_postprocess(2021) =stop_postprocess(2022) =stop_postprocess(2057) =enable_ui%
 
 [sr_idle@check_when_reinfor_go_base]
-$scheme = $sr_idle
 on_info = {+pri_a18_once_autosave !actor_in_zone(pri_a18_task_end_zone)} sr_idle@nil %+pri_a18_reinf_go_base%
 on_info2 = {-pri_a18_once_autosave} %+pri_a18_once_autosave =scenario_autosave(st_save_pri_a18_searched_antenna)%
 
 [sr_idle@nil]
-$scheme = $sr_idle

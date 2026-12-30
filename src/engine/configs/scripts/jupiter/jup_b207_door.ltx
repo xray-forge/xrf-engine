@@ -1,9 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_door@open
 
 [ph_door@close]
-$scheme = $ph_door
 locked = false
 closed = true
 snd_open_start = wood_large_open
@@ -13,7 +12,6 @@ on_use = ph_door@open
 on_info = {+jup_b207_lock_door} ph_door@locked
 
 [ph_door@open]
-$scheme = $ph_door
 locked = false
 closed = false
 snd_open_start = wood_large_open
@@ -23,7 +21,6 @@ on_use = ph_door@close
 on_info = {+jup_b207_lock_door} ph_door@locked
 
 [ph_door@locked]
-$scheme = $ph_door
 locked = true
 closed = true
 snd_open_start = trader_door_locked

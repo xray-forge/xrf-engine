@@ -1,12 +1,10 @@
 [logic@jup_b43_stalker_assistant]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b43_stalker_assistant)} true
 prior = 210
 active = animpoint@stand_base
 level_spot = guider
 
 [animpoint@stand_base]
-$scheme = $animpoint
 cover_name = pri_a16_animp_garick
 use_camp = false
 combat_ignore_cond = true
@@ -21,7 +19,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@wait_for_play_sound]
-$scheme = $walker
 path_walk = pri_a20_garick_walk
 path_look = pri_a20_garick_look
 combat_ignore_cond = true
@@ -39,7 +36,6 @@ corpse_detection_enabled = false
 use_camp = false
 
 [walker@play_sound]
-$scheme = $walker
 path_walk = pri_a20_garick_walk
 path_look = pri_a20_garick_look
 combat_ignore_cond = true
@@ -58,7 +54,6 @@ corpse_detection_enabled = false
 use_camp = false
 
 [meet@stand_base]
-$scheme = $meet
 close_snd_hello = nil
 close_snd_bye = nil
 close_anim = nil

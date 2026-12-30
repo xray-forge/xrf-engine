@@ -1,5 +1,4 @@
 [logic@jup_b4_monolith_squad_soldier_1_monolith_skin]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b4_monolith_squad_soldier_1_monolith_skin)}
 active = animpoint@begin
 prior = 100
@@ -7,7 +6,6 @@ on_hit = hit
 on_death = death
 
 [animpoint@begin]
-$scheme = $animpoint
 cover_name = jup_b4_animpoint_1
 use_camp = false
 reach_distance = 1.5
@@ -23,7 +21,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@out]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_1_monolith_skin_begin_2_walk
 path+look = monolith_squad_soldier_1_monolith_skin_begin_2_look
@@ -33,7 +30,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@begin_2]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_1_monolith_skin_begin_2_walk
 path+look = monolith_squad_soldier_1_monolith_skin_begin_2_look
@@ -45,7 +41,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@1]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_1_monolith_skin_2_walk
 path_look = monolith_squad_soldier_1_monolith_skin_2_look
@@ -58,7 +53,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dolg_aling_line]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_1_monolith_skin_1_walk
 path_look = monolith_squad_soldier_1_monolith_skin_1_look
@@ -70,7 +64,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@3]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_1_monolith_skin_1_walk
 path_look = monolith_squad_soldier_1_monolith_skin_1_look
@@ -82,7 +75,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@4]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_1_monolith_skin_1_walk
 path_look = monolith_squad_soldier_1_monolith_skin_1_look
@@ -95,7 +87,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@freedom_1]
-$scheme = $animpoint
 cover_name = jup_b4_animpoint_1
 use_camp = false
 reach_distance = 1.5
@@ -109,7 +100,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@freedom_2]
-$scheme = $animpoint
 cover_name = jup_b4_animpoint_1
 use_camp = false
 reach_distance = 1.5
@@ -123,11 +113,11 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = %+jup_b4_monolith_squad_hit%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+jup_b4_soldier_1_death +jup_b4_duty_aling1 +jup_b4_recruit_1_serve_duty_sound +jup_b4_monolith_1_ask_to_freedom_sound +jup_b4_recruit_1_cool_freedom_sound%
 
 [meet_speak_boos]

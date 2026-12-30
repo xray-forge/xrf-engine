@@ -1,5 +1,5 @@
 [m_dog_e]:monster_base
-$scheme = $dog
+$schema = $dog
 GroupControlSection = spawn_group
 SpaceRestrictionSection = space_restrictor,zone_mosquito_bald
 ; $spawn = "monsters\dog" ; option for Level Editor
@@ -224,7 +224,7 @@ corpse_visual = monsters\dog\dog_bulterier_dead
 icon = ui_npc_monster_dog
 
 [dog_vision_free]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.5
 max_view_distance = 1.0
 visibility_threshold = 80.0
@@ -236,7 +236,7 @@ luminocity_factor = 0.7
 transparency_threshold = 0.4
 
 [dog_vision_danger]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.7
 max_view_distance = 1.0
 visibility_threshold = 40.0
@@ -248,12 +248,12 @@ luminocity_factor = 0.7
 transparency_threshold = 0.4
 
 [dog_protections]
-$scheme = $monster_protections
+$schema = $monster_protections
 skin_armor = 0.1
 hit_fraction_monster = 0.5
 
 [dog_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 1.0
 strike_immunity = 1.0
 shock_immunity = 1.0
@@ -276,7 +276,7 @@ bip01_neck = 1.0, -1, 1.5
 bip01_head = 2.0, -1, 0.5, 10
 
 [m_dog_attack_params]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, top, bottom) | Test Dist|
 ; Bite
 stand_attack_0 = 0.01, 0.10, 50, 0.0, 1.0, 0.0, -1.6, 1.6, -1.6, 1.6, 3.5
@@ -289,7 +289,7 @@ jump_ataka_02 = 0.01, 0.15, 100, 0.0, 1.0, 4.0, -1.8, 1.8, -1.8, 1.8, 1.0
 stand_atack_run_0 = 0.5, 0.15, 300, 0.0, 1.0, 1.0, -1.6, 1.6, -1.6, 1.6, 3.5
 
 [m_dog_attack_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.01
 duality_v = 0.01
 blur = 0.01
@@ -319,7 +319,7 @@ stand_steal_0 = 1, 0.2, 0.75, 0.25, 0.7, 0.7, 0.75, 0.7, 0.75
 stand_drag_0 = 1, 0.2, 0.75, 0.25, 0.7, 0.7, 0.75, 0.7, 0.75
 
 [dog_immunities_normal]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.7
 strike_immunity = 0.7
 shock_immunity = 0.7
@@ -331,7 +331,7 @@ explosion_immunity = 0.85
 fire_wound_immunity = 1.5
 
 [dog_attack_params_normal]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, top, bottom) | Test Dist|
 ; Bite
 stand_attack_0 = 0.2, 0.45, 50, 0.0, 0.1, 0.0, -0.5, 0.5, -1.0, 1.0, 1.8

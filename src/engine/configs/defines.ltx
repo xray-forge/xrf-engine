@@ -1,5 +1,5 @@
 [hud_base]
-$scheme = $hud_base
+$schema = $hud_base
 aim_hud_offset_pos = 0,0,0
 aim_hud_offset_rot = 0,0,0
 aim_hud_offset_pos_16x9 = 0,0,0
@@ -12,7 +12,7 @@ lean_hud_offset_pos = 0,0,0
 lean_hud_offset_rot = 0,0,0
 
 [sect_identity_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 1.0
 strike_immunity = 1.0
 shock_immunity = 1.0
@@ -25,7 +25,7 @@ explosion_immunity = 1.0
 fire_wound_immunity = 1.0
 
 [sect_helm_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 1.0
 strike_immunity = 0.0
 shock_immunity = 1.0
@@ -38,7 +38,7 @@ explosion_immunity = 1.0
 fire_wound_immunity = 1.0
 
 [sect_zero_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.0
 strike_immunity = 0.0
 shock_immunity = 0.0
@@ -51,7 +51,7 @@ explosion_immunity = 0.0
 fire_wound_immunity = 0.0
 
 [identity_immunities]
-$scheme = $identity_immunities
+$schema = $identity_immunities
 immunities_sect = sect_identity_immunities
 slot = -1
 description = no_description
@@ -61,18 +61,18 @@ control_inertion_factor = 1.0
 zoom_rotate_time = 0.25
 
 [zero_immunities]:identity_immunities
-$scheme = $identity_immunities
+$schema = $identity_immunities
 immunities_sect = sect_zero_immunities
 
 [weapon_probability]
-$scheme = $default_weapon_probability
+$schema = $default_weapon_probability
 hit_probability_gd_novice = 0.20
 hit_probability_gd_stalker = 0.30
 hit_probability_gd_veteran = 0.40
 hit_probability_gd_master = 0.50
 
 [default_weapon_params]
-$scheme = $default_weapon_params
+$schema = $default_weapon_params
 use_aim_bullet = false
 hit_power_critical = 0.0, 0.0, 0.0, 0.0
 k_hit_critical = 0

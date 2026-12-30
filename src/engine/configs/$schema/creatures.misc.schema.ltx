@@ -1,0 +1,18 @@
+[$online_offline_group]
+$spawn = ?string
+GroupControlSection = string
+always_arrived = ?bool
+arrive_dist = ?f32
+class = { enum = [ON_OFF_S] }
+faction = { enum = [ecolog, monster_zombied_day, army, dolg, stalker, monolith, monster, monster_predatory_day, monster_predatory_night, zombied, killer, monster_zombied_night, freedom, bandit, monster_vegetarian, monster_special], optional = true }
+invulnerable = ?condlist
+npc = ?string[]
+npc_in_squad = { tuple = [u8, u8], optional = true }
+npc_random = ?string[]
+relationship = { enum = [friend, neutral, enemy], optional = true }
+spawn_point = ?string
+story_id = ?string
+sympathy = ?u8
+target_smart = ?string
+behaviour = { enum = [monster], optional = true }
+on_death = ?condlist

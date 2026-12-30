@@ -1,5 +1,5 @@
 [inventory_box]
-$scheme = $inventory_box
+$schema = $inventory_box
 GroupControlSection = spawn_group
 discovery_dependency =
 $spawn = "devices\inventory box"
@@ -9,7 +9,7 @@ visual = dynamics\equipment_cache\equipment_box_01_case.ogf
 script_binding = bind.physic_object ; xrf change
 
 [device_flare]:identity_immunities
-$scheme = $flare
+$schema = $flare
 $inventory_icon = true
 class = D_FLARE
 visual = dynamics\devices\dev_flare\dev_flare
@@ -32,7 +32,7 @@ animation_slot = 7
 working_particles = weapons\dev_flare_flame
 
 [device_flare_hud]:hud_base
-$scheme = $hud_base
+$schema = $hud_base
 hands_position = 0.361999,-0.164000,0.106000
 hands_orientation = 21.000044,-1.700000,0.000000
 hands_position_16x9 = 0,0,0
@@ -55,7 +55,7 @@ anm_idle = flare_idle
 anm_drop = flare_holster
 
 [detector_simple]:identity_immunities
-$scheme = $item_detector
+$schema = $item_detector
 $inventory_icon = true
 GroupControlSection = spawn_group
 $spawn = "devices\detector_simple"
@@ -158,7 +158,7 @@ flash_light_range = 0.1
 onoff_light_range = 0.1
 
 [detector_advanced]:detector_simple
-$scheme = $item_detector
+$schema = $item_detector
 $inventory_icon = true
 $spawn = "devices\detector_advanced"
 class = DET_ADVA
@@ -216,7 +216,7 @@ anm_idle_moving_16x9 = dev_detector_2_idle_moving_ws, idle
 anm_idle_sprint_16x9 = dev_detector_2_idle_moving_ws, idle
 
 [detector_elite]:detector_advanced
-$scheme = $item_detector
+$schema = $item_detector
 $inventory_icon = true
 $spawn = "devices\detector_elite"
 class = DET_ELIT
@@ -260,7 +260,7 @@ af_sound_26_ = detectors\art_beep1
 af_freq_26 = 0.05, 2
 
 [detector_elite_hud]:detector_base_hud
-$scheme = $hud_base
+$schema = $hud_base
 item_position = -0.071685,0.036188,-0.009934
 item_orientation = 314.589233,-186.420761,-189.323669
 item_visual = dynamics\devices\dev_detector_3\dev_detector_3_hud
@@ -280,7 +280,7 @@ anm_idle_moving_16x9 = dev_detector_3_idle_moving_ws, idle
 anm_idle_sprint_16x9 = dev_detector_3_idle_moving_ws, idle
 
 [detector_scientific]:detector_elite
-$scheme = $item_detector
+$schema = $item_detector
 $inventory_icon = true
 $spawn = "devices\detector_scientific"
 class = DET_SCIE
@@ -369,7 +369,7 @@ zone_freq_32 = 0.05, 2
 zone_freq_33 = 0.05, 2
 
 [detector_scientific_hud]:detector_base_hud
-$scheme = $hud_base
+$schema = $hud_base
 item_position = -0.071685,0.036188,-0.009934
 item_orientation = 314.589233,-186.420761,-189.323669
 item_visual = dynamics\devices\dev_detector_4\dev_detector_4_hud
@@ -389,7 +389,7 @@ anm_idle_moving_16x9 = dev_detector_3_idle_moving_ws, idle
 anm_idle_sprint_16x9 = dev_detector_3_idle_moving_ws, idle
 
 [device_torch]:identity_immunities
-$scheme = $item_torch
+$schema = $item_torch
 $inventory_icon = true
 GroupControlSection = spawn_group
 discovery_dependency =
@@ -431,7 +431,7 @@ control_inertion_factor = 1
 disabled_maps = ai_test,ai_test2, andy_test_
 
 [guitar_a]:identity_immunities
-$scheme = $item_device
+$schema = $item_device
 $inventory_icon = true
 GroupControlSection = spawn_group
 discovery_dependency =
@@ -454,7 +454,7 @@ attach_bone_name = bip01_l_hand
 auto_attach = false
 
 [harmonica_a]:identity_immunities
-$scheme = $item_device
+$schema = $item_device
 $inventory_icon = true
 GroupControlSection = spawn_group
 discovery_dependency =

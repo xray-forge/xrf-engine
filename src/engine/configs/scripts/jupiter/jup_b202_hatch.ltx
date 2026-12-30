@@ -1,10 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_idle@wait
 
 [ph_idle@wait]
-$scheme = $ph_idle
 on_info = {+jup_b202_actor_items_stolen} ph_idle@nil %=destroy_object =spawn_object(hatch_01:jup_b202_hatch_spawn)%
 
 [ph_idle@nil]
-$scheme = $ph_idle

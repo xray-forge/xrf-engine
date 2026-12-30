@@ -1,0 +1,43 @@
+[$model_object_disable]
+angular_factor = ?f32
+change_count = ?i8
+linear_factor = ?f32
+
+[$model_object_collide]
+ignore_small_objects = ?string
+ignore_static = ?string
+not_collide_parts = ?string
+
+[$model_object_collide_parts]
+ignore_small_objects = ?string
+small_object = ?string
+
+[$model_object_autoremove_parts]
+time = u32
+
+[$model_object_impulse_transition_to_parts]
+av_transition_factor = f32
+imp_transition_factor = f32
+lv_transition_factor = f32
+random_hit_imp = f32
+random_min = f32
+ref_bone = ?string
+
+[$model_object_particles]
+destroy_particles = ?string
+
+[$model_object_sound]
+break_sound = string
+default = ?f32[]
+
+[$model_object_immunities]
+burn_immunity = f32
+chemical_burn_immunity = f32
+explosion_immunity = f32
+fire_wound_immunity = f32
+physic_strike_wound_immunity = ?f32
+radiation_immunity = f32
+shock_immunity = f32
+strike_immunity = f32
+telepatic_immunity = f32
+wound_immunity = f32

@@ -1,5 +1,4 @@
 [wounded@no_wound]
-$scheme = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -7,7 +6,6 @@ hp_cover = 0|false
 hp_fight = 0|false
 
 [logic@pri_b35_merc_leader]
-$scheme = $logic
 active = walker@leader_walk
 suitable = {=check_npc_name(pri_b35_merc_leader)}
 prior = 200
@@ -16,7 +14,6 @@ on_hit = hit
 on_combat = combat
 
 [walker@leader_walk]
-$scheme = $walker
 path_walk = leader_walk
 on_info = {+pri_b35_envoy_sighted} walker@rendevous
 on_info2 = {-pri_b35_envoy_sighted =see_npc(pri_b35_envoy)} %+pri_b35_envoy_sighted%
@@ -26,7 +23,6 @@ on_info5 = {+pri_b35_attack_started} walker@leader_after %+pri_b35_rendevous_don
 on_info6 = {-pri_b35_attack_started =has_actor_enemy} %+pri_b35_attack_started%
 
 [walker@rendevous]
-$scheme = $walker
 path_walk = leader_rendevous_walk
 path_look = leader_rendevous_look
 on_info = {+pri_b35_rendevous_in_process} remark@rendevous
@@ -34,13 +30,11 @@ on_info2 = {+pri_b35_attack_started} walker@leader_after %+pri_b35_rendevous_don
 on_info3 = {-pri_b35_attack_started =has_actor_enemy} %+pri_b35_attack_started%
 
 [remark@rendevous]
-$scheme = $remark
 anim = wait_na
 on_info = {+pri_b35_rendevous_done} walker@leader_after
 target = story | pri_b35_envoy
 
 [walker@leader_after]
-$scheme = $walker
 path_walk = leader_after_walk
 combat_ignore_cond = true
 out_restr = pri_b35_sr_mercs_escape
@@ -50,7 +44,6 @@ def_state_moving = assault
 wounded = wounded@no_wound
 
 [walker@leader_after_rush]
-$scheme = $walker
 path_walk = leader_after_walk
 combat_ignore_cond = true
 out_restr = pri_b35_sr_mercs_escape
@@ -59,66 +52,58 @@ def_state_moving = rush
 wounded = wounded@no_wound
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor} %+pri_b35_attack_started%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+pri_b35_merc_leader_out +pri_b35_attack_started%
 
 [combat]
-$scheme = $combat
+$schema = $combat
 on_info = {-pri_b35_attack_started =has_actor_enemy} %+pri_b35_attack_started%
 
 [logic@pri_b35_merc_1]
-$scheme = $logic
 active = walker@merc_1
 suitable = {!check_npc_name(pri_b35_merc_leader) !check_npc_name(pri_b35_merc_grenade_launcher) =target_squad_name(pri_b35_mercs_squad)}
 prior = 200
 on_combat = combat
 
 [walker@merc_1]
-$scheme = $walker
 path_walk = merc_1_walk
 on_info = {+pri_b35_attack_started} walker@merc_after
 on_info2 = {+pri_b35_rendevous_done -pri_b35_attack_started} walker@merc_after_no_attack
 
 [logic@pri_b35_merc_2]
-$scheme = $logic
 active = walker@merc_2
 suitable = {!check_npc_name(pri_b35_merc_leader) !check_npc_name(pri_b35_merc_grenade_launcher) =target_squad_name(pri_b35_mercs_squad)}
 prior = 200
 on_combat = combat
 
 [walker@merc_2]
-$scheme = $walker
 path_walk = merc_2_walk
 on_info = {+pri_b35_attack_started} walker@merc_after
 on_info2 = {+pri_b35_rendevous_done -pri_b35_attack_started} walker@merc_after_no_attack
 
 [logic@pri_b35_merc_3]
-$scheme = $logic
 active = walker@merc_3
 suitable = {!check_npc_name(pri_b35_merc_leader) !check_npc_name(pri_b35_merc_grenade_launcher) =target_squad_name(pri_b35_mercs_squad)}
 prior = 200
 on_combat = combat
 
 [walker@merc_3]
-$scheme = $walker
 path_walk = merc_3_walk
 on_info = {+pri_b35_attack_started} walker@merc_after
 on_info2 = {+pri_b35_rendevous_done -pri_b35_attack_started} walker@merc_after_no_attack
 danger = danger@no_danger
 
 [logic@pri_b35_merc_4]
-$scheme = $logic
 active = walker@merc_4
 suitable = {!check_npc_name(pri_b35_merc_leader) !check_npc_name(pri_b35_merc_grenade_launcher) =target_squad_name(pri_b35_mercs_squad)}
 prior = 200
 on_combat = combat
 
 [walker@merc_4]
-$scheme = $walker
 path_walk = merc_4_walk
 path_look = merc_4_look
 on_info = {+pri_b35_attack_started} walker@merc_after
@@ -126,14 +111,12 @@ on_info2 = {+pri_b35_rendevous_done -pri_b35_attack_started} walker@merc_after_n
 def_state_standing = guard_chasovoy
 
 [walker@merc_after]
-$scheme = $walker
 path_walk = leader_after_walk
 out_restr = pri_b35_sr_mercs_escape
 def_state_moving = rush
 wounded = wounded@no_wound
 
 [walker@merc_after_no_attack]
-$scheme = $walker
 path_walk = leader_after_walk
 out_restr = pri_b35_sr_mercs_escape
 on_info = {+pri_b35_attack_started !check_npc_name(pri_b35_merc_grenade_launcher)} walker@merc_after
@@ -143,14 +126,12 @@ def_state_moving = patrol
 wounded = wounded@no_wound
 
 [logic@pri_b35_merc_5]
-$scheme = $logic
 active = walker@merc_5
 suitable = {=check_npc_name(pri_b35_merc_grenade_launcher_1)}
 prior = 200
 on_combat = combat
 
 [walker@merc_5]
-$scheme = $walker
 path_walk = merc_5_walk
 path_look = merc_5_look
 on_info = {+pri_b35_attack_started =npc_in_zone(pri_b35_sr_mercs)} remark@shoot_actor_1
@@ -159,21 +140,18 @@ on_info3 = {+pri_b35_rendevous_done -pri_b35_attack_started} walker@merc_after_n
 def_state_standing = wait_na
 
 [remark@shoot_actor_1]
-$scheme = $remark
 target = path | pri_b35_mercs_grenade_launcher_look, 0
 anim = threat_fire
 on_game_timer = 70 | walker@mercs_grenade_after
 on_info = {!actor_in_zone(pri_b35_sr_actor_position)} walker@mercs_grenade_after
 
 [logic@pri_b35_merc_6]
-$scheme = $logic
 active = walker@merc_6
 suitable = {=check_npc_name(pri_b35_merc_grenade_launcher_2)}
 prior = 200
 on_combat = combat
 
 [walker@merc_6]
-$scheme = $walker
 path_walk = merc_6_walk
 path_look = merc_6_look
 on_info = {+pri_b35_attack_started =npc_in_zone(pri_b35_sr_mercs)} remark@shoot_actor_2
@@ -182,14 +160,12 @@ on_info3 = {+pri_b35_rendevous_done -pri_b35_attack_started} walker@merc_after_n
 def_state_standing = wait_na
 
 [remark@shoot_actor_2]
-$scheme = $remark
 target = path | pri_b35_mercs_grenade_launcher_look, 0
 anim = threat_fire
 on_game_timer = 70 | walker@mercs_grenade_after
 on_info = {!actor_in_zone(pri_b35_sr_actor_position)} walker@mercs_grenade_after
 
 [walker@mercs_grenade_after]
-$scheme = $walker
 path_walk = leader_after_walk
 out_restr = pri_b35_sr_mercs_escape
 def_state_moving = sprint

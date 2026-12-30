@@ -1,10 +1,10 @@
 [disable]
-$scheme = $model_object_disable
+$schema = $model_object_disable
 linear_factor = 0.5
 angular_factor = 0.5
 
 [collide]
-$scheme = $model_object_collide
+$schema = $model_object_collide
 not_collide_parts
 
 [destroyed]
@@ -14,21 +14,21 @@ dynamics\door\part\destr_door_wood_130x250_01_part_3
 dynamics\door\part\destr_door_wood_130x250_01_part_4
 
 [autoremove_parts]
-$scheme = $model_object_autoremove_parts
+$schema = $model_object_autoremove_parts
 time = 20
 
 [collision_damage]
 link = 5.0
 
 [particles]
-$scheme = $model_object_particles
+$schema = $model_object_particles
 destroy_particles = explosions\explosion_mine
 
 [particle_bones]
 link = -0.6, 1.4, 0.0
 
 [sound]
-$scheme = $model_object_sound
+$schema = $model_object_sound
 break_sound = material\large_furniture\large_furniture_1
 ; bone_name = <hit_scale>,<-1>,<wound_scale>
 ; <hit_scale> - �����. ��������� ���� (���������� ��������)
@@ -36,7 +36,7 @@ break_sound = material\large_furniture\large_furniture_1
 default = 1.0, -1, 0.0
 
 [immunities]
-$scheme = $model_object_immunities
+$schema = $model_object_immunities
 burn_immunity = 0
 strike_immunity = 0
 shock_immunity = 0
@@ -48,7 +48,7 @@ explosion_immunity = 0
 fire_wound_immunity = 0
 
 [impulse_transition_to_parts]
-$scheme = $model_object_impulse_transition_to_parts
+$schema = $model_object_impulse_transition_to_parts
 random_min = 2.0
 random_hit_imp = 1.0
 ; ref_bone

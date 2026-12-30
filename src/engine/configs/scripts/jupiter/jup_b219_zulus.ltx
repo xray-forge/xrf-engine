@@ -1,11 +1,9 @@
 [logic@jup_b219_zulus]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b219_zulus)}
 active = walker@sig
 prior = 200
 
 [walker@sig]
-$scheme = $walker
 path_walk = zulus_walk
 path_look = zulus_look
 on_signal = zulus | walker %+jup_b219_zulus_on_pos%
@@ -21,7 +19,7 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker]
-$scheme = $walker
+$schema = $walker
 path_walk = zulus_walk
 path_look = zulus_look
 on_info = {+jup_b219_start_one} remark@start_one
@@ -44,7 +42,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_one]
-$scheme = $remark
 anim = jup_b219_zulus_one
 combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
@@ -57,7 +54,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_one_vano]
-$scheme = $remark
 anim = jup_b219_zulus_one_vano
 combat_ignore_cond = true
 danger = danger
@@ -70,7 +66,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_one_monolith]
-$scheme = $remark
 anim = jup_b219_zulus_one_monolith
 combat_ignore_cond = true
 danger = danger
@@ -83,7 +78,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_one_soldier]
-$scheme = $remark
 anim = jup_b219_zulus_one_soldier
 ; target = path | jup_b219_actor_start_look,0
 combat_ignore_cond = true
@@ -97,7 +91,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_all]
-$scheme = $remark
 anim = jup_b219_zulus_all
 ; target = path | jup_b219_actor_start_look,0
 combat_ignore_cond = true
@@ -111,7 +104,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_soldier_vano]
-$scheme = $remark
 anim = jup_b219_zulus_soldier_vano
 ; target = path | jup_b219_actor_start_look,0
 combat_ignore_cond = true
@@ -125,7 +117,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_soldier_monolith]
-$scheme = $remark
 anim = jup_b219_zulus_soldier_monolith
 ; target = path | jup_b219_actor_start_look,0
 combat_ignore_cond = true
@@ -139,7 +130,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@start_vano_monolith]
-$scheme = $remark
 anim = jup_b219_zulus_vano_monolith
 ; target = path | jup_b219_actor_start_look,0
 combat_ignore_cond = true
@@ -153,7 +143,7 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 danger_inertion_time_grenade = 0
 danger_inertion_time_hit = 0

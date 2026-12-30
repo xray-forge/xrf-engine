@@ -1,5 +1,5 @@
 [m_controller_e]:monster_base
-$scheme = $controller
+$schema = $controller
 GroupControlSection = spawn_group
 SpaceRestrictionSection = space_restrictor,zone_mosquito_bald
 $spawn = "monsters\old\controller" ; option for Level Editor
@@ -219,7 +219,7 @@ rank = 18
 community = controller
 
 [controller_vision_free]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.5
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -231,7 +231,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [controller_vision_danger]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.5
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -243,7 +243,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [controller_protections]
-$scheme = $monster_protections
+$schema = $monster_protections
 skin_armor = 0.5
 hit_fraction_monster = 0.4
 
@@ -255,7 +255,7 @@ stand_run_fwd_0 = 1, 0.01, 1, 0.25, 0.6,
 stand_run_dmg_0 = 1, 0.01, 1, 0.25, 0.6,
 
 [controller_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 1.0
 strike_immunity = 0.9
 shock_immunity = 1.0
@@ -267,7 +267,7 @@ explosion_immunity = 1.0
 fire_wound_immunity = 1.0
 
 [controller_control_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.1 ; 0.31
 duality_v = 0.2 ; 0.31
 blur = 0.01
@@ -288,7 +288,7 @@ ce_period_number = 1.0
 ce_power = 0.7
 
 [m_controller_attack_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.01
 duality_v = 0.01
 blur = 0.01
@@ -309,7 +309,7 @@ ce_period_number = 1.5 ; 2.0
 ce_power = 1.5 ; 0.7 ; power
 
 [controller_aura_pp_effector_section]
-$scheme = $effector_params
+$schema = $effector_params
 ; duality_h = 0.001
 ; duality_v = 0.001
 ; blur = 10
@@ -335,7 +335,7 @@ color_gray = 0.33,0.330,0.33
 color_add = 0.00,0.00,0.015
 
 [m_controller_attack_params]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 ; Right hand Strike
 stand_attack_0 = 0.45, 0.55, 60, 0.0, 1.0, 0.0, -1.6, 1.6, -1.6, 1.6, 3.5

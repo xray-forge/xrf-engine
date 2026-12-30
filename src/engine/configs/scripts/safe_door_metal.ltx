@@ -1,9 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_code@lock
 
 [ph_door@locked]
-$scheme = $ph_door
 locked = true
 closed = true
 snd_open_start = metal_small_open
@@ -13,12 +12,10 @@ snd_close_stop = metal_small_close_stop
 on_use = ph_code@lock
 
 [ph_code@lock]
-$scheme = $ph_code
 code = 1234
 on_code = ph_door@close
 
 [ph_door@close]
-$scheme = $ph_door
 locked = false
 closed = true
 snd_open_start = metal_small_open
@@ -28,7 +25,6 @@ on_use = ph_door@open
 ; hit_on_bone = 1|ph_door@free|2|ph_door@free
 
 [ph_door@open]
-$scheme = $ph_door
 locked = false
 closed = false
 snd_open_start = metal_small_open
@@ -38,7 +34,6 @@ on_use = ph_door@close
 ; hit_on_bone = 1|ph_door@free|2|ph_door@free
 
 [ph_door@free]
-$scheme = $ph_door
 locked = false
 closed = true
 no_force = true

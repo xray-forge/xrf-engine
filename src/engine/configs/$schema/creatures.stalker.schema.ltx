@@ -1,0 +1,328 @@
+[$stalker_shared_physical]
+ph_box0_center = vector
+ph_box0_size = vector
+ph_box1_center = vector
+ph_box1_size = vector
+ph_box2_center = ?vector
+ph_box2_size = ?vector
+ph_collision_damage_factor = f32
+ph_crash_speed_max = f32
+ph_crash_speed_min = f32
+ph_mass = f32
+* = any
+
+[$stalker_kill_animations]
+kill_enertion = ?string[]
+kill_grenade = ?string[]
+kill_headshot = ?string[]
+kill_shortgun = ?string[]
+kill_sniper_body = ?string[]
+kill_sniper_headshot = ?string[]
+* = any
+
+[$stalker_sound]
+sound_death = ?string
+sound_anomaly_death = ?string
+sound_hit = ?string
+sound_humming = ?string
+sound_alarm = ?string
+sound_backup = ?string
+sound_detour = ?string
+sound_friendly_fire = ?string
+sound_panic_human = ?string
+sound_panic_monster = ?string
+sound_tolls = ?string
+sound_wounded = ?string
+sound_grenade_alarm = ?string
+sound_friendly_grenade_alarm = ?string
+sound_need_backup = ?string
+sound_running_in_danger = ?string
+sound_walking_in_danger = ?string
+sound_kill_wounded = ?string
+sound_enemy_critically_wounded = ?string
+sound_enemy_killed_or_wounded = ?string
+sound_attack_no_allies = ?string
+sound_attack_allies_single_enemy = ?string
+sound_attack_allies_several_enemies = ?string
+sound_search = ?string
+sound_search1_no_allies = ?string
+sound_search1_with_allies = ?string
+sound_enemy_lost_no_allies = ?string
+sound_enemy_lost_with_allies = ?string
+sound_throw_grenade = ?string
+* = any
+
+[$stalker_bone]
+bone_head = ?string
+bone_model = ?string
+bone_shoulder = ?string
+bone_spin = ?string
+weapon_bone0 = string
+weapon_bone1 = string
+weapon_bone2 = string
+* = any
+
+[$stalker_shared]:$stalker_shared_physical,$stalker_kill_animations,$stalker_sound,$stalker_bone
+* = any
+
+[$actor]:$spawn_object,$common_ph_friction_params_on_npc_death,$stalker_shared_physical,$stalker_bone
+$ed_icon = string
+$player = { enum = [on, off] }
+DynamicObjectsCount = i32
+LegsCount = u8
+air_control_param = f32
+always_visible_distance = f32
+attachable_items = string[]
+body_remove_time = u32
+camera_height_factor = f32
+class = string
+climb_coef = f32
+condition_sect = section
+crouch_coef = f32
+damage = string
+decrease_value = f32
+destroyed_vis_name = string
+disp_accel_factor = f32
+disp_aim = f32
+disp_base = f32
+disp_crouch_factor = f32
+disp_crouch_no_acc_factor = f32
+disp_jump_factor = f32
+disp_vel_factor = f32
+ef_creature_type = f32
+feel_grenade_radius = f32
+feel_grenade_time = f32
+foot_bones = string
+heavy_blood_snd = string
+heavy_breath_snd = string
+heavy_danger_snd = string
+hit_probability_gd_master = f32
+hit_probability_gd_novice = f32
+hit_probability_gd_stalker = f32
+hit_probability_gd_veteran = f32
+hit_sounds = string
+immunities_sect = section
+jump_speed = f32
+luminocity_factor = f32
+material = string
+max_item_mass = f32
+max_sleep_hours = u32
+max_view_distance = f32
+medium_monster_restrictor_radius = f32
+memory_update_time = u32
+min_view_distance = f32
+money = u32
+pickup_info_radius = f32
+player_hud_section = section
+quick_item_1 = string
+quick_item_2 = string
+quick_item_3 = string
+quick_item_4 = string
+rank = u8
+run_back_coef = f32
+run_coef = f32
+show_corpses_dist = f32
+sleep_time_factor = u32
+species = string
+sprint_koef = f32
+stalker_restrictor_radius = f32
+stalker_small_restrictor_radius = f32
+step_params = string
+still_visible_time = u32
+terrain = string
+time_quant = f32
+transparency_threshold = f32
+velocity_factor = f32
+visibility_threshold = f32
+walk_accel = f32
+walk_back_coef = f32
+
+[$actor_condition]
+accel_k = f32
+acid_zone_max_power = f32
+alcohol_v = f32
+alcohol_v_sleep = f32
+bleeding_v = f32
+bleeding_v_sleep = f32
+can_sleep_callback = string
+cant_sprint_power_begin = f32
+cant_sprint_power_end = f32
+cant_walk_power_begin = f32
+cant_walk_power_end = f32
+electra_zone_max_power = f32
+fire_zone_max_power = f32
+health_hit_part = f32
+health_restore_v = f32
+hud_health_blink = f32
+jump_power = f32
+jump_weight_power = f32
+limping_health_begin = f32
+limping_health_end = f32
+limping_power_begin = f32
+limping_power_end = f32
+max_fire_wound_protection = f32
+max_power_leak_speed = f32
+max_power_leak_speed_sleep = f32
+max_power_restore_speed = f32
+max_walk_weight = u8
+max_wound_protection = f32
+min_wound_size = f32
+morale_v = f32
+morale_v_sleep = f32
+overweight_jump_k = u8
+overweight_walk_k = u8
+power_hit_part = f32
+psi_zone_max_power = f32
+psy_health_v = f32
+psy_health_v_sleep = f32
+radiation_health_v = f32
+radiation_health_v_sleep = f32
+radiation_v = f32
+radiation_v_sleep = f32
+radio_zone_max_power = f32
+satiety_critical = f32
+satiety_health_v = f32
+satiety_health_v_sleep = f32
+satiety_power_v = f32
+satiety_power_v_sleep = f32
+satiety_v = f32
+satiety_v_sleep = f32
+sleep_video_name_callback = string
+sprint_k = f32
+stand_power = f32
+use_limping_state = { enum = [on, off] }
+walk_power = f32
+walk_weight_power = f32
+wound_incarnation_v = f32
+wound_incarnation_v_sleep = f32
+
+[$actor_animation]
+back_l_strafe_yaw = f32
+back_r_strafe_yaw = f32
+fwd_l_strafe_yaw = f32
+fwd_r_strafe_yaw = f32
+l_strafe_yaw = f32
+r_strafe_yaw = f32
+
+[$actor_hit_snds]
+burn = string[]
+shock = string[]
+strike = string[]
+wound = string[]
+radiation = string[]
+telepatic = string[]
+fire_wound = string[]
+chemical_burn = string[]
+explosion = string[]
+wound_2 = string[]
+light_burn = string[]
+
+[$actor_thd]
+invulnerable_time = f32
+killing_hit_treshold = f32
+last_chance_health = f32
+
+[$actor_hud]
+ancor_0 = string
+ancor_1 = string
+orientation = vector
+position = vector
+visual = string
+
+[$stalker_condition]
+bleeding_v = f32
+health_hit_part = f32
+health_restore_v = f32
+limping_threshold = f32
+min_wound_size = f32
+morale_v = f32
+power_hit_part = f32
+psy_health_v = f32
+radiation_health_v = f32
+radiation_v = f32
+satiety_critical = f32
+satiety_health_v = f32
+satiety_power_v = f32
+satiety_v = f32
+sleep_health = f32
+sleep_power = f32
+sleep_psy_health = f32
+sleep_radiation = f32
+sleep_satiety = f32
+use_limping_state = { enum = [on, off] }
+wound_incarnation_v = f32
+
+[$stalker]:$spawn_object,$common_ph_friction_params_on_npc_death,$stalker_shared
+DynamicHitCount = u32
+DynamicObjectsCount = u32
+DynamicSoundsCount = u32
+GroupControlSection = string
+Health = f32
+LegsCount = u8
+MaxHealthValue = f32
+SpaceRestrictionSection = string
+attachable_items = string
+body_parts_section_id = section
+can_select_items = { enum = [on, off] }
+community = ?string
+condition_sect = section
+corpse_visual = string
+critical_wound_decrease_quant = f32
+critical_wound_threshold = f32
+critical_wound_weights = f32[]
+crouch_type = { enum = [-1, 0, 1] }
+current_level_going_speed = f32
+damage = string
+destroyed_vis_name = string
+disp_run_crouch = f32
+disp_run_stand = f32
+disp_stand_crouch = f32
+disp_stand_crouch_zoom = f32
+disp_stand_stand = f32
+disp_stand_stand_zoom = f32
+disp_walk_crouch = f32
+disp_walk_stand = f32
+distance_to_search_for_artefacts = f32
+ef_creature_type = u8
+eye_fov = f32
+eye_range = f32
+far_plane_factor = f32
+fire_queue_section = section
+fog_density_factor = f32
+foot_bones = section
+going_item_detect_probability = f32
+going_speed = f32
+hit_power = f32
+hit_type = { enum = [strike] }
+ignore_monster_threshold = f32
+immunities_sect = section
+inv_max_weight = f32
+kill_burst = ?string
+killer_clsids = string
+material = string
+max_ignore_distance = f32
+max_item_mass = f32
+max_left_torso_angle = f32
+max_right_torso_angle = f32
+money = u32
+movement_speeds = section
+panic_threshold = f32
+power_fx_factor = f32
+random_death_animations = ?string[]
+search_item_detect_probability = f32
+search_speed = f32
+self_decrease_factor = f32
+self_decrease_quant = u8
+self_sound_factor = f32
+set_visual = ?string
+smart_terrain_choose_interval = string
+sound_perceive_section = section
+sound_threshold = f32
+spec_rank = { enum = [novice, experienced, master, veteran, regular], optional = true }
+species = string
+step_params = string
+terrain = u8[]
+time_to_search_for_artefacts = u32
+use_single_item_rule = { enum = [on, off] }
+vision_danger_section = section
+vision_free_section = section

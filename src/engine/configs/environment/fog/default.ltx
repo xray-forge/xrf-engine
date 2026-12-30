@@ -1,5 +1,5 @@
 [volume]
-$scheme = $fog_volume
+$schema = $fog_volume
 EmittersNum = 1
 ; Hemi = 0.2
 ; ConfinementScale = 0.06
@@ -11,7 +11,7 @@ Decay = 0.994
 ; Voxel dimensions: 70x70x70
 
 [emitter00]
-$scheme = $fog
+$schema = $fog
 Type = SimpleGaussian
 Position = 35.0, 34.0, 7.0
 Radius = 0.15
@@ -23,7 +23,7 @@ ApplyDensity = 1
 ApplyImpulse = 1
 
 [emitter01]
-$scheme = $fog
+$schema = $fog
 Type = SimpleDraught
 ; Type = SimpleGaussian
 Position = 61.0, 58.0, 18.0
@@ -34,14 +34,14 @@ FlowDirection = 0.0, 0.0, 0.5
 Density = 1.0
 DraughtPeriod = 10.0
 DraughtPhase = 0.0
-$scheme = $fog
+$schema = $fog
 DraughtAmp = 0.5 ; a�������� ��������� [FlowSpeed*(1-DraughtAmp)..FlowSpeed*(1+DraughtAmp)]
-$scheme = $fog
+$schema = $fog
 ApplyDensity = 0
 ApplyImpulse = 1
 
 [emitter02]
-$scheme = $fog
+$schema = $fog
 Type = SimpleGaussian
 ; Position = 35.0, 10.0, 40.0
 ; WorldPosition = 76.736, -16.126, 75.767

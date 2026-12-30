@@ -1,38 +1,32 @@
 [logic@lost_merc_leader]
-$scheme = $logic
 suitable = {=check_npc_name(zat_b103_lost_merc_leader) !surge_started}
 active = walker@leader
 prior = 200
 on_death = death
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %=stop_sound +zat_b103_merc_fight =set_squad_goodwill(zat_b103_lost_merc_squad1:enemy)%
 
 [walker@def]
-$scheme = $walker
 on_info66 = {+zat_b103_merc_fight} walker@nil_fight %=stop_sound%
 on_info77 = {+zat_b103_actor_warned_by_merc -zat_b103_warned_by_mercs_saved} %+zat_b103_warned_by_mercs_saved =scenario_autosave(st_save_zat_b103_warned_by_mercs)%
 
 [remark@def]
-$scheme = $remark
 on_info66 = {+zat_b103_merc_fight} walker@nil_fight %=stop_sound%
 on_info77 = {+zat_b103_actor_warned_by_merc -zat_b103_warned_by_mercs_saved} %+zat_b103_warned_by_mercs_saved =scenario_autosave(st_save_zat_b103_warned_by_mercs)%
 
 [walker@force_maj]:walker@def
-$scheme = $walker
 path_walk = lost_merc_leader_walk
 path_look = lost_merc_leader_look
 on_actor_not_in_zone = zat_b103_sr_def_restr | walker@leader %=stop_sound -zat_b103_force_maj +zat_b103_force_maj_after%
 
 [walker@nil_fight]
-$scheme = $walker
 path_walk = lost_merc_leader_walk
 path_look = lost_merc_leader_look
 on_info = {-zat_b103_actor_enemy} %=set_squad_goodwill(zat_b103_lost_merc_squad1:enemy) +zat_b103_actor_enemy%
 
 [walker@leader]:walker@def
-$scheme = $walker
 path_walk = lost_merc_leader_walk
 path_look = lost_merc_leader_look
 def_state_moving1 = sprint
@@ -46,7 +40,6 @@ on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} wa
 on_info5 = {+zat_b103_force_maj_after} %-zat_b103_force_maj_after%
 
 [remark@warn1]:remark@def
-$scheme = $remark
 target = story | actor
 anim = threat_na
 meet = no_meet
@@ -59,7 +52,6 @@ meet = no_meet
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@warn2]:remark@def
-$scheme = $remark
 target = story | actor
 anim = threat_na
 meet = no_meet
@@ -71,7 +63,6 @@ on_actor_not_in_zone = zat_b103_sr_def_restr | walker@leader %=stop_sound%
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@count]:remark@def
-$scheme = $remark
 target = story | actor
 anim = threat_na
 meet = no_meet
@@ -83,7 +74,6 @@ on_actor_not_in_zone = zat_b103_sr_def_restr | walker@leader %=stop_sound -zat_b
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@pause_meet]:remark@def
-$scheme = $remark
 target = story | actor
 anim = guard
 on_game_timer = 20 | {+zat_b103_actor_came_armed} %=play_sound(zat_b103_merc_come_here_now) -zat_b103_actor_came_armed -zat_b103_warning%
@@ -96,7 +86,6 @@ meet = no_meet
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@meet_use]:remark@def
-$scheme = $remark
 target = story | actor
 anim = guard
 meet = meet
@@ -109,7 +98,6 @@ on_actor_not_in_zone = zat_b103_sr_def_restr | walker@leader %=stop_sound%
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@watch_forbidden]:remark@def
-$scheme = $remark
 target = story | actor
 anim = guard
 on_info = {+zat_b103_merc_task_done} remark@watch
@@ -123,7 +111,6 @@ meet = meet
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@watch_forbidden_fail]:remark@def
-$scheme = $remark
 target = story | actor
 anim = threat_na
 on_info = {-zat_b103_actor_warned_inside} %=play_sound(zat_b103_merc_warning)%, remark@watch_forbidden_fail_warned
@@ -135,7 +122,6 @@ meet = no_meet
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@watch_forbidden_fail_warned]:remark@def
-$scheme = $remark
 anim = guard
 on_timer = 5000 | {-zat_b103_actor_left_yard !has_enemy} %+zat_b103_merc_fight%
 on_actor_not_in_zone = zat_b103_merc_inside_yard | {!actor_has_weapon} remark@watch_forbidden %+zat_b103_actor_left_yard =reset_sound_npc%
@@ -143,7 +129,6 @@ meet = no_meet
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@watch_forbidden_meet_use]:remark@def
-$scheme = $remark
 target = story | actor
 anim = guard
 on_info = {+zat_b103_merc_task_done} remark@watch
@@ -156,7 +141,6 @@ on_actor_not_in_zone = zat_b103_sr_def_restr | walker@leader %=stop_sound%
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [remark@watch]:remark@def
-$scheme = $remark
 target = story | actor
 anim = guard
 meet = meet
@@ -165,7 +149,6 @@ on_info2 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} wa
 on_actor_not_in_zone = zat_b103_sr_def_restr | walker@leader %=stop_sound%
 
 [remark@watch_fail]:remark@def
-$scheme = $remark
 target = story | actor
 anim = threat_na
 on_info = {=actor_has_weapon -zat_b103_merc_hide_weapon_1_done} %=play_sound(zat_b103_merc_hide_weapon_1) +zat_b103_merc_hide_weapon_1_done%
@@ -174,7 +157,7 @@ meet = no_meet
 on_info4 = {=has_enemy !is_enemy_actor =actor_in_zone(zat_b103_sr_def_restr)} walker@force_maj %=stop_sound +zat_b103_force_maj%
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = guard_na
 close_distance = 20
 close_victim = actor

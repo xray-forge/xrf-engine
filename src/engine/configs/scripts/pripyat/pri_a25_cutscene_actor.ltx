@@ -1,9 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = walker@start
 
 [walker@start]
-$scheme = $walker
 meet = no_meet
 use_camp = false
 combat_ignore_cond = true
@@ -18,7 +17,6 @@ def_state_standing = wait_rac
 on_game_timer = 60 | walker@talk_rac_actor
 
 [walker@talk_rac_actor]
-$scheme = $walker
 meet = no_meet
 use_camp = false
 combat_ignore_cond = true

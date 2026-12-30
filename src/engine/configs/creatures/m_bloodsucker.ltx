@@ -218,7 +218,7 @@ vision_free_section = bloodsucker_vision_free
 vision_danger_section = bloodsucker_vision_danger
 
 [bloodsucker_vision_free]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.4
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -230,7 +230,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [bloodsucker_vision_danger]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.4
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -335,7 +335,7 @@ stand_steal_0 = 2, 0.15, 0.2, 0.50, 0.2,
 ; stand_drag_0 = 1, 0.2, 1.0, 0.25, 0.7,
 
 [m_bloodsucker_attack_params]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, top, bottom) | Test Dist
 ; Left hand Strike
 stand_attack_0 = 0.30, 0.3, 50, 3.5, 2.0, 0.5, -0.6, 0.6, -0.6, 0.6, 2.2
@@ -349,7 +349,7 @@ stand_run_attack_left_0 = 0.30, 0.4, 50, 3.5, 2.0, 0.5, -1.0, 1.0, -1.0, 1.0, 2.
 stand_run_attack_right_0 = 0.30, 0.4, 50, 3.5, 2.0, 0.5, -1.0, 1.0, -1.0, 1.0, 2.5
 
 [bloodsucker_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.1
 strike_immunity = 0.1
 shock_immunity = 0.1
@@ -361,7 +361,7 @@ explosion_immunity = 0.1
 fire_wound_immunity = 0.7
 
 [m_bloodsucker_vampire_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.08
 duality_v = 0.06
 blur = 0.71
@@ -374,7 +374,7 @@ color_gray = 0.333,0.333,0.333
 color_add = 0,0,0
 
 [m_bloodsucker_attack_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.08
 duality_v = 0.06
 blur = 0.01
@@ -395,7 +395,7 @@ ce_period_number = 2.0 ; 3.0
 ce_power = 3.0 ; 0.7 ; power
 
 [bloodsucker_protections]
-$scheme = $monster_protections
+$schema = $monster_protections
 skin_armor = 0.5
 hit_fraction_monster = 0.3
 
@@ -414,7 +414,7 @@ protections_sect = bloodsucker_protections
 invisibility_activate_delay = 5000
 
 [bloodsucker_immunities_weak]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.1
 strike_immunity = 0.1
 shock_immunity = 0.1
@@ -454,7 +454,7 @@ invisibility_activate_delay = 3500
 protections_sect = bloodsucker_protections
 
 [bloodsucker_immunities_normal]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.1
 strike_immunity = 0.1
 shock_immunity = 0.1
@@ -466,7 +466,7 @@ explosion_immunity = 0.5
 fire_wound_immunity = 0.65
 
 [bloodsucker_attack_params_normal]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, top, bottom) | Test Dist
 ; Left hand Strike
 stand_attack_0 = 0.30, 0.8, 50, 3.5, 2.0, 0.5, -1.0, 1.0, -1.0, 1.0, 2.5
@@ -496,7 +496,7 @@ invisibility_activate_delay = 1500
 protections_sect = bloodsucker_protections
 
 [bloodsucker_immunities_strong]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.05
 strike_immunity = 0.05
 shock_immunity = 0.05
@@ -508,7 +508,7 @@ explosion_immunity = 0.2
 fire_wound_immunity = 0.5
 
 [bloodsucker_attack_params_strong]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, top, bottom) | Test Dist
 ; Left hand Strike
 stand_attack_0 = 0.30, 0.9, 50, 3.5, 2.0, 0.5, -1.0, 1.0, -1.0, 1.0, 2.5

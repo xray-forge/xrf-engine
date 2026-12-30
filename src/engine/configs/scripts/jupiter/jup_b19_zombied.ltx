@@ -1,5 +1,4 @@
 [logic@work1]
-$scheme = $logic
 active = walker@zombied1
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -7,7 +6,6 @@ on_hit = hit1
 on_death = death1
 
 [walker@zombied1] ; :walker@z
-$scheme = $walker
 path_walk = zombied1_1_walk
 path_look = zombied1_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -23,15 +21,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit1]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death1]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work2]
-$scheme = $logic
 active = walker@zombied2
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -39,7 +36,6 @@ on_hit = hit2
 on_death = death2
 
 [walker@zombied2]
-$scheme = $walker
 path_walk = zombied2_1_walk
 path_look = zombied2_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -55,15 +51,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit2]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death2]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work3]
-$scheme = $logic
 active = walker@zombied3
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -71,7 +66,6 @@ on_hit = hit3
 on_death = death3
 
 [walker@zombied3]
-$scheme = $walker
 path_walk = zombied3_1_walk
 path_look = zombied3_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -87,15 +81,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit3]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death3]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work4]
-$scheme = $logic
 active = walker@zombied4
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -103,7 +96,6 @@ on_hit = hit4
 on_death = death4
 
 [walker@zombied4]
-$scheme = $walker
 path_walk = zombied4_1_walk
 path_look = zombied4_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -119,15 +111,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit4]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death4]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work5]
-$scheme = $logic
 active = walker@zombied5
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -135,7 +126,6 @@ on_hit = hit5
 on_death = death5
 
 [walker@zombied5]
-$scheme = $walker
 path_walk = zombied5_1_walk
 path_look = zombied5_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -151,15 +141,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit5]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death5]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work6]
-$scheme = $logic
 active = walker@zombied6
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -167,7 +156,6 @@ on_hit = hit6
 on_death = death6
 
 [walker@zombied6]
-$scheme = $walker
 path_walk = zombied6_1_walk
 path_look = zombied6_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -183,15 +171,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit6]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death6]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work7]
-$scheme = $logic
 active = walker@zombied7
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -199,7 +186,6 @@ on_hit = hit7
 on_death = death7
 
 [walker@zombied7]
-$scheme = $walker
 path_walk = zombied7_1_walk
 path_look = zombied7_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -215,15 +201,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit7]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death7]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work8]
-$scheme = $logic
 active = walker@zombied8
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -231,7 +216,6 @@ on_hit = hit8
 on_death = death8
 
 [walker@zombied8]
-$scheme = $walker
 path_walk = zombied8_1_walk
 path_look = zombied8_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -247,15 +231,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit8]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death8]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work9]
-$scheme = $logic
 active = walker@zombied9
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -263,7 +246,6 @@ on_hit = hit9
 on_death = death9
 
 [walker@zombied9]
-$scheme = $walker
 path_walk = zombied9_1_walk
 path_look = zombied9_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -279,15 +261,14 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [hit9]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death9]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [logic@work10]
-$scheme = $logic
 active = walker@zombied10
 suitable = {=check_npc_name(jup_b19_zombied) +jup_b19_destroy_yar} true, {=target_squad_name(jup_b6_zombie_squad_)} true
 prior = 35
@@ -295,7 +276,6 @@ on_hit = hit10
 on_death = death10
 
 [walker@zombied10]
-$scheme = $walker
 path_walk = zombied10_1_walk
 path_look = zombied10_1_look
 on_actor_dist_le_nvis = 5 | {-jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%
@@ -311,19 +291,19 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 
 [hit10]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -jup_b19_actor_damaged_zombied} %+jup_b19_actor_damaged_zombied%, {=hitted_by(jup_b19_merc_1:jup_b19_merc_2:jup_b19_merc_3:jup_b19_merc_4:jup_b19_merc_5)} %+jup_b19_mercs_damaged_zombied%
 
 [death10]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(zombied_dead)%
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil

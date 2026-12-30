@@ -1,7 +1,7 @@
 [zone_mine_electric]:zone_base
 $def_sphere = 2
 $prefetch = 16
-$scheme = $zone
+$schema = $zone
 GroupControlSection = spawn_group_zone
 accamulate_time = 1500
 attenuation = 1
@@ -48,53 +48,53 @@ shape_edge_color = 32, 32, 32, 255
 shape_transp_color = 255, 0, 0, 60
 
 [zone_mine_electric_weak]:zone_mine_electric
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mine_electric_weak"
 max_start_power = 0.8
 
 [zone_mine_electric_average]:zone_mine_electric
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mine_electric_average"
 max_start_power = 0.8
 
 [zone_mine_electric_strong]:zone_mine_electric
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mine_electric_strong"
 max_start_power = 0.8
 
 [zone_mine_static]:zone_base
-$scheme = $zone
+$schema = $zone
 idle_particles = anomaly2\electra_idle
 postprocess = postprocess_electra_mine
 
 [zone_mine_static_weak]:zone_mine_electric_weak,zone_mine_static
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_static_weak"
 
 [zone_mine_static_average]:zone_mine_electric_average,zone_mine_static
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_static_average"
 
 [zone_mine_static_strong]:zone_mine_electric_strong,zone_mine_static
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_static_strong"
 
 [zone_witches_galantine]:zone_mine_electric
-$scheme = $zone
+$schema = $zone
 idle_particles = anomaly2\electra_idle
 postprocess = postprocess_electra
 
 [zone_witches_galantine_weak]:zone_witches_galantine
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\witches_galantine_weak"
 max_start_power = 0.50
 
 [zone_witches_galantine_average]:zone_witches_galantine
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\witches_galantine_average"
 max_start_power = 1.20
 
 [zone_witches_galantine_strong]:zone_witches_galantine
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\witches_galantine_strong"
 max_start_power = 2.00

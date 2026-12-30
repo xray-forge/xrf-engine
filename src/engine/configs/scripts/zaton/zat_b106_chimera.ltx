@@ -1,5 +1,4 @@
 [logic@zat_b106_chimera]
-$scheme = $logic
 suitable = {=check_npc_name(zat_b106_chimera)} true
 active = mob_walker@sleep
 monster_job = true
@@ -8,7 +7,6 @@ on_hit = hit
 prior = 200
 
 [mob_walker@sleep]
-$scheme = $mob_walker
 path_walk = zat_b106_sleeper_chimera_walk
 path_look = zat_b106_sleeper_chimera_look
 out_restr = zat_b106_chimera_restr
@@ -29,7 +27,6 @@ show_spot = false
 danger = danger
 
 [mob_home@fight]
-$scheme = $mob_home
 path_home = zat_b106_chimera_home
 aggressive = true
 out_restr = zat_b106_chimera_restr
@@ -42,7 +39,6 @@ on_game_timer = 3 | mob_home@fight_2
 combat_ignore_cond = {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
 
 [mob_home@fight_2]
-$scheme = $mob_home
 path_home = zat_b106_chimera_home
 aggressive = true
 out_restr = zat_b106_chimera_restr
@@ -52,13 +48,13 @@ npc_friendly = false
 combat_ignore_cond = {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+zat_b106_chimera_dead%
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor =hitted_on_bone(head_boss:boss_jaw:brow:ear_r:eye_l:eye_r:) -zat_b106_one_shot} %+zat_b106_one_shot +zat_b108_actor_damaged_chimera +zat_b106_ahtung%, {=hit_by_actor !hitted_on_bone(head_boss:boss_jaw:brow:ear_r:eye_l:eye_r:) -zat_b108_actor_damaged_chimera} %+zat_b108_actor_damaged_chimera%

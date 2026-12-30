@@ -1,16 +1,14 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_door@close
 
 [ph_door@close]
-$scheme = $ph_door
 locked = false
 closed = true
 tip_open = tip_door_open
 on_use = ph_door@open %+pri_b304_tushkan_4%
 
 [ph_door@open]
-$scheme = $ph_door
 locked = false
 closed = false
 tip_close = tip_door_close

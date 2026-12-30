@@ -1,16 +1,13 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_idle@1
 
 [ph_idle@1]
-$scheme = $ph_idle
 on_info = {+jup_b205_pass_code_valide} ph_idle@2
 tips = jup_b205_tip_door_closed
 
 [ph_idle@2]
-$scheme = $ph_idle
 on_use = %+jup_b205_open_the_door% ph_idle@end
 tips = jup_b205_tip_door_decode
 
 [ph_idle@end]
-$scheme = $ph_idle

@@ -1,5 +1,4 @@
 [logic@jup_b6_scientist_nuclear_physicist]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b6_scientist_nuclear_physicist)} true
 trade = managers\trade\trade_jup_b6_scientist_nuclear_physicist.ltx
 prior = 200
@@ -7,7 +6,6 @@ active = walker@meet
 level_spot = trader
 
 [walker@meet]
-$scheme = $walker
 path_walk = nuc_walk
 path_look = nuc_look
 def_state_standing = wait_trade
@@ -24,7 +22,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet@default]
-$scheme = $meet
 close_snd_hello = jup_b6_scientist_nuclear_physicist_greeting
 close_snd_bye = jup_b6_scientist_nuclear_physicist_farewell
 close_anim = nil

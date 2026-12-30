@@ -1,26 +1,21 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_idle@wait
 
 [sr_idle@actor_spawn]
-$scheme = $sr_idle
 on_info = {+pri_b305_4_cam_actor} sr_idle@timer_cam4 %=run_postprocess(black:8811:true) =disable_ui%
 on_info2 = {+pri_b305_5_cam_actor} sr_idle@timer_cam5 %=create_cutscene_actor_with_weapon(pri_b305_actor_visual_5:pri_a28_cutscene_actor_base_walk:0:90)%
 
 [sr_idle@wait]
-$scheme = $sr_idle
 on_actor_inside = {+pri_b305_third_cam_end} sr_idle@timer %=run_postprocess(fade_in:8810) +pri_b305_quest_completed +pri_a16_wait_for_stalkers =create_cutscene_actor_with_weapon(pri_b305_actor_visual_4:pri_a16_pri_b305_actor_strelok_operation_walk:0:0:3)%
 
 [sr_idle@timer]
-$scheme = $sr_idle
 on_game_timer = 10 | {+leader_achievement_gained} sr_idle@actor_spawn %=create_squad_member(pri_b305_strelok_strong:pri_a16_military_squad:pri_a16_pri_b305_strelok_spawn) +pri_b305_forth_cam_start +pri_b305_4_cam_actor%, sr_idle@actor_spawn %=run_postprocess(black:8811:true) =create_squad_member(pri_b305_strelok:pri_a16_military_squad:pri_a16_pri_b305_strelok_spawn) +pri_b305_forth_cam_start +pri_b305_4_cam_actor%
 
 [sr_idle@timer_cam4]
-$scheme = $sr_idle
 on_game_timer = 20 | sr_cutscene@cam4 %=stop_postprocess(8811) =stop_postprocess(8810)%
 
 [sr_cutscene@cam4]
-$scheme = $sr_cutscene
 point = pri_a28_cutscene_actor_base_walk
 look = pri_a16_pri_b305_kovalskiy_walk
 cam_effector = scenario_cam\pripyat\pri_b305_catscene_4_strelok_came
@@ -33,15 +28,12 @@ on_signal = sound_end | {-pri_b305_strelok_give_up_done_end} %+pri_b305_strelok_
 on_signal2 = cameff_end | sr_idle@timer2 %+pri_b305_forth_cam_end =run_postprocess(black:8812:true)%
 
 [sr_idle@timer2]
-$scheme = $sr_idle
 on_game_timer = 20 | sr_idle@actor_spawn %+pri_b305_fifth_cam_start +pri_b305_5_cam_actor%
 
 [sr_idle@timer_cam5]
-$scheme = $sr_idle
 on_game_timer = 40 | sr_cutscene@cam5_1 %=stop_postprocess(8812)%
 
 [sr_cutscene@cam5_1]
-$scheme = $sr_cutscene
 point = pri_a28_cutscene_actor_base_walk
 look = pri_a16_pri_b305_kovalskiy_walk
 cam_effector = pri_b305_camera_5
@@ -52,17 +44,13 @@ on_signal = cameff_end | sr_idle@keeper_of_secrets_archievement %+pri_b305_fifth
 ; *************************************************************************************************************
 
 [sr_idle@keeper_of_secrets_archievement]
-$scheme = $sr_idle
 on_info = {+leader_achievement_gained} sr_idle@mysquad_regeneration_timer, sr_idle@nil
 
 [sr_idle@mysquad_regeneration_timer]
-$scheme = $sr_idle
 on_game_timer = 150 | sr_idle@mysquad_regeneration
 
 [sr_idle@mysquad_regeneration]
-$scheme = $sr_idle
 on_info = sr_idle@mysquad_regeneration_timer %=heal_squad(pri_a16_military_squad)%
 ; *************************************************************************************************************
 
 [sr_idle@nil]
-$scheme = $sr_idle

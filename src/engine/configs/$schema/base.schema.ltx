@@ -1,0 +1,100 @@
+[$hud_base]
+aim_hud_offset_pos = vector
+aim_hud_offset_rot = vector
+aim_hud_offset_pos_16x9 = vector
+aim_hud_offset_rot_16x9 = vector
+gl_hud_offset_pos_16x9 = vector
+gl_hud_offset_rot_16x9 = vector
+gl_hud_offset_pos = vector
+gl_hud_offset_rot = vector
+lean_hud_offset_pos = vector
+lean_hud_offset_rot = vector
+* = any
+
+[$spawn_object]
+$npc = { enum = [on, off], optional = true }
+$prefetch = ?u8
+$spawn = ?string
+GroupControlSection = ?string
+cform = string
+character_profile = ?string
+class = string
+custom_data = ?string
+script_binding = ?string
+story_id = ?string
+visual = string
+* = any
+
+[$spawn_group]
+$npc = { enum = [on, off], optional = true }
+GroupControlSection = string
+Human = { enum = [on, off], optional = true }
+class = string
+monster_section = section
+
+[$immunities]
+burn_immunity = f32
+chemical_burn_immunity = f32
+explosion_immunity = f32
+fire_wound_immunity = f32
+radiation_immunity = f32
+shock_immunity = f32
+strike_immunity = f32
+telepatic_immunity = f32
+wound_2_immunity = ?f32
+wound_immunity = f32
+
+[$identity_immunities]
+immunities_sect = section
+slot = i8
+description = string
+default_to_ruck = bool
+sprint_allowed = bool
+control_inertion_factor = f32
+zoom_rotate_time = ?f32
+* = any
+
+[$effector_params]
+blur = f32
+ce_amplitude = ?f32
+ce_period_number = ?f32
+ce_power = ?f32
+ce_time = ?f32
+color_add = vector
+color_base = vector
+color_gray = vector
+duality_h = f32
+duality_v = f32
+gray = f32
+noise_fps = u8
+noise_grain = f32
+noise_intensity = f32
+time = ?f32
+time_attack = ?f32
+time_release = ?f32
+
+[$common_ph_friction_params_on_npc_death]
+ph_after_death_velocity_factor = f32
+ph_character_have_wounded_state = bool
+ph_pelvis_factor_low_pose_detect = f32
+ph_skel_fatal_impulse_factor = f32
+ph_skel_shot_up_factor = f32
+ph_skeleton_airr_ang_factor = f32
+ph_skeleton_airr_lin_factor = f32
+ph_skeleton_ddelay = f32
+ph_skeleton_hinger_factor1 = f32
+ph_skeleton_skin_ddelay = f32
+ph_skeleton_skin_ddelay_after_wound = f32
+ph_skeleton_skin_friction_end = f32
+ph_skeleton_skin_friction_start = f32
+
+[$alife_base]
+Health = f32
+Human = { enum = [on, off] }
+MaxSpeed = f32
+MinSpeed = f32
+Scheduled = { enum = [on, off] } ; todo: Probably not used
+current_level_going_speed = ?f32
+going_speed = f32
+search_speed = f32
+* = any

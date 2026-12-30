@@ -1,9 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_door@closed
 
 [ph_door@closed]
-$scheme = $ph_door
 closed = true
 locked = false
 on_use = ph_door@open %+pri_a16_base_main_door_open%
@@ -13,7 +12,6 @@ on_info3 = {+pri_a16_base_main_door_open !is_door_blocked_by_npc} ph_door@open
 on_info4 = {+pri_b305_third_cam_go -pri_b305_quest_completed} ph_door@closed_b305
 
 [ph_door@open]
-$scheme = $ph_door
 closed = false
 locked = false
 on_use = {-pri_b305_door_worked} ph_door@closed %-pri_a16_base_main_door_open%
@@ -24,7 +22,6 @@ on_info4 = {+pri_b305_third_cam_go -pri_b305_fifth_cam_end -pri_b305_door_worked
 on_game_timer = 35 | {!is_door_blocked_by_npc -pri_b305_door_worked} ph_door@closed %-pri_a16_base_main_door_open%
 
 [ph_door@locked]
-$scheme = $ph_door
 closed = true
 locked = true
 on_info = {=check_smart_alarm_status(pri_a16:normal)} ph_door@closed
@@ -34,7 +31,6 @@ snd_open_start = trader_door_locked
 tip_open = tip_door_closed_hide_weapon
 
 [ph_door@locked_alarm]
-$scheme = $ph_door
 closed = true
 locked = true
 on_info = {=check_smart_alarm_status(pri_a16:normal)} ph_door@closed
@@ -43,7 +39,6 @@ snd_open_start = trader_door_locked
 tip_open = tip_door_closed_base_alarm
 
 [ph_door@locked_pri_a28]
-$scheme = $ph_door
 closed = true
 locked = true
 on_info = {+pri_a28_update_task_cover_strelok} ph_door@open_regular %+pri_a16_base_main_door_open%
@@ -51,7 +46,6 @@ snd_open_start = trader_door_locked
 not_for_npc = true
 
 [ph_door@closed_b305]
-$scheme = $ph_door
 closed = true
 locked = false
 on_use = ph_door@open %+pri_a16_base_main_door_open +pri_b305_door_worked =disable_ui =teleport_actor(pri_a16_pri_b305_strelok_operation_look)%
@@ -59,7 +53,6 @@ on_info = {+pri_b305_door_worked} ph_door@open
 not_for_npc = true
 
 [ph_door@closed_regular]
-$scheme = $ph_door
 closed = true
 locked = false
 on_use = ph_door@open_regular %+pri_a16_base_main_door_open%
@@ -67,7 +60,6 @@ on_info = {-pri_a16_wait_for_stalkers} ph_door@locked
 on_info2 = {+pri_a16_base_main_door_open !is_door_blocked_by_npc} ph_door@open_regular
 
 [ph_door@open_regular]
-$scheme = $ph_door
 closed = false
 locked = false
 on_use = ph_door@closed_regular %-pri_a16_base_main_door_open%

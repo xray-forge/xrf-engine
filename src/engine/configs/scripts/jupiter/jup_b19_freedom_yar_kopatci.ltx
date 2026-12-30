@@ -1,5 +1,4 @@
 [logic@freedom_yar]
-$scheme = $logic
 active = walker@start
 suitable = {=check_npc_name(jup_b19_freedom_yar)}
 post_combat_time = 0,0
@@ -8,7 +7,6 @@ on_death = death
 on_hit = hit
 
 [walker@gen]
-$scheme = $walker
 def_state_moving = patrol
 def_state_standing = guard_na
 combat_ignore_cond = {=check_enemy_name(jup_b19_zombied_1) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(jup_b19_zombied_2) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
@@ -21,7 +19,6 @@ on_info2 = {+jup_b19_yar_enemy_or_dead =is_alive} %=kill_npc%
 on_offline = {-jup_b19_yar_enemy_or_dead} %+jup_b19_yar_enemy_or_dead%
 
 [camper@gen]
-$scheme = $camper
 radius = 1
 def_state_moving = rush
 ; def_state_standing = rush
@@ -38,7 +35,6 @@ on_info2 = {+jup_b19_yar_enemy_or_dead =is_alive} %=kill_npc%
 on_offline = {-jup_b19_yar_enemy_or_dead} %+jup_b19_yar_enemy_or_dead%
 
 [walker@start] ; :walker@gen
-$scheme = $walker
 path_walk = yar_1_walk
 path_look = yar_1_look
 on_info = {=see_actor -jup_b19_arrived} %+jup_b19_arrived%
@@ -54,7 +50,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@meet] ; :walker@gen
-$scheme = $walker
 path_walk = yar_1_walk
 path_look = yar_1_look
 on_info = {+jup_b19_following_yar} walker@move_to_position
@@ -69,7 +64,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@move_to_position]:walker@gen
-$scheme = $walker
 path_walk = yar_2_walk
 path_look = yar_2_look
 on_info = {+jup_b19_actor_damaged_zombied} camper@move_to_position %=play_sound(jup_b19_freedom_yar_zombie_hit)%
@@ -77,7 +71,6 @@ on_signal = point2 | walker@move_to_position_2
 meet = no_meet
 
 [walker@move_to_position_2]:walker@gen
-$scheme = $walker
 path_walk = yar_3_walk
 path_look = yar_3_look
 on_info = {+jup_b19_actor_damaged_zombied} camper@move_to_position %=play_sound(jup_b19_freedom_yar_zombie_hit)%
@@ -85,7 +78,6 @@ on_signal = point3 | walker@move_to_position_3 %=play_sound(jup_b19_freedom_yar_
 meet = no_meet
 
 [walker@move_to_position_3]:walker@gen
-$scheme = $walker
 path_walk = yar_4_walk
 path_look = yar_4_look
 on_info = {+jup_b19_actor_damaged_zombied} camper@move_to_position %=play_sound(jup_b19_freedom_yar_zombie_hit)%
@@ -93,7 +85,6 @@ on_signal = point4 | walker@move_to_position_4 %=play_sound(jup_b19_freedom_yar_
 meet = no_meet
 
 [walker@move_to_position_4]:walker@gen
-$scheme = $walker
 path_walk = yar_5_walk
 path_look = yar_5_look
 on_info = {+jup_b19_actor_damaged_zombied} camper@move_to_position %=play_sound(jup_b19_freedom_yar_zombie_hit)%
@@ -101,7 +92,6 @@ on_signal = point5 | walker@move_to_position_9 %=play_sound(jup_b19_freedom_yar_
 meet = no_meet
 
 [walker@move_to_position_9]:walker@gen
-$scheme = $walker
 path_walk = yar_10_walk
 path_look = yar_10_look
 on_info = {+jup_b19_actor_damaged_zombied} camper@move_to_position %=play_sound(jup_b19_freedom_yar_zombie_hit)%
@@ -109,7 +99,6 @@ on_signal = point10 | walker@move_to_position_10
 meet = no_meet
 
 [walker@move_to_position_10]:walker@gen
-$scheme = $walker
 path_walk = yar_11_walk
 path_look = yar_11_look
 on_info = {+jup_b19_actor_damaged_zombied} camper@move_to_position %=play_sound(jup_b19_freedom_yar_zombie_hit)%
@@ -117,7 +106,6 @@ on_signal = point11 | walker@move_to_position_11
 meet = no_meet
 
 [walker@move_to_position_11]:walker@gen
-$scheme = $walker
 path_walk = yar_12_walk
 path_look = yar_12_look
 on_info = {+jup_b19_actor_damaged_zombied} camper@move_to_position %=play_sound(jup_b19_freedom_yar_zombie_hit)%
@@ -126,7 +114,6 @@ meet = no_meet
 out_restr = jup_b19_sr_actor_close_by_yar
 
 [camper@move_to_position]:camper@gen
-$scheme = $camper
 path_walk = yar_12_walk
 path_look = yar_12_look
 on_info = {=npc_in_zone(jup_b19_sr_actor_close_by_yar)} camper@move_to_position_12 ; walker@move_to_position_12
@@ -134,7 +121,6 @@ meet = no_meet
 out_restr = jup_b19_sr_actor_close_by_yar
 
 [camper@move_to_position_12]:camper@gen
-$scheme = $camper
 path_walk = yar_12_walk
 path_look = yar_15_look
 on_info = {!actor_in_zone(jup_b19_sr_actor_close_by_yar)} %=play_sound(jup_b19_freedom_yar_come_here)%, walker@timer_to_ready %+jup_b19_merc_spawned -jup_b19_actor_damaged_zombied%
@@ -142,7 +128,6 @@ meet = no_meet
 out_restr = jup_b19_sr_actor_close_by_yar
 
 [walker@timer_to_ready]
-$scheme = $walker
 path_walk = yar_12_walk
 path_look = yar_15_look
 def_state_standing = hide_na
@@ -157,7 +142,6 @@ corpse_detection_enabled = false
 out_restr = jup_b19_sr_actor_close_by_yar
 
 [walker@ready]
-$scheme = $walker
 path_walk = yar_12_walk
 path_look = yar_15_look
 combat_ignore_cond = {=check_enemy_name(jup_b19_zombied_1) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(jup_b19_zombied_2) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(jup_b19_merc)} true, {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
@@ -173,7 +157,6 @@ corpse_detection_enabled = false
 out_restr = jup_b19_sr_actor_close_by_yar
 
 [remark@fight]
-$scheme = $remark
 anim = hide_sniper_fire ; hide
 target = path | jup_b19_yar_15_look,0
 on_info = %=play_sound(jup_b19_freedom_yar_guessed_short)%
@@ -188,7 +171,6 @@ wounded = wounded
 out_restr = jup_b19_sr_actor_close_by_yar
 
 [camper@fight]
-$scheme = $camper
 path_walk = yar_12_walk
 path_look = yar_15_look
 radius = 0
@@ -211,7 +193,6 @@ corpse_detection_enabled = false
 out_restr = jup_b19_sr_actor_close_by_yar
 
 [walker@after_fire]
-$scheme = $walker
 path_walk = yar_13_walk
 path_look = yar_13_look
 def_state_moving = assault
@@ -228,7 +209,6 @@ corpse_detection_enabled = false
 ; out_restr = jup_b19_sr_actor_close_by_yar
 
 [remark@after_fire]
-$scheme = $remark
 anim = guard_na
 target = story | actor
 on_info = {-jup_b19_freedom_yar_explanations_done} %=play_sound(jup_b19_freedom_yar_explanations) +jup_b19_freedom_yar_explanations_done%
@@ -245,7 +225,6 @@ corpse_detection_enabled = false
 ; out_restr = jup_b19_sr_actor_close_by_yar
 
 [walker@after_remark]
-$scheme = $walker
 path_walk = yar_13_walk
 path_look = yar_13_look
 def_state_moving = patrol
@@ -263,7 +242,6 @@ corpse_detection_enabled = false
 ; out_restr = jup_b19_sr_actor_close_by_yar
 
 [walker@checkpoint]
-$scheme = $walker
 path_walk = yar_comeback_2_walk
 path_look = yar_comeback_2_look
 combat_ignore_cond = {=check_enemy_name(jup_b19_zombied_1) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(jup_b19_zombied_2) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
@@ -277,7 +255,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@go_to_yanov]
-$scheme = $walker
 path_walk = yar_comeback_1_walk
 path_look = yar_comeback_1_look
 combat_ignore_cond = {=check_enemy_name(jup_b19_zombied_1) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(jup_b19_zombied_2) -jup_b19_actor_damaged_zombied} true, {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
@@ -292,7 +269,6 @@ corpse_detection_enabled = false
 out_restr = jup_a6_sr_noweap
 
 [meet@hunter]
-$scheme = $meet
 close_anim = guard_na
 close_victim = actor
 close_distance = 3
@@ -305,7 +281,6 @@ allow_break = false
 meet_dialog = {+jup_b19_arrived -jup_b19_following_yar} jup_b19_freedom_yar_prepare_start
 
 [meet@final]
-$scheme = $meet
 close_anim = guard_na
 close_victim = actor
 close_distance = 3
@@ -319,7 +294,6 @@ allow_break = false
 meet_dialog = jup_b19_freedom_yar_done_start
 
 [meet@camper]
-$scheme = $meet
 close_distance = 0
 close_snd_hello = nil
 close_snd_bye = nil
@@ -329,7 +303,7 @@ abuse = false
 ; snd_on_use = {=has_enemy} meet_use_no_fight, nil
 
 [meet]
-$scheme = $meet
+$schema = $meet
 ; close_anim = guard
 close_victim = actor
 use = {=actor_enemy} false, true
@@ -338,7 +312,7 @@ trade_enable = false
 allow_break = false
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -346,7 +320,7 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 ignore_distance_grenade = 0
 ignore_distance_corpse = 0
@@ -354,9 +328,9 @@ ignore_distance_hit = 0
 ignore_distance_sound = 0
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {!actor_enemy} %=restore_health =stop_sound%, %=stop_sound%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+jup_b19_yar_enemy_or_dead =stop_sound%

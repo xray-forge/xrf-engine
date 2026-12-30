@@ -1,7 +1,6 @@
 #include "pas_b400_general.ltx"
 
 [logic@pas_b400_zulus_canalisation]
-$scheme = $logic
 active = walker@zulus_canalisation_1
 suitable = {=check_npc_name(pas_b400_zulus) -pas_b400_canalisation_done} true
 prior = 200
@@ -10,7 +9,6 @@ on_death = death@zulus
 post_combat_time = 0,0
 
 [walker@zulus_canalisation_1]:walker@zulus_def
-$scheme = $walker
 path_walk = zulus_1_walk
 path_look = zulus_1_look
 out_restr = pas_b400_sr_canalisation_1
@@ -18,7 +16,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_2} walker@zulus_canalisation_2
 
 [walker@zulus_canalisation_2]:walker@zulus_def
-$scheme = $walker
 path_walk = zulus_2_walk
 path_look = zulus_2_look
 out_restr = pas_b400_sr_canalisation_2
@@ -26,7 +23,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_3} walker@zulus_canalisation_3
 
 [walker@zulus_canalisation_3]:walker@zulus_def
-$scheme = $walker
 path_walk = zulus_3_walk
 path_look = zulus_3_look
 out_restr = pas_b400_sr_canalisation_3
@@ -34,7 +30,6 @@ on_info = {+pas_b400_sr_canalisation_2} walker@zulus_canalisation_2
 on_info2 = {+pas_b400_sr_canalisation_4} walker@zulus_canalisation_4
 
 [walker@zulus_canalisation_4]:walker@zulus_def
-$scheme = $walker
 path_walk = zulus_4_walk
 path_look = zulus_4_look
 out_restr = pas_b400_sr_canalisation_4
@@ -42,7 +37,6 @@ on_info = {+pas_b400_sr_canalisation_3} walker@zulus_canalisation_3
 on_info2 = {+pas_b400_sr_canalisation_5} walker@zulus_canalisation_5
 
 [walker@zulus_canalisation_5]:walker@zulus_def
-$scheme = $walker
 path_walk = zulus_5_walk
 path_look = zulus_5_look
 out_restr = pas_b400_sr_canalisation_5
@@ -51,7 +45,6 @@ on_info2 = {+pas_b400_sr_canalisation_6} walker@zulus_canalisation_6
 on_info3 = {-pas_b400_zulus_about_exit_1 =npc_in_zone(pas_b400_sr_canalisation_5)} %+pas_b400_zulus_about_exit_1 =play_sound(pas_b400_zulus_about_exit_1)%
 
 [walker@zulus_canalisation_6]:walker@zulus_def
-$scheme = $walker
 path_walk = zulus_6_walk
 path_look = zulus_6_look
 out_restr = pas_b400_sr_canalisation_6
@@ -59,14 +52,12 @@ on_info = {+pas_b400_sr_canalisation_5} walker@zulus_canalisation_5
 on_info2 = {+pas_b400_sr_canalisation_7} walker@zulus_canalisation_7
 
 [walker@zulus_canalisation_7]:walker@zulus_def
-$scheme = $walker
 path_walk = zulus_7_walk
 path_look = zulus_7_look
 out_restr = pas_b400_sr_canalisation_7
 on_info = {+pas_b400_sr_canalisation_6} walker@zulus_canalisation_6
 
 [logic@pas_b400_vano_canalisation]
-$scheme = $logic
 active = walker@vano_canalisation_1
 suitable = {=check_npc_name(pas_b400_vano) -pas_b400_canalisation_done} true
 prior = 200
@@ -75,7 +66,6 @@ on_death = death@vano
 post_combat_time = 0,0
 
 [walker@vano_canalisation_1]:walker@vano_def
-$scheme = $walker
 path_walk = vano_1_walk
 path_look = vano_1_look
 out_restr = pas_b400_sr_canalisation_1
@@ -83,7 +73,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_2} walker@vano_canalisation_2
 
 [walker@vano_canalisation_2]:walker@vano_def
-$scheme = $walker
 path_walk = vano_2_walk
 path_look = vano_2_look
 out_restr = pas_b400_sr_canalisation_2
@@ -91,7 +80,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_3} walker@vano_canalisation_3
 
 [walker@vano_canalisation_3]:walker@vano_def
-$scheme = $walker
 path_walk = vano_3_walk
 path_look = vano_3_look
 out_restr = pas_b400_sr_canalisation_3
@@ -99,7 +87,6 @@ on_info = {+pas_b400_sr_canalisation_2} walker@vano_canalisation_2
 on_info2 = {+pas_b400_sr_canalisation_4} walker@vano_canalisation_4
 
 [walker@vano_canalisation_4]:walker@vano_def
-$scheme = $walker
 path_walk = vano_4_walk
 path_look = vano_4_look
 out_restr = pas_b400_sr_canalisation_4
@@ -107,7 +94,6 @@ on_info = {+pas_b400_sr_canalisation_3} walker@vano_canalisation_3
 on_info2 = {+pas_b400_sr_canalisation_5} walker@vano_canalisation_5
 
 [walker@vano_canalisation_5]:walker@vano_def
-$scheme = $walker
 path_walk = vano_5_walk
 path_look = vano_5_look
 out_restr = pas_b400_sr_canalisation_5
@@ -115,7 +101,6 @@ on_info = {+pas_b400_sr_canalisation_4} walker@vano_canalisation_4
 on_info2 = {+pas_b400_sr_canalisation_6} walker@vano_canalisation_6
 
 [walker@vano_canalisation_6]:walker@vano_def
-$scheme = $walker
 path_walk = vano_6_walk
 path_look = vano_6_look
 out_restr = pas_b400_sr_canalisation_6
@@ -123,14 +108,12 @@ on_info = {+pas_b400_sr_canalisation_5} walker@vano_canalisation_5
 on_info2 = {+pas_b400_sr_canalisation_7} walker@vano_canalisation_7
 
 [walker@vano_canalisation_7]:walker@vano_def
-$scheme = $walker
 path_walk = vano_7_walk
 path_look = vano_7_look
 out_restr = pas_b400_sr_canalisation_7
 on_info = {+pas_b400_sr_canalisation_6} walker@vano_canalisation_6
 
 [logic@pas_b400_sokolov_canalisation]
-$scheme = $logic
 active = walker@sokolov_canalisation_1
 suitable = {=check_npc_name(pas_b400_sokolov) -pas_b400_canalisation_done} true
 prior = 200
@@ -139,7 +122,6 @@ on_death = death@sokolov
 post_combat_time = 0,0
 
 [walker@sokolov_canalisation_1]:walker@sokolov_def
-$scheme = $walker
 path_walk = sokolov_1_walk
 path_look = sokolov_1_look
 out_restr = pas_b400_sr_canalisation_1
@@ -147,7 +129,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_2} walker@sokolov_canalisation_2
 
 [walker@sokolov_canalisation_2]:walker@sokolov_def
-$scheme = $walker
 path_walk = sokolov_2_walk
 path_look = sokolov_2_look
 out_restr = pas_b400_sr_canalisation_2
@@ -155,7 +136,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_3} walker@sokolov_canalisation_3
 
 [walker@sokolov_canalisation_3]:walker@sokolov_def
-$scheme = $walker
 path_walk = sokolov_3_walk
 path_look = sokolov_3_look
 out_restr = pas_b400_sr_canalisation_3
@@ -163,7 +143,6 @@ on_info = {+pas_b400_sr_canalisation_2} walker@sokolov_canalisation_2
 on_info2 = {+pas_b400_sr_canalisation_4} walker@sokolov_canalisation_4
 
 [walker@sokolov_canalisation_4]:walker@sokolov_def
-$scheme = $walker
 path_walk = sokolov_4_walk
 path_look = sokolov_4_look
 out_restr = pas_b400_sr_canalisation_4
@@ -171,7 +150,6 @@ on_info = {+pas_b400_sr_canalisation_3} walker@sokolov_canalisation_3
 on_info2 = {+pas_b400_sr_canalisation_5} walker@sokolov_canalisation_5
 
 [walker@sokolov_canalisation_5]:walker@sokolov_def
-$scheme = $walker
 path_walk = sokolov_5_walk
 path_look = sokolov_5_look
 out_restr = pas_b400_sr_canalisation_5
@@ -181,7 +159,6 @@ on_info3 = {+pas_b400_sokolov_about_exit_1_can -pas_b400_sokolov_about_exit_1 =n
 on_info4 = {!is_alive(pas_b400_zulus) -pas_b400_sokolov_about_exit_1 =npc_in_zone(pas_b400_sr_canalisation_5)} %+pas_b400_sokolov_about_exit_1 =play_sound(pas_b400_sokolov_about_exit_1)%
 
 [walker@sokolov_canalisation_6]:walker@sokolov_def
-$scheme = $walker
 path_walk = sokolov_6_walk
 path_look = sokolov_6_look
 out_restr = pas_b400_sr_canalisation_6
@@ -189,14 +166,12 @@ on_info = {+pas_b400_sr_canalisation_5} walker@sokolov_canalisation_5
 on_info2 = {+pas_b400_sr_canalisation_7} walker@sokolov_canalisation_7
 
 [walker@sokolov_canalisation_7]:walker@sokolov_def
-$scheme = $walker
 path_walk = sokolov_7_walk
 path_look = sokolov_7_look
 out_restr = pas_b400_sr_canalisation_7
 on_info = {+pas_b400_sr_canalisation_6} walker@sokolov_canalisation_6
 
 [logic@pas_b400_wanderer_canalisation]
-$scheme = $logic
 active = walker@wanderer_canalisation_1
 suitable = {=check_npc_name(pas_b400_wanderer) -pas_b400_canalisation_done} true
 prior = 200
@@ -205,7 +180,6 @@ on_death = death@wanderer
 post_combat_time = 0,0
 
 [walker@wanderer_canalisation_1]:walker@wanderer_def
-$scheme = $walker
 path_walk = wanderer_1_walk
 path_look = wanderer_1_look
 out_restr = pas_b400_sr_canalisation_1
@@ -213,7 +187,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_2} walker@wanderer_canalisation_2
 
 [walker@wanderer_canalisation_2]:walker@wanderer_def
-$scheme = $walker
 path_walk = wanderer_2_walk
 path_look = wanderer_2_look
 out_restr = pas_b400_sr_canalisation_2
@@ -221,7 +194,6 @@ combat_ignore_cond = {-pas_b400_canalisation_tushkano_attacked =check_enemy_name
 on_info = {+pas_b400_sr_canalisation_3} walker@wanderer_canalisation_3
 
 [walker@wanderer_canalisation_3]:walker@wanderer_def
-$scheme = $walker
 path_walk = wanderer_3_walk
 path_look = wanderer_3_look
 out_restr = pas_b400_sr_canalisation_3
@@ -229,7 +201,6 @@ on_info = {+pas_b400_sr_canalisation_2} walker@wanderer_canalisation_2
 on_info2 = {+pas_b400_sr_canalisation_4} walker@wanderer_canalisation_4
 
 [walker@wanderer_canalisation_4]:walker@wanderer_def
-$scheme = $walker
 path_walk = wanderer_4_walk
 path_look = wanderer_4_look
 out_restr = pas_b400_sr_canalisation_4
@@ -237,7 +208,6 @@ on_info = {+pas_b400_sr_canalisation_3} walker@wanderer_canalisation_3
 on_info2 = {+pas_b400_sr_canalisation_5} walker@wanderer_canalisation_5
 
 [walker@wanderer_canalisation_5]:walker@wanderer_def
-$scheme = $walker
 path_walk = wanderer_5_walk
 path_look = wanderer_5_look
 out_restr = pas_b400_sr_canalisation_5
@@ -245,7 +215,6 @@ on_info = {+pas_b400_sr_canalisation_4} walker@wanderer_canalisation_4
 on_info2 = {+pas_b400_sr_canalisation_6} walker@wanderer_canalisation_6
 
 [walker@wanderer_canalisation_6]:walker@wanderer_def
-$scheme = $walker
 path_walk = wanderer_6_walk
 path_look = wanderer_6_look
 out_restr = pas_b400_sr_canalisation_6
@@ -253,7 +222,6 @@ on_info = {+pas_b400_sr_canalisation_5} walker@wanderer_canalisation_5
 on_info2 = {+pas_b400_sr_canalisation_7} walker@wanderer_canalisation_7
 
 [walker@wanderer_canalisation_7]:walker@wanderer_def
-$scheme = $walker
 path_walk = wanderer_7_walk
 path_look = wanderer_7_look
 out_restr = pas_b400_sr_canalisation_7

@@ -1,7 +1,7 @@
 [zone_mine_thermal]:zone_base
 $def_sphere = 2
 $prefetch = 16
-$scheme = $zone
+$schema = $zone
 GroupControlSection = spawn_group_zone
 accamulate_time = 250
 attenuation = 1
@@ -46,28 +46,28 @@ shape_edge_color = 32, 32, 32, 255
 shape_transp_color = 255, 0, 0, 60
 
 [zone_mine_thermal_weak]:zone_mine_thermal
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mine_thermal_weak"
 max_start_power = 0.2
 secondary_hit_power = 0.008
 use_secondary_hit = true
 
 [zone_mine_thermal_average]:zone_mine_thermal
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mine_thermal_average"
 max_start_power = 0.2
 secondary_hit_power = 0.008
 use_secondary_hit = true
 
 [zone_mine_thermal_strong]:zone_mine_thermal
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mine_thermal_strong"
 max_start_power = 0.2
 secondary_hit_power = 0.008
 use_secondary_hit = true
 
 [zone_mine_steam]:zone_base
-$scheme = $zone
+$schema = $zone
 blowout_light = off
 blowout_particles = static\zharka_static_steam
 blowout_sound = anomaly\steam_blowout
@@ -81,42 +81,42 @@ idle_sound = anomaly\steam
 postprocess = postprocess_steam_mine
 
 [zone_mine_steam_weak]:zone_mine_thermal_weak,zone_mine_steam
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_steam_weak"
 max_start_power = 0.17
 secondary_hit_power = 0.01
 use_secondary_hit = true
 
 [zone_mine_steam_average]:zone_mine_thermal_average,zone_mine_steam
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_steam_average"
 max_start_power = 0.17
 secondary_hit_power = 0.01
 use_secondary_hit = true
 
 [zone_mine_steam_strong]:zone_mine_thermal_strong,zone_mine_steam
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_steam_strong"
 max_start_power = 0.17
 secondary_hit_power = 0.01
 use_secondary_hit = true
 
 [zone_zharka_static]:zone_mine_thermal
-$scheme = $zone
+$schema = $zone
 idle_sound = ambient\fire2
 postprocess = postprocess_flame
 
 [zone_zharka_static_weak]:zone_zharka_static
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\zharka_statik_weak"
 max_start_power = 0.50
 
 [zone_zharka_static_average]:zone_zharka_static
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\zharka_statik_average"
 max_start_power = 1.20
 
 [zone_zharka_static_strong]:zone_zharka_static
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\zharka_statik_strong"
 max_start_power = 2.00

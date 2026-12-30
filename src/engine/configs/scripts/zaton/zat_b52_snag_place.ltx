@@ -1,11 +1,9 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_idle@wait_actor
 
 [sr_idle@wait_actor]
-$scheme = $sr_idle
 on_info = {=actor_in_zone(zat_b52_snag_place) +zat_b52_reputation_give -zat_b52_snag_no_place} sr_idle@end %+zat_b52_snag_no_place%
 on_info2 = {+zat_b52_snag_no_place} sr_idle@end
 
 [sr_idle@end]
-$scheme = $sr_idle

@@ -1,5 +1,4 @@
 [logic@zat_b14_stalker]
-$scheme = $logic
 suitable = {=check_npc_name(zat_b14_stalker_1) -zat_b14_stalkers_go_sim} true
 prior = 200
 active = walker@item
@@ -7,11 +6,10 @@ on_death = death
 post_combat_time = 0, 0
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+zat_b14_stalker_work_end%
 
 [walker@item]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_4
 path_look = zat_b14_stalker_1_look_4
 on_signal = cut_scene_ready | {-zat_b14_stalker_cut_scene_ready} %+zat_b14_stalker_cut_scene_ready%
@@ -34,7 +32,6 @@ corpse_detection_enabled = false
 use_camp = false
 
 [walker@give_art]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_4
 path_look = zat_b14_stalker_1_look_4
 def_state_moving = walk
@@ -52,7 +49,6 @@ corpse_detection_enabled = false
 use_camp = false
 
 [remark@cut_give_item]
-$scheme = $remark
 target = story | zat_a2_stalker_barmen
 anim = zat_b14_give_artefact_act
 on_info = %+zat_b14_cut_scene_stalker_transfer_artefact =play_sound(zat_b14_scene_1_give_item)%
@@ -70,7 +66,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@wait]
-$scheme = $remark
 target = story | zat_a2_stalker_barmen
 anim = wait_na
 on_info = {+zat_b14_cut_scene_1_point_02} remark@cut_stalker_bye
@@ -84,7 +79,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@cut_stalker_bye]
-$scheme = $remark
 target = story | zat_a2_stalker_barmen
 anim = wait_na
 on_info = %=play_sound(zat_b14_scene_1_stalker_bye)%
@@ -101,7 +95,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@cut_teach_actor]
-$scheme = $remark
 target = story | actor
 anim = wait_na
 on_game_timer = 35 | {=dist_to_actor_le(12)} %=play_sound(zat_b14_scene_1_stalker_teach_actor)%
@@ -117,7 +110,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@wait_to_go]
-$scheme = $animpoint
 cover_name = zat_a2_animpoint_10
 use_camp = true
 meet = meet
@@ -132,7 +124,7 @@ corpse_detection_enabled = false
 on_info = {+zat_b14_stalker_at_bar_start_done !talking} %+zat_b14_stalkers_go_sim%
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = wait
 close_victim = actor
 far_anim = nil

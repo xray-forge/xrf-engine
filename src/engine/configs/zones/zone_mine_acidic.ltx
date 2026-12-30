@@ -1,7 +1,7 @@
 [zone_mine_acidic]:zone_base
 $def_sphere = 2
 $prefetch = 16
-$scheme = $zone
+$schema = $zone
 ; hit_big_particles = zones_mine\zone_acidic_mine_hit
 ; hit_small_particles = zones_mine\zone_acidic_mine_hit
 ; idle_big_particles = zones_mine\zone_acidic_mine_idle
@@ -91,7 +91,7 @@ idle_sound = anomaly\buzz_idle
 max_start_power = 1
 
 [zone_mine_chemical]:zone_base
-$scheme = $zone
+$schema = $zone
 blowout_particles = anomaly2\studen_blowout
 hit_big_particles = anomaly2\studen_idle_bottom_00
 hit_small_particles = anomaly2\studen_idle_bottom_00
@@ -100,19 +100,19 @@ idle_particles = anomaly2\studen_idle_bottom
 idle_small_particles = anomaly2\studen_idle_bottom_00
 
 [zone_mine_chemical_weak]:zone_mine_acidic_weak,zone_mine_chemical
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_chemical_weak"
 
 [zone_mine_chemical_average]:zone_mine_acidic_average,zone_mine_chemical
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_chemical_average"
 
 [zone_mine_chemical_strong]:zone_mine_acidic_strong,zone_mine_chemical
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\scenes\mine_chemical_strong"
 
 [zone_buzz]:zone_mine_acidic
-$scheme = $zone
+$schema = $zone
 blowout_particles = anomaly2\studen_blowout
 hit_big_particles = anomaly2\studen_idle_bottom_00
 hit_small_particles = anomaly2\studen_idle_bottom_00
@@ -123,16 +123,16 @@ max_start_power = 1.00
 postprocess = postprocess_flame
 
 [zone_buzz_weak]:zone_buzz
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\buzz_weak"
 max_start_power = 0.15
 
 [zone_buzz_average]:zone_buzz
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\buzz_average"
 max_start_power = 0.50
 
 [zone_buzz_strong]:zone_buzz
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\buzz_strong"
 max_start_power = 1.00

@@ -1,5 +1,5 @@
 [m_snork_e]:monster_base
-$scheme = $snork
+$schema = $snork
 GroupControlSection = spawn_group
 SpaceRestrictionSection = space_restrictor,zone_mosquito_bald
 ; $spawn = "monsters\snork" ; option for Level Editor
@@ -242,7 +242,7 @@ $spawn = "monsters\snorks\snork_indoor_normal"
 $spawn = "monsters\snorks\snork_indoor_weak"
 
 [snork_vision_free]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.4
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -254,7 +254,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [snork_vision_danger]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.4
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -266,7 +266,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [snork_protections]
-$scheme = $monster_protections
+$schema = $monster_protections
 skin_armor = 0.5
 hit_fraction_monster = 0.3
 
@@ -282,7 +282,7 @@ bip01_neck = 1.0, -1, 0.5
 bip01_head = 4.0, -1, 0.1, 10
 
 [m_snork_attack_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.05 ; 0.01
 duality_v = 0.02 ; 0.01
 blur = 0.01
@@ -312,7 +312,7 @@ stand_steal_0 = 1, 0.2, 1, 0.25, 0.7, 0.7, 1.0, 0.7, 1.0
 ; stand_drag_0 = 1, 0.2, 1, 0.25, 0.7, 0.7, 1.0, 0.7, 1.0
 
 [snork_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.8
 strike_immunity = 0.8
 shock_immunity = 0.8
@@ -324,7 +324,7 @@ explosion_immunity = 0.8
 fire_wound_immunity = 1.0
 
 [snork_immunities_weak]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.4
 strike_immunity = 0.4
 shock_immunity = 0.4
@@ -336,7 +336,7 @@ explosion_immunity = 0.4
 fire_wound_immunity = 1.0
 
 [snork_attack_params_weak]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 stand_attack_0 = 0.30, 0.6, 30, 0.0, 0.5, 0.5, -1.8, 1.8, -1.8, 1.8, 3.5
 stand_attack_2_1 = 0.30, 0.7, 70, 0.0, 1.0, 2.0, -1.8, 1.8, -1.8, 1.8, 3.5
@@ -344,7 +344,7 @@ stand_run_attack_left_0 = 0.40, 0.6, 30, 0.0, 0.5, 0.5, -1.8, 1.8, -1.8, 1.8, 3.
 stand_run_attack_right_0 = 0.40, 0.6, 30, 0.0, 0.5, 0.5, -1.8, 1.8, -1.8, 1.8, 3.5
 
 [snork_immunities_normal]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.3
 strike_immunity = 0.3
 shock_immunity = 0.3
@@ -356,7 +356,7 @@ explosion_immunity = 0.3
 fire_wound_immunity = 1.0
 
 [snork_attack_params_normal]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 stand_attack_0 = 0.30, 0.6, 30, 0.0, 0.5, 0.5, -1.8, 1.8, -1.8, 1.8, 3.5
 stand_attack_2_1 = 0.30, 0.7, 70, 0.0, 1.0, 2.0, -1.8, 1.8, -1.8, 1.8, 3.5
@@ -364,7 +364,7 @@ stand_run_attack_left_0 = 0.40, 0.6, 30, 0.0, 0.5, 0.5, -1.8, 1.8, -1.8, 1.8, 3.
 stand_run_attack_right_0 = 0.40, 0.6, 30, 0.0, 0.5, 0.5, -1.8, 1.8, -1.8, 1.8, 3.5
 
 [snork_immunities_strong]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.2
 strike_immunity = 0.2
 shock_immunity = 0.2
@@ -376,7 +376,7 @@ explosion_immunity = 0.2
 fire_wound_immunity = 1.0
 
 [snork_attack_params_strong]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 stand_attack_0 = 0.30, 0.7, 30, 0.0, 0.5, 0.5, -1.8, 1.8, -1.8, 1.8, 3.5
 stand_attack_2_1 = 0.30, 0.8, 70, 0.0, 1.0, 2.0, -1.8, 1.8, -1.8, 1.8, 3.5

@@ -1,5 +1,5 @@
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = nil
 close_victim = nil
 far_anim = nil
@@ -13,13 +13,11 @@ meet_on_talking = false
 ; *******************************
 
 [logic@jup_b218_vano_in_suit]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b218_vano_in_suit)}
 prior = 200
 active = walker@vano_arrive
 
 [walker@vano_arrive]
-$scheme = $walker
 path_walk = jup_b218_squad_member_arrive_walk
 path_look = jup_b218_squad_member_arrive_look
 def_state_standing = ward_noweap
@@ -35,7 +33,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@vano_tower]
-$scheme = $animpoint
 cover_name = jup_b218_sc_vano
 meet = meet
 combat_ignore_cond = true
@@ -49,13 +46,11 @@ corpse_detection_enabled = false
 ; *******************************
 
 [logic@jup_b218_monolith_squad_leader]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b4_monolith_squad_leader_duty_mon_skin) +jup_b218_monolith_hired} true, {=check_npc_name(jup_b4_monolith_squad_leader_freedom_mon_skin) +jup_b218_monolith_hired} true ; , {=check_npc_name(jup_b4_monolith_squad_leader_freedom) +jup_b218_monolith_hired} true
 prior = 200
 active = walker@monolith_arrive
 
 [walker@monolith_arrive]
-$scheme = $walker
 path_walk = jup_b218_squad_member_arrive_walk
 path_look = jup_b218_squad_member_arrive_look
 on_info66 = {-jup_b218_monolith_new_friend} %+jup_b218_monolith_new_friend =actor_friend%
@@ -72,7 +67,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@monolith_tower]
-$scheme = $animpoint
 cover_name = jup_b218_sc_monolith
 meet = meet
 combat_ignore_cond = true
@@ -86,13 +80,11 @@ corpse_detection_enabled = false
 ; *******************************
 
 [logic@jup_b218_sokolov_sci]
-$scheme = $logic
 suitable = {=check_npc_name(pri_a15_sokolov_sci)}
 prior = 200
 active = walker@sokolov_arrive
 
 [walker@sokolov_arrive]
-$scheme = $walker
 path_walk = jup_b218_squad_member_arrive_walk
 path_look = jup_b218_squad_member_arrive_look
 def_state_standing = ward_noweap
@@ -108,7 +100,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@sokolov_tower]
-$scheme = $animpoint
 cover_name = jup_b218_sc_sokolov
 meet = meet
 combat_ignore_cond = true

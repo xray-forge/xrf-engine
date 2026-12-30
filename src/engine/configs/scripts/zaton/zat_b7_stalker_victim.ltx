@@ -1,46 +1,38 @@
 [logic@zat_b7_stalker_victim_sleeper_1]
-$scheme = $logic
 active = sleeper@sleeper_1
 prior = 30
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) -zat_b7_stalkers_victims_prepare} true, {+zat_b7_task_end} true
 
 [sleeper@sleeper_1]
-$scheme = $sleeper
 path_main = stalker_victim_sleeper_1
 meet = no_meet
 
 [logic@zat_b7_stalker_victim_sleeper_2]
-$scheme = $logic
 active = sleeper@sleeper_2
 prior = 30
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) -zat_b7_stalkers_victims_prepare} true, {+zat_b7_task_end} true
 
 [sleeper@sleeper_2]
-$scheme = $sleeper
 path_main = stalker_victim_sleeper_2
 meet = no_meet
 
 [logic@zat_b7_guard_walker]
-$scheme = $logic
 active = walker@zat_b7_guard_walker
 prior = 35
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) -zat_b7_stalkers_victims_prepare} true, {+zat_b7_task_end} true
 
 [walker@zat_b7_guard_walker]
-$scheme = $walker
 path_walk = guard_walker_walk
 path_look = guard_walker_look
 def_state_moving = walk
 meet = no_meet
 
 [logic@zat_b7_stalker_victim_1]
-$scheme = $logic
 active = walker@start_1
 prior = 200
 suitable = {=is_alive(zat_b7_stalker_victim_1) =check_npc_name(zat_b7_stalker_victim_1)} true, {!is_alive(zat_b7_stalker_victim_1) =target_squad_name(zat_b7_stalkers_victims_1) =is_squad_commander} true
 
 [walker@start_1]
-$scheme = $walker
 path_walk = stalker_victim_leader_walk
 path_look = stalker_victim_leader_look
 def_state_standing = sit
@@ -49,7 +41,6 @@ on_info = {+zat_b7_stalkers_raiders_attack +zat_b7_stalkers_victims_know_about_r
 on_info2 = {+zat_b7_actor_teleport +zat_b7_stalkers_victims_know_about_raid} camper@prepared_for_attack_1 %+zat_b7_stalkers_victims_prepare%
 
 [meet@start_1]
-$scheme = $meet
 meet_dialog = {+zat_b7_raider_plan} zat_b7_stalkers_victims_dialog
 close_snd_hello = {+zat_b7_actor_help_stalkers +zat_b7_actor_really_helped_stalkers -zat_b7_sound_play} zat_b7_stalker_after_ok %+zat_b7_sound_play%, {+zat_b7_actor_help_stalkers -zat_b7_actor_really_helped_stalkers -zat_b7_sound_play} zat_b7_stalker_after_bad %+zat_b7_sound_play%, {=actor_has_weapon} meet_hide_weapon, meet_hello
 close_snd_bye = nil
@@ -63,7 +54,6 @@ use = {=is_wounded} false, {=actor_enemy} false, {=has_enemy} false, {+zat_b7_ac
 snd_on_use = nil
 
 [camper@prepared_for_attack_1]
-$scheme = $camper
 path_walk = stalker_victim_1_prepared_for_attack_walk
 path_look = stalker_victim_1_prepared_for_attack_look
 no_retreat = true
@@ -77,7 +67,6 @@ on_info2 = {=is_squad_enemy_to_actor(zat_b7_stalkers_raiders) -zat_b7_attack_sta
 on_info3 = {-zat_b7_attack_started =squad_in_zone(zat_b7_stalkers_raiders:zat_b7_sr_stalkers_victims_attack)} camper@attack_1_leader %+zat_b7_attack_started =play_sound(zat_b7_stalkers_attack) =set_squads_enemies(zat_b7_stalkers_raiders:zat_b7_stalkers_victims_1)%
 
 [camper@attack_1_leader]
-$scheme = $camper
 path_walk = stalker_victim_1_attack_walk
 path_look = stalker_victim_1_attack_look
 no_retreat = true
@@ -89,7 +78,6 @@ def_state_moving_fire = sneak_fire
 radius = 0
 
 [walker@end_1]
-$scheme = $walker
 path_walk = stalker_victim_leader_walk
 path_look = stalker_victim_leader_look
 def_state_standing = sit
@@ -98,7 +86,6 @@ corpse_detection_enabled = false
 wounded = wounded@no_wound
 
 [wounded@no_wound]
-$scheme = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -106,13 +93,11 @@ hp_cover = 0|false
 hp_fight = 0|false
 
 [logic@zat_b7_stalker_victim_2]
-$scheme = $logic
 active = camper@prepared_for_attack_2
 prior = 100
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) +zat_b7_stalkers_victims_prepare -zat_b7_actor_help_stalkers} true
 
 [camper@prepared_for_attack_2]
-$scheme = $camper
 path_walk = stalker_victim_2_prepared_for_attack_walk
 path_look = stalker_victim_2_prepared_for_attack_look
 no_retreat = true
@@ -123,13 +108,11 @@ def_state_moving_fire = sneak_fire
 radius = 10
 
 [logic@zat_b7_stalker_victim_3]
-$scheme = $logic
 active = camper@prepared_for_attack_3
 prior = 100
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) +zat_b7_stalkers_victims_prepare -zat_b7_actor_help_stalkers} true
 
 [camper@prepared_for_attack_3]
-$scheme = $camper
 path_walk = stalker_victim_3_prepared_for_attack_walk
 path_look = stalker_victim_3_prepared_for_attack_look
 no_retreat = true
@@ -140,7 +123,6 @@ def_state_moving_fire = sneak_fire
 radius = 10
 
 [camper@attack_1]
-$scheme = $camper
 path_walk = stalker_victim_1_attack_walk
 path_look = stalker_victim_1_attack_look
 no_retreat = true
@@ -152,20 +134,17 @@ on_signal = path_end | walker@attack_1_1
 ; danger = danger@no_danger
 
 [walker@attack_1_1]
-$scheme = $walker
 path_walk = stalker_victim_2_attack_walk
 path_look = stalker_victim_2_attack_look
 meet = no_meet
 def_state_standing = hide_na
 
 [logic@zat_b7_stalker_victim_4]
-$scheme = $logic
 active = camper@prepared_for_attack_4
 prior = 100
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) +zat_b7_stalkers_victims_prepare -zat_b7_actor_help_stalkers} true
 
 [camper@prepared_for_attack_4]
-$scheme = $camper
 path_walk = stalker_victim_4_prepared_for_attack_walk
 path_look = stalker_victim_4_prepared_for_attack_look
 no_retreat = true
@@ -176,13 +155,11 @@ def_state_moving_fire = sneak_fire
 radius = 10
 
 [logic@zat_b7_stalker_victim_5]
-$scheme = $logic
 active = camper@prepared_for_attack_5
 prior = 100
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) +zat_b7_stalkers_victims_prepare -zat_b7_actor_help_stalkers} true
 
 [camper@prepared_for_attack_5]
-$scheme = $camper
 path_walk = stalker_victim_5_prepared_for_attack_walk
 path_look = stalker_victim_5_prepared_for_attack_look
 no_retreat = true
@@ -193,7 +170,6 @@ def_state_moving_fire = sneak_fire
 radius = 10
 
 [camper@attack_2]
-$scheme = $camper
 path_walk = stalker_victim_2_attack_walk
 path_look = stalker_victim_2_attack_look
 no_retreat = true
@@ -205,20 +181,17 @@ on_signal = path_end | walker@attack_2_1
 ; danger = danger@no_danger
 
 [walker@attack_2_1]
-$scheme = $walker
 path_walk = stalker_victim_1_attack_walk
 path_look = stalker_victim_1_attack_look
 meet = no_meet
 def_state_standing = hide_na
 
 [logic@zat_b7_stalker_victim_6]
-$scheme = $logic
 active = camper@prepared_for_attack_6
 prior = 100
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) +zat_b7_stalkers_victims_prepare -zat_b7_actor_help_stalkers} true
 
 [camper@prepared_for_attack_6]
-$scheme = $camper
 path_walk = stalker_victim_6_prepared_for_attack_walk
 path_look = stalker_victim_6_prepared_for_attack_look
 no_retreat = true
@@ -229,13 +202,11 @@ def_state_moving_fire = sneak_fire
 radius = 10
 
 [logic@zat_b7_stalker_victim_7]
-$scheme = $logic
 active = camper@prepared_for_attack_7
 prior = 100
 suitable = {=target_squad_name(zat_b7_stalkers_victims_1) +zat_b7_stalkers_victims_prepare -zat_b7_actor_help_stalkers} true
 
 [camper@prepared_for_attack_7]
-$scheme = $camper
 path_walk = stalker_victim_7_prepared_for_attack_walk
 path_look = stalker_victim_7_prepared_for_attack_look
 no_retreat = true

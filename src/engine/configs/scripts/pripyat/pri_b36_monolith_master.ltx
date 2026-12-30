@@ -1,5 +1,4 @@
 [logic@master]
-$scheme = $logic
 active = walker@start
 suitable = {=check_npc_name(pri_b36_monolith_master_hiding_place) -pri_b36_master_dead}
 prior = 300
@@ -7,7 +6,6 @@ on_death = death
 on_hit = hit
 
 [walker@start]
-$scheme = $walker
 path_walk = place_master_1_walk
 path_look = place_master_1_look
 out_restr = pri_b36_master_out_restr
@@ -21,7 +19,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@fire]
-$scheme = $walker
 path_walk = place_master_1_walk
 path_look = place_master_1_look
 out_restr = pri_b36_master_out_restr
@@ -33,13 +30,13 @@ corpse_detection_enabled = false
 combat_ignore_cond = {=check_enemy_name(sim_default)} true
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -pri_b36_actor_hitted_master} %+pri_b36_actor_hitted_master +pri_b36_ahtung%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+pri_b36_master_dead%

@@ -1,5 +1,4 @@
 [logic@zat_b7_bandit_boss_sultan]
-$scheme = $logic
 active = walker@start
 suitable = {=check_npc_name(zat_b5_stalker_raider_leader) +zat_b7_stalker_raider_leader_alive -zat_b5_sultan_dead} true, {=check_npc_name(zat_b7_bandit_boss_dead) -zat_b7_stalker_raider_leader_alive -zat_b5_sultan_dead} true
 prior = 100
@@ -8,7 +7,6 @@ on_death = death
 ; on_hit = hit
 
 [walker@start]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_1_walk
 path_look = zat_b5_bandit_sultan_1_look
 ; out_restr = zat_b5_smart_terrain_attack
@@ -25,7 +23,6 @@ corpse_detection_enabled = false
 combat_ignore_cond = {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
 
 [walker@start_work_bandit]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_1_walk
 path_look = zat_b5_bandit_sultan_1_look
 ; out_restr = zat_b5_smart_terrain_attack
@@ -41,7 +38,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@timer]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_1_walk
 path_look = zat_b5_bandit_sultan_1_look
 ; out_restr = zat_b5_smart_terrain_attack
@@ -58,7 +54,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@go_to_trader]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -74,7 +69,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@go_to_trader_2]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -90,7 +84,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@close_by_trader]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -106,7 +99,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@speak_trader]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_dolg_trader_1_walk,0
 on_info = %=play_sound(zat_b5_bandit_dealer_speak_1)%
@@ -120,7 +112,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@wait]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -136,7 +127,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@bandit_wait_see_stalker]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -152,7 +142,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@bandit_see_stalker]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_stalker_commander_camper_1_walk,0
 on_info = %=play_sound(zat_b5_sultan_angry)%
@@ -166,7 +155,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@wait_bandit_remark_for_stalkers]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_dealer_assistant_2_walker_11_look
 out_restr = zat_b5_smart_terrain_attack
@@ -181,7 +169,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@fight]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -195,7 +182,6 @@ out_restr = zat_b5_smart_terrain_attack
 combat_ignore_cond = {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
 
 [walker@after_fight]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -211,7 +197,6 @@ wounded = wounded
 combat_ignore_cond = {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
 
 [walker@go_on]
-$scheme = $walker
 path_walk = walker_7_walk
 path_look = walker_7_look
 out_restr = zat_b5_smart_terrain_attack
@@ -225,7 +210,6 @@ wounded = wounded
 combat_ignore_cond = {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
 
 [walker@start_work_dealer]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_1_walk
 path_look = zat_b5_bandit_sultan_1_look
 ; out_restr = zat_b5_smart_terrain_attack
@@ -241,7 +225,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dealer_go_to_trader]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_11_walk
 path_look = zat_b5_bandit_sultan_11_look
 ; out_restr = zat_b5_smart_terrain_attack
@@ -257,7 +240,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dealer_go_to_trader_2]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -273,7 +255,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dealer_close_by_trader]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -289,7 +270,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@dealer_speak_trader]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_dolg_trader_1_walk,0
 on_info = %=play_sound(zat_b5_bandit_dealer_speak_1)%
@@ -303,7 +283,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dealer_wait]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -319,7 +298,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dealer_wait_see_stalker]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -335,7 +313,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@dealer_see_stalker]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_stalker_commander_camper_1_walk,0
 on_info = %=play_sound(zat_b5_sultan_angry)%
@@ -349,7 +326,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@wait_dealer_remark_for_stalkers]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_dealer_assistant_2_walker_11_look
 out_restr = zat_b5_smart_terrain_attack
@@ -364,7 +340,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dealer_fight]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -377,7 +352,6 @@ corpse_detection_enabled = false
 combat_ignore_cond = {=check_enemy_name(sim_default) =fighting_dist_ge(30)} true
 
 [walker@start_work_stalker]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -393,7 +367,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@stalker_go_to_trader]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -409,7 +382,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@stalker_speak_trader]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_dolg_trader_1_walk,0
 on_info = %=play_sound(zat_b5_bandit_dealer_speak_1)%
@@ -423,7 +395,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@stalker_wait]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -439,7 +410,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@stalker_fire]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_stalker_commander_camper_1_walk,0
 on_info = %=play_sound(zat_b5_sultan_angry)%
@@ -452,7 +422,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@wait_stalker_remark_for_stalkers]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_dealer_assistant_2_walker_11_look
 out_restr = zat_b5_smart_terrain_attack
@@ -467,7 +436,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@stalker_fight]
-$scheme = $walker
 path_walk = zat_b5_bandit_sultan_2_walk
 path_look = zat_b5_bandit_sultan_2_look
 out_restr = zat_b5_smart_terrain_attack
@@ -480,7 +448,7 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -488,7 +456,7 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_distance = 3
 close_anim = guard_na
 close_victim = actor
@@ -499,13 +467,13 @@ allow_break = false
 meet_dialog = zat_b5_bandit_hide_dialog
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -zat_b5_bandit_hit} %+zat_b5_meat +zat_b5_bandit_hit%, %=restore_health%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %=inc_counter(bandits_death) +zat_b5_sultan_dead%

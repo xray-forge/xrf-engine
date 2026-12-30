@@ -1,5 +1,4 @@
 [animpoint@jup_a6_animp_gen]
-$scheme = $animpoint
 reach_movement = walk_noweap
 use_camp = false
 meet = meet@jup_a6_animpoint_meet
@@ -12,12 +11,10 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@jup_a6_animp_gen_reach]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 combat_ignore_keep_when_attacked = false
 invulnerable = false
 
 [meet@jup_a6_animpoint_meet]
-$scheme = $meet
 close_snd_hello = {=check_npc_name(monolith)} nil, {=is_wounded} nil, {!is_squad_commander} nil, {=actor_enemy} nil, {=actor_has_weapon} meet_hide_weapon, meet_hello
 close_snd_bye = {=check_npc_name(monolith)} nil, {=is_wounded} nil, {!is_squad_commander} nil, {=actor_enemy} nil, {=actor_has_weapon} nil, meet_hello
 close_anim = nil
@@ -31,393 +28,319 @@ snd_on_use = {!dist_to_actor_le(3)} nil
 meet_on_talking = false
 
 [logic@jup_a6_animp_01]
-$scheme = $logic
 active = animpoint@jup_a6_animp_01
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_02]
-$scheme = $logic
 active = animpoint@jup_a6_animp_02
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_03]
-$scheme = $logic
 active = animpoint@jup_a6_animp_03
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_04]
-$scheme = $logic
 active = animpoint@jup_a6_animp_04
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_09]
-$scheme = $logic
 active = animpoint@jup_a6_animp_09
 suitable = {+jup_b217_welcome_tech_talked =npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {+jup_b217_welcome_tech_talked =npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_10]
-$scheme = $logic
 active = animpoint@jup_a6_animp_10
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_11]
-$scheme = $logic
 active = animpoint@jup_a6_animp_11
 suitable = {+jup_b217_welcome_tech_talked =npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {+jup_b217_welcome_tech_talked =npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_15]
-$scheme = $logic
 active = animpoint@jup_a6_animp_15
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_16]
-$scheme = $logic
 active = animpoint@jup_a6_animp_16
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_17]
-$scheme = $logic
 active = animpoint@jup_a6_animp_17
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_18]
-$scheme = $logic
 active = animpoint@jup_a6_animp_18
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_91]
-$scheme = $logic
 active = animpoint@jup_a6_animp_91
 suitable = {-jup_b25_freedom_flint_gone =npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_92]
-$scheme = $logic
 active = animpoint@jup_a6_animp_92
 suitable = {-jup_b25_freedom_flint_gone =npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_93]
-$scheme = $logic
 active = animpoint@jup_a6_animp_93
 suitable = {-jup_b25_freedom_flint_gone =npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_05]
-$scheme = $logic
 active = animpoint@jup_a6_animp_05
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 95
 
 [logic@jup_a6_animp_06]
-$scheme = $logic
 active = animpoint@jup_a6_animp_06
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 95
 
 [logic@jup_a6_animp_07]
-$scheme = $logic
 active = animpoint@jup_a6_animp_07
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_08]
-$scheme = $logic
 active = animpoint@jup_a6_animp_08
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 95
 
 [logic@jup_a6_animp_12]
-$scheme = $logic
 active = animpoint@jup_a6_animp_12
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_13]
-$scheme = $logic
 active = animpoint@jup_a6_animp_13
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_14]
-$scheme = $logic
 active = animpoint@jup_a6_animp_14
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_19]
-$scheme = $logic
 active = animpoint@jup_a6_animp_19
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [logic@jup_a6_animp_20]
-$scheme = $logic
 active = animpoint@jup_a6_animp_20
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 85
 
 [logic@jup_a6_animp_21]
-$scheme = $logic
 active = animpoint@jup_a6_animp_21
 suitable = {=npc_community(stalker) =npc_in_zone(jup_a6_sr_noweap)} true, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 80
 
 [animpoint@jup_a6_animp_01]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_01
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_01_reached
 
 [animpoint@jup_a6_animp_02]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_02
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_02_reached
 
 [animpoint@jup_a6_animp_03]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_03
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_03_reached
 
 [animpoint@jup_a6_animp_04]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_04
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_04_reached
 
 [animpoint@jup_a6_animp_05]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_05
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_05_reached
 
 [animpoint@jup_a6_animp_06]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_06
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_06_reached
 
 [animpoint@jup_a6_animp_07]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_07
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_07_reached
 
 [animpoint@jup_a6_animp_08]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_08
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_08_reached
 
 [animpoint@jup_a6_animp_09]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_09
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_09_reached
 
 [animpoint@jup_a6_animp_10]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_10
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_10_reached
 
 [animpoint@jup_a6_animp_11]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_11
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_11_reached
 
 [animpoint@jup_a6_animp_12]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_12
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_12_reached
 
 [animpoint@jup_a6_animp_13]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_13
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_13_reached
 
 [animpoint@jup_a6_animp_14]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_14
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_14_reached
 
 [animpoint@jup_a6_animp_15]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_15
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_15_reached
 
 [animpoint@jup_a6_animp_16]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_16
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_16_reached
 
 [animpoint@jup_a6_animp_17]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_17
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_17_reached
 
 [animpoint@jup_a6_animp_18]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_18
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_18_reached
 
 [animpoint@jup_a6_animp_19]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_19
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_19_reached
 
 [animpoint@jup_a6_animp_20]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_20
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_20_reached
 
 [animpoint@jup_a6_animp_21]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_21
 use_camp = true
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_21_reached
 
 [animpoint@jup_a6_animp_91]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_b221_duty_01
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_91_reached
 
 [animpoint@jup_a6_animp_92]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_b221_duty_02
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_92_reached
 
 [animpoint@jup_a6_animp_93]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_b221_duty_03
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_93_reached
 
 [animpoint@jup_a6_animp_01_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_01
 use_camp = true
 
 [animpoint@jup_a6_animp_02_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_02
 
 [animpoint@jup_a6_animp_03_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_03
 
 [animpoint@jup_a6_animp_04_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_04
 
 [animpoint@jup_a6_animp_05_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_05
 
 [animpoint@jup_a6_animp_06_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_06
 
 [animpoint@jup_a6_animp_07_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_07
 
 [animpoint@jup_a6_animp_08_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_08
 
 [animpoint@jup_a6_animp_09_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_09
 
 [animpoint@jup_a6_animp_10_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_10
 
 [animpoint@jup_a6_animp_11_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_11
 
 [animpoint@jup_a6_animp_12_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_12
 use_camp = true
 
 [animpoint@jup_a6_animp_13_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_13
 use_camp = true
 
 [animpoint@jup_a6_animp_14_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_14
 use_camp = true
 
 [animpoint@jup_a6_animp_15_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_15
 use_camp = true
 
 [animpoint@jup_a6_animp_16_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_16
 use_camp = true
 
 [animpoint@jup_a6_animp_17_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_17
 use_camp = true
 
 [animpoint@jup_a6_animp_18_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_18
 use_camp = true
 
 [animpoint@jup_a6_animp_19_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_19
 use_camp = true
 
 [animpoint@jup_a6_animp_20_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_20
 
 [animpoint@jup_a6_animp_21_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_21
 use_camp = true
 
 [animpoint@jup_a6_animp_91_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_b221_duty_01
 
 [animpoint@jup_a6_animp_92_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_b221_duty_02
 
 [animpoint@jup_a6_animp_93_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_b221_duty_03
 
 [logic@jup_a6_duty_guard]
-$scheme = $logic
 active = walker@jup_a6_duty_guard_reach
 suitable = {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [walker@jup_a6_duty_guard_reach]
-$scheme = $walker
 path_walk = duty_guard_walk
 path_look = duty_guard_look
 def_state_standing = wait_na
@@ -431,7 +354,6 @@ use_camp = false
 on_info = {=npc_in_zone(jup_a6_sr_light)} walker@jup_a6_duty_guard
 
 [walker@jup_a6_duty_guard]
-$scheme = $walker
 path_walk = duty_guard_walk
 path_look = duty_guard_look
 def_state_standing = wait_na
@@ -446,13 +368,11 @@ corpse_detection_enabled = false
 use_camp = false
 
 [logic@jup_a6_duty_guarder]
-$scheme = $logic
 active = walker@jup_a6_duty_guarder
 suitable = {=target_squad_name(b207)} false, {=check_npc_name(monolith)} false, {=is_factions_enemies(dolg)} false, {=npc_community(dolg) =npc_in_zone(jup_a6_sr_noweap) !surge_started} true
 prior = 120
 
 [walker@jup_a6_duty_guarder]
-$scheme = $walker
 path_walk = duty_guarder_walk
 path_look = duty_guarder_look
 on_info = {!actor_enemy =see_actor !npc_in_zone(jup_a6_sr_light) =actor_has_weapon =actor_in_zone(jup_a6_sr_noweap) =dist_to_actor_le(35)} remark@jup_a6_duty_guarder
@@ -462,7 +382,6 @@ in_restr = jup_a6_sr_light
 meet = no_meet
 
 [remark@jup_a6_duty_guarder]
-$scheme = $remark
 anim = threat
 target = story | actor
 on_info = %=play_sound(jup_a6_base_guard)%
@@ -473,13 +392,11 @@ in_restr = jup_a6_sr_light
 meet = no_meet
 
 [logic@jup_a6_freedom_guarder]
-$scheme = $logic
 active = walker@jup_a6_freedom_guarder
 suitable = {=target_squad_name(b207)} false, {=check_npc_name(monolith)} false, {=is_factions_enemies(freedom)} false, {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap) !surge_started} true
 prior = 120
 
 [walker@jup_a6_freedom_guarder]
-$scheme = $walker
 path_walk = freedom_guarder_walk
 path_look = freedom_guarder_look
 on_info = {!actor_enemy =see_actor !npc_in_zone(jup_a6_sr_light) =actor_has_weapon =actor_in_zone(jup_a6_sr_noweap) =dist_to_actor_le(35)} remark@jup_a6_freedom_guarder
@@ -489,7 +406,6 @@ in_restr = jup_a6_sr_light
 meet = no_meet
 
 [remark@jup_a6_freedom_guarder]
-$scheme = $remark
 anim = threat
 target = story | actor
 on_info = %=play_sound(jup_a6_base_guard)%
@@ -500,16 +416,13 @@ in_restr = jup_a6_sr_light
 meet = no_meet
 
 [logic@jup_a6_animp_freedom_guard]
-$scheme = $logic
 active = animpoint@jup_a6_animp_freedom_guard
 suitable = {=npc_community(freedom) =npc_in_zone(jup_a6_sr_noweap)} true
 prior = 100
 
 [animpoint@jup_a6_animp_freedom_guard]:animpoint@jup_a6_animp_gen_reach
-$scheme = $animpoint
 cover_name = jup_a6_animp_freedom_guard
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@jup_a6_animp_freedom_guard_reached
 
 [animpoint@jup_a6_animp_freedom_guard_reached]:animpoint@jup_a6_animp_gen
-$scheme = $animpoint
 cover_name = jup_a6_animp_freedom_guard

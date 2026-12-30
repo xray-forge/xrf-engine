@@ -1,5 +1,4 @@
 [wounded@no_wound]
-$scheme = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -7,13 +6,11 @@ hp_cover = 0|false
 hp_fight = 0|false
 
 [logic@pas_b400_hall_monolith_1]
-$scheme = $logic
 active = camper@monolith_1
 suitable = {=target_squad_name(pas_b400_hall_monolith_squad)}
 prior = 200
 
 [camper@monolith_1]
-$scheme = $camper
 path_walk = monolith_1_1_walk
 path_look = monolith_1_look
 no_retreat = true
@@ -22,20 +19,17 @@ on_signal = path_end | walker@monolith_1
 wounded = wounded@no_wound
 
 [walker@monolith_1]
-$scheme = $walker
 path_walk = monolith_1_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_2]
-$scheme = $logic
 active = camper@monolith_2
 suitable = {=target_squad_name(pas_b400_hall_monolith_squad)}
 prior = 200
 
 [camper@monolith_2]
-$scheme = $camper
 path_walk = monolith_2_1_walk
 path_look = monolith_1_look
 no_retreat = true
@@ -44,20 +38,17 @@ on_signal = path_end | walker@monolith_2
 wounded = wounded@no_wound
 
 [walker@monolith_2]
-$scheme = $walker
 path_walk = monolith_2_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_3]
-$scheme = $logic
 active = camper@monolith_3
 suitable = {=target_squad_name(pas_b400_hall_monolith_squad)}
 prior = 200
 
 [camper@monolith_3]
-$scheme = $camper
 path_walk = monolith_3_1_walk
 path_look = monolith_1_look
 no_retreat = true
@@ -66,20 +57,17 @@ on_signal = path_end | walker@monolith_3
 wounded = wounded@no_wound
 
 [walker@monolith_3]
-$scheme = $walker
 path_walk = monolith_3_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_4]
-$scheme = $logic
 active = camper@monolith_4
 suitable = {=target_squad_name(pas_b400_hall_monolith_squad)}
 prior = 200
 
 [camper@monolith_4]
-$scheme = $camper
 path_walk = monolith_4_1_walk
 path_look = monolith_2_look
 no_retreat = true
@@ -88,20 +76,17 @@ on_signal = path_end | walker@monolith_4
 wounded = wounded@no_wound
 
 [walker@monolith_4]
-$scheme = $walker
 path_walk = monolith_4_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_5]
-$scheme = $logic
 active = camper@monolith_5
 suitable = {=target_squad_name(pas_b400_hall_monolith_squad)}
 prior = 200
 
 [camper@monolith_5]
-$scheme = $camper
 path_walk = monolith_5_1_walk
 path_look = monolith_2_look
 no_retreat = true
@@ -110,20 +95,17 @@ on_signal = path_end | walker@monolith_5
 wounded = wounded@no_wound
 
 [walker@monolith_5]
-$scheme = $walker
 path_walk = monolith_5_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_6]
-$scheme = $logic
 active = camper@monolith_6
 suitable = {=target_squad_name(pas_b400_hall_monolith_squad)}
 prior = 200
 
 [camper@monolith_6]
-$scheme = $camper
 path_walk = monolith_6_1_walk
 path_look = monolith_2_look
 no_retreat = true
@@ -132,20 +114,17 @@ on_signal = path_end | walker@monolith_6
 wounded = wounded@no_wound
 
 [walker@monolith_6]
-$scheme = $walker
 path_walk = monolith_6_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_7]
-$scheme = $logic
 active = camper@monolith_7
 suitable = {=target_squad_name(pas_b400_hall_monolith_2_squad)}
 prior = 200
 
 [camper@monolith_7]
-$scheme = $camper
 path_walk = monolith_7_1_walk
 path_look = monolith_7_look
 no_retreat = true
@@ -154,20 +133,17 @@ on_signal = path_end | walker@monolith_7
 wounded = wounded@no_wound
 
 [walker@monolith_7]
-$scheme = $walker
 path_walk = monolith_7_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_8]
-$scheme = $logic
 active = camper@monolith_8
 suitable = {=target_squad_name(pas_b400_hall_monolith_2_squad)}
 prior = 200
 
 [camper@monolith_8]
-$scheme = $camper
 path_walk = monolith_8_1_walk
 path_look = monolith_8_look
 no_retreat = true
@@ -176,20 +152,17 @@ on_signal = path_end | walker@monolith_8
 wounded = wounded@no_wound
 
 [walker@monolith_8]
-$scheme = $walker
 path_walk = monolith_8_2_walk
 def_state_standing = hide_na
 def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_sniper_1]
-$scheme = $logic
 active = camper@sniper_1
 suitable = {=target_squad_name(pas_b400_hall_monolith_sniper_1)}
 prior = 200
 
 [camper@sniper_1]
-$scheme = $camper
 path_walk = mono_sniper_1_walk
 path_look = mono_sniper_1_look
 no_retreat = true
@@ -202,7 +175,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_1_wait]
-$scheme = $remark
 target = path | pas_b400_hall_mono_sniper_1_look,0
 anim = hide_na
 on_info = {=actor_in_zone(pas_b400_sr_hall_control_up)} remark@sniper_1 %+pas_b400_hall_monolith_snipers_attacked%
@@ -212,7 +184,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_1]
-$scheme = $remark
 target = path | pas_b400_hall_mono_sniper_1_look,0
 anim = hide_fire
 on_signal = anim_end | camper@sniper_1_battle
@@ -222,7 +193,6 @@ combat_ignore_cond = {=check_enemy_name(wanderer)} true
 wounded = wounded@no_wound
 
 [camper@sniper_1_battle]
-$scheme = $camper
 path_walk = mono_sniper_1_walk
 path_look = mono_sniper_1_look
 no_retreat = true
@@ -235,13 +205,11 @@ combat_ignore_cond = {=check_enemy_name(wanderer)} true
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_sniper_2]
-$scheme = $logic
 active = camper@sniper_2
 suitable = {=target_squad_name(pas_b400_hall_monolith_sniper_2)}
 prior = 200
 
 [camper@sniper_2]
-$scheme = $camper
 path_walk = mono_sniper_2_walk
 path_look = mono_sniper_2_look
 no_retreat = true
@@ -254,7 +222,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_2_wait]
-$scheme = $remark
 target = path | pas_b400_hall_mono_sniper_2_look,0
 anim = hide_na
 on_info = {=actor_in_zone(pas_b400_sr_hall_control_up)} remark@sniper_2 %+pas_b400_hall_monolith_snipers_attacked%
@@ -264,7 +231,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_2]
-$scheme = $remark
 target = path | pas_b400_hall_mono_sniper_2_look,0
 anim = hide_fire
 on_signal = anim_end | camper@sniper_2_battle
@@ -274,7 +240,6 @@ combat_ignore_cond = {=check_enemy_name(wanderer)} true
 wounded = wounded@no_wound
 
 [camper@sniper_2_battle]
-$scheme = $camper
 path_walk = mono_sniper_2_walk
 path_look = mono_sniper_2_look
 no_retreat = true
@@ -287,13 +252,11 @@ combat_ignore_cond = {=check_enemy_name(wanderer)} true
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_sniper_3]
-$scheme = $logic
 active = camper@sniper_3
 suitable = {=target_squad_name(pas_b400_hall_monolith_sniper_3)}
 prior = 200
 
 [camper@sniper_3]
-$scheme = $camper
 path_walk = mono_sniper_3_walk
 path_look = mono_sniper_3_look
 no_retreat = true
@@ -306,7 +269,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_3_wait]
-$scheme = $remark
 target = path | pas_b400_hall_mono_sniper_3_look,0
 anim = hide_na
 on_info5 = {=actor_in_zone(pas_b400_sr_hall_control_up)} remark@sniper_3
@@ -316,7 +278,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_3]
-$scheme = $remark
 target = story | actor
 anim = hide_fire
 on_signal = anim_end | camper@sniper_3_battle
@@ -325,7 +286,6 @@ out_restr = pas_b400_sr_hall_2
 wounded = wounded@no_wound
 
 [camper@sniper_3_battle]
-$scheme = $camper
 path_walk = mono_sniper_3_walk
 path_look = mono_sniper_3_look
 no_retreat = true
@@ -337,13 +297,11 @@ radius = 10
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_sniper_4]
-$scheme = $logic
 active = camper@sniper_4
 suitable = {=target_squad_name(pas_b400_hall_monolith_sniper_4)}
 prior = 200
 
 [camper@sniper_4]
-$scheme = $camper
 path_walk = mono_sniper_4_walk
 path_look = mono_sniper_4_look
 no_retreat = true
@@ -356,7 +314,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_4_wait]
-$scheme = $remark
 target = path | pas_b400_hall_mono_sniper_4_look,0
 anim = hide_na
 on_info = {=actor_in_zone(pas_b400_sr_hall_1)} remark@sniper_4
@@ -368,7 +325,6 @@ combat_ignore_cond = true
 wounded = wounded@no_wound
 
 [remark@sniper_4]
-$scheme = $remark
 target = story | actor
 anim = hide_fire
 on_signal = anim_end | camper@sniper_4_battle
@@ -377,7 +333,6 @@ out_restr = pas_b400_sr_hall_9
 wounded = wounded@no_wound
 
 [camper@sniper_4_battle]
-$scheme = $camper
 path_walk = mono_sniper_4_walk
 path_look = mono_sniper_4_look
 no_retreat = true
@@ -389,13 +344,11 @@ radius = 10
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_10]
-$scheme = $logic
 active = walker@monolith_10_wait
 suitable = {=target_squad_name(pas_b400_hall_monolith_after_fwd_squad)}
 prior = 200
 
 [walker@monolith_10_wait]
-$scheme = $walker
 path_walk = monolith_after_fwd_squad_spawn
 def_state_standing = hide_na
 def_state_moving = assault
@@ -403,7 +356,6 @@ on_info = {+pas_b400_hall_door_opened} walker@monolith_10
 wounded = wounded@no_wound
 
 [walker@monolith_10]
-$scheme = $walker
 path_walk = monolith_10_walk
 path_look = monolith_10_look
 def_state_standing = hide_na
@@ -411,13 +363,11 @@ def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_11]
-$scheme = $logic
 active = walker@monolith_11_wait
 suitable = {=target_squad_name(pas_b400_hall_monolith_after_fwd_squad)}
 prior = 200
 
 [walker@monolith_11_wait]
-$scheme = $walker
 path_walk = monolith_after_fwd_squad_spawn
 def_state_standing = hide_na
 def_state_moving = assault
@@ -425,7 +375,6 @@ on_info = {+pas_b400_hall_door_opened} walker@monolith_11
 wounded = wounded@no_wound
 
 [walker@monolith_11]
-$scheme = $walker
 path_walk = monolith_11_walk
 path_look = monolith_11_look
 def_state_standing = hide_na
@@ -433,13 +382,11 @@ def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_12]
-$scheme = $logic
 active = walker@monolith_12
 suitable = {=target_squad_name(pas_b400_hall_monolith_after_bwd_squad)}
 prior = 200
 
 [walker@monolith_12]
-$scheme = $walker
 path_walk = monolith_12_walk
 path_look = monolith_12_look
 def_state_standing = hide_na
@@ -447,13 +394,11 @@ def_state_moving = assault
 wounded = wounded@no_wound
 
 [logic@pas_b400_hall_monolith_13]
-$scheme = $logic
 active = walker@monolith_13
 suitable = {=target_squad_name(pas_b400_hall_monolith_after_bwd_squad)}
 prior = 200
 
 [walker@monolith_13]
-$scheme = $walker
 path_walk = monolith_13_walk
 path_look = monolith_13_look
 def_state_standing = hide_na

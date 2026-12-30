@@ -1,7 +1,6 @@
 ; presets
 
 [walker@presets]
-$scheme = $walker
 combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
 invulnerable = true
@@ -11,7 +10,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@presets]
-$scheme = $animpoint
 combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
 invulnerable = true
@@ -21,7 +19,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@presets]
-$scheme = $remark
 combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
 invulnerable = true
@@ -32,13 +29,11 @@ corpse_detection_enabled = false
 ; ***********************************
 
 [logic@pri_a16_kovalski_start]
-$scheme = $logic
 active = walker@stand_base
 suitable = {-pri_a25_rfi_source_eliminated =check_npc_name(pri_a17_military_colonel_kovalski)} true
 prior = 200
 
 [walker@stand_base]:walker@presets
-$scheme = $walker
 meet = meet@stand_base
 def_state_standing = wait_na
 def_state_moving = walk_noweap
@@ -50,7 +45,6 @@ on_info3 = {-pri_b35_actor_rest +pri_b35_actor_is_guided} remark@b35_talk
 on_info4 = {-pri_a22_colonel_give_task +pri_a18_found_antenna +pri_a21_sentry_task_done +pri_a19_lab_x8_investigated} walker@pri_a22
 
 [meet@stand_base]
-$scheme = $meet
 meet_dialog = {-pri_a17_military_base_commander_task_dialog_end} pri_a17_military_base_commander_task_dialog, {+pri_a17_military_recon_squad_ambush_dialog_end -pri_a17_actor_bring_gauss_rifle} pri_a17_got_gauss, {+pri_a20_squad_attack_cam -pri_a20_talk_with_colonel_complete} pri_a16_military_colonel_a20_find_recon_squd_dialog, {+zat_a23_actor_has_gauss_rifle_documentation +pri_a20_talk_with_colonel_complete -pri_a21_sentry_task_done} pri_a16_colonel_a21_about_sentry_start, {+pri_a19_lab_x8_investigated +pri_a22_scene_done -pri_a25_rfi_source_eliminated -pri_a25_kovaloski_base_1st_dialog} pri_a17_military_colonel_kovalski_a25_base_reminding_1, {+pri_a19_lab_x8_investigated +pri_a22_scene_done -pri_a25_rfi_source_eliminated -pri_a25_kovaloski_base_2st_dialog} pri_a17_military_colonel_kovalski_a25_base_reminding_2
 close_snd_hello = nil
 close_snd_bye = nil
@@ -63,7 +57,6 @@ trade_enable = false
 allow_break = false
 
 [walker@start_pri_a20]:walker@presets
-$scheme = $walker
 meet = no_meet
 path_walk = military_colonel_kovalski_walk
 path_look = military_colonel_kovalski_look
@@ -73,7 +66,6 @@ on_info = {-pri_a20_run_radio_snd} %+pri_a20_run_radio_snd%
 on_info2 = {+pri_a20_radio_call_snd_end} walker@a20_answer_radio
 
 [walker@a20_answer_radio]:walker@presets
-$scheme = $walker
 meet = no_meet
 path_walk = military_colonel_kovalski_walk
 path_look = military_colonel_kovalski_look
@@ -83,7 +75,6 @@ on_signal = sound_end | animpoint@a20_table_look %+pri_a20_squad_attack_cam%
 on_info = {-pri_a20_cutscene_start} %=play_sound(pri_a20_communication_with_recon_squad) +pri_a20_cutscene_start%
 
 [animpoint@a20_table_look]:animpoint@presets
-$scheme = $animpoint
 meet = no_meet
 combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
@@ -94,7 +85,6 @@ on_info2 = {+pri_a20_colonel_talk_in_radio} %=play_sound(pri_a20_colonel_talk_in
 on_signal = sound_end | remark@ask_check_recon_squad
 
 [remark@ask_check_recon_squad]:remark@presets
-$scheme = $remark
 meet = meet@stand_base
 target = path | pri_a16_cutscene_actor_walk, 0
 anim = wait
@@ -103,7 +93,6 @@ on_signal = sound_end | {-pri_a20_once_task_give} %+pri_a20_once_task_give =give
 on_info = {!actor_in_zone(pri_a21_meet_kovalski_restrictor) +pri_a20_task_gived} walker@stand_base
 
 [walker@pri_a21_start]:walker@presets
-$scheme = $walker
 meet = no_meet
 path_walk = military_colonel_kovalski_walk
 path_look = military_colonel_kovalski_look
@@ -115,7 +104,6 @@ on_info3 = {=actor_in_zone(pri_a21_meet_kovalski_restrictor) +pri_a20_come_to_me
 on_info4 = {=actor_in_zone(pri_a21_meet_kovalski_restrictor)} %=stop_sound%
 
 [walker@sound_on_place]:walker@presets
-$scheme = $walker
 meet = no_meet
 path_walk = military_colonel_kovalski_walk
 path_look = military_colonel_kovalski_look
@@ -125,7 +113,6 @@ on_info = {+pri_a21_give_task_no_base} walker@stand_base, {+pri_a21_give_task_ba
 on_info2 = {-pri_a21_colonel_lets_talk} %=play_sound(pri_a21_colonel_lets_talk) +pri_a21_colonel_lets_talk%
 
 [remark@b35_talk]:remark@presets
-$scheme = $remark
 anim = wait_rac
 target = story | actor
 on_signal = anim_end | {-pri_b35_kovalski_calls_guide} %+pri_b35_kovalski_calls_guide =play_sound(pri_b35_kovalski_calls_guide)%
@@ -135,7 +122,6 @@ on_game_timer = 50 | {-pri_b35_kovalski_calls_guide} %+pri_b35_kovalski_calls_gu
 meet = no_meet
 
 [walker@pri_a22]:walker@presets
-$scheme = $walker
 meet = no_meet
 def_state_standing = wait_na
 def_state_moving = walk
@@ -145,7 +131,6 @@ on_info = {+pri_a22_kovalski_give_task_start} animpoint@a22_lean_on_table_in
 on_info2 = {-pri_a21_scene_end} %+pri_a21_scene_end%
 
 [animpoint@a22_lean_on_table_in]:animpoint@presets
-$scheme = $animpoint
 meet = no_meet
 cover_name = pri_a20_sc_kovalski_radio_anim_0000
 avail_animations = pri_a22_colonel_lean_on_table
@@ -153,21 +138,18 @@ on_info = {+pri_a22_kovalski_speak} %=play_sound(pri_a22_colonel_about_situation
 on_signal = sound_end | remark@a22_side_look
 
 [remark@a22_side_look]:remark@presets
-$scheme = $remark
 target = story | pri_a22_cutscene_actor_give_task
 anim = ward_noweap
 on_game_timer = 15 | %=play_sound(pri_a22_colonel_about_rfi_and_lost_suad)%
 on_signal = sound_end | remark@a22_to_actor
 
 [remark@a22_to_actor]:remark@presets
-$scheme = $remark
 target = story | pri_a22_cutscene_actor_give_task
 anim = ward_noweap
 on_game_timer = 15 | %=play_sound(pri_a22_colonel_give_task)%
 on_signal = sound_end | remark@a22_wait_cam %=give_task(pri_a22_rfi_source) +pri_a22_colonel_give_task%
 
 [remark@a22_wait_cam]:remark@presets
-$scheme = $remark
 meet = meet@stand_base
 target = path | pri_a16_a22_cutscene_actor_walk, 0
 anim = ward_noweap

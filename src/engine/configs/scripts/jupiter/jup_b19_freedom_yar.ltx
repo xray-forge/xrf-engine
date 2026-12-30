@@ -1,5 +1,4 @@
 [logic@jup_b19_freedom_yar]
-$scheme = $logic
 active = animpoint@start
 suitable = {=check_npc_name(jup_b19_freedom_yar)}
 prior = 200
@@ -7,7 +6,6 @@ post_combat_time = 5,5
 on_death = death
 
 [animpoint@start]
-$scheme = $animpoint
 cover_name = jup_a6_animpoint_yar
 use_camp = false
 on_info = {+jup_b19_yar_switch_smart_terrain} animpoint@back
@@ -22,7 +20,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [animpoint@back]
-$scheme = $animpoint
 cover_name = jup_a6_animpoint_yar
 use_camp = false
 on_info = {=npc_in_zone(jup_a6_sr_light)} animpoint@back_done
@@ -35,7 +32,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [animpoint@back_done]
-$scheme = $animpoint
 cover_name = jup_a6_animpoint_yar
 use_camp = false
 meet = meet
@@ -49,7 +45,7 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -57,7 +53,7 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = nil
 close_victim = nil
 far_anim = nil
@@ -70,9 +66,9 @@ trade_enable = false
 meet_on_talking = false
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+jup_b19_yar_enemy_or_dead%

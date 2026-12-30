@@ -1,0 +1,633 @@
+[$monster_base]:$common_ph_friction_params_on_npc_death
+; todo: Remove after definition of creatures
+actor_hit_effect = ?string
+custom_data = ?string
+feel_enemy_max_distance = ?f32
+feel_enemy_who_just_hit_max_distance = ?f32
+feel_enemy_who_made_sound_max_distance = ?f32
+* = any
+
+[$monsters_common]
+stay_after_death_time_interval = u32
+script_move_min_offset_from_leader = f32
+script_move_max_offset_from_leader = f32
+
+[$monster_shared_jumper]
+jump_delay = u32
+jump_factor = f32
+jump_ground_trace_range = f32
+jump_hit_trace_range = f32
+jump_build_line_distance = f32
+jump_min_distance = f32
+jump_max_distance = f32
+jump_max_angle = f32
+jump_max_height = ?f32
+jump_auto_aim_factor = ?f32
+* = any
+
+[$monster_shared_velocity]
+Velocity_Drag = f32[]
+Velocity_Invisible_Angular = ?f32
+Velocity_Invisible_Linear = ?f32
+Velocity_JumpGround = ?f32[]
+Velocity_JumpPrepare = ?f32[]
+Velocity_Jump_Stand = ?f32[]
+Velocity_JumpStart = ?f32[]
+Velocity_MoveBkwd = ?f32[]
+Velocity_MoveFwd = ?f32[]
+Velocity_Rotate = ?f32[]
+Velocity_RunFwdDamaged = f32[]
+Velocity_RunFwdNormal = f32[]
+Velocity_Stand = f32[]
+Velocity_Steal = f32[]
+Velocity_WalkFwdDamaged = f32[]
+Velocity_WalkFwdNormal = f32[]
+Velocity_WalkGrowl = ?f32[]
+Velocity_WalkSmelling = ?f32[]
+* = any
+
+[$monster_shared_sound]
+sound_aggressive = ?string
+sound_attack_hit = ?string
+sound_birth = ?string
+sound_bkgnd = ?string
+sound_contact = ?string
+sound_die = ?string
+sound_die_in_anomaly = ?string
+sound_distant_idle = ?string
+sound_eat = ?string
+sound_fly = ?string
+sound_growling = ?string
+sound_idle = ?string
+sound_landing = ?string
+sound_panic = ?string
+sound_shoot = ?string
+sound_steal = ?string
+sound_take_damage = ?string
+sound_tele_hold = ?string
+sound_tele_throw = ?string
+sound_threaten = ?string
+sound_threaten_hit = ?string
+sound_threaten_start = ?string
+* = any
+
+[$monster_shared_physical]
+ph_after_death_velocity_factor = f32
+ph_box0_center = vector
+ph_box0_size = vector
+ph_box1_center = vector
+ph_box1_size = vector
+ph_collision_damage_factor = f32
+ph_crash_speed_max = f32
+ph_crash_speed_min = f32
+ph_foot_size = ?vector
+ph_mass = f32
+ph_skel_fatal_impulse_factor = f32
+ph_skel_shot_up_factor = f32
+ph_skeleton_airr_ang_factor = f32
+ph_skeleton_airr_lin_factor = f32
+ph_skeleton_ddelay = f32
+ph_skeleton_hinger_factor1 = f32
+* = any
+
+[$monster_shared_radiation]
+radiation_health_v = ?f32
+radiation_immunity = ?f32
+radiation_linear_factor = f32
+radiation_max_distance = f32
+radiation_max_power = f32
+radiation_pp_effector_name = ?string
+radiation_pp_highest_at = ?f32
+radiation_quadratic_factor = f32
+radiation_v = ?f32
+* = any
+
+[$monster_shared_psy]
+psy_health_v = ?f32
+psy_linear_factor = f32
+psy_max_distance = f32
+psy_max_power = f32
+psy_quadratic_factor = f32
+* = any
+
+[$monster_shared_fire]
+fire_linear_factor = f32
+fire_max_distance = f32
+fire_max_power = f32
+fire_quadratic_factor = f32
+fire_wound_immunity = ?f32
+* = any
+
+[$monster_shared_elements]:$monster_shared_radiation,$monster_shared_psy,$monster_shared_fire
+* = any
+
+[$monster_shared]:$monster_shared_velocity,$monster_shared_sound,$monster_shared_physical,$monster_shared_elements
+Accel_Aggressive = f32
+Accel_Calm = f32
+Accel_Generic = f32
+DamagedThreshold = f32
+DayTime_Begin = u8
+DayTime_End = u8
+DynamicObjectsCount = u32
+LegsCount = u8
+MaxAttackDist = f32
+MaxHealthValue = f32
+Max_Satiety = ?f32 ; todo: Not used?
+Melee_Rotation_Factor = ?f32 ; 1.5 by default
+MinAttackDist = f32
+Min_Satiety = ?f32 ; todo: Not used?
+Morale_Attack_Success_Quant = f32
+Morale_Despondent_Speed = f32
+Morale_Despondent_Threashold = f32
+Morale_Hit_Quant = f32
+Morale_Stable_Speed = f32
+Morale_Take_Heart_Speed = f32
+Run_Attack_Delay = ?u32[] ; todo tuple: u32,u32
+Run_Attack_Dist = ?f32[]
+SoundThreshold = f32
+SpaceRestrictionSection = string[]
+Spawn_Inventory_Item_Probability = f32
+Spawn_Inventory_Item_Section = ?string
+actor_restrictor = ?string
+aom_animation_left = ?string
+aom_animation_right = ?string
+aom_attack_radius = ?f32
+aom_enabled = ?u8
+aom_far_radius = ?u8
+aom_max_go_close_time = ?u32
+aom_only_jump = ?u8
+aom_prediction_factor = ?f32
+aom_prepare_time = ?u32
+aom_update_side_period = ?f32
+as_min_dist = f32
+as_step = f32
+attack_effector = string
+attack_params = string
+attack_radius = ?f32
+attack_sound_delay = u32
+bleeding_v = f32
+bone_eye_left = ?string
+bone_eye_right = ?string
+bone_fire = string
+bone_head = ?string
+bone_spin = ?string
+bone_torso = ?string
+community = ?string
+corpse_visual = string
+critical_wound_anim_head = ?string
+critical_wound_anim_legs = ?string
+critical_wound_anim_torso = ?string
+critical_wound_bones_head = ?string
+critical_wound_bones_legs = ?string
+critical_wound_bones_torso = ?string
+critical_wound_decrease_quant = ?f32
+critical_wound_threshold = ?f32
+damage = ?section
+destroyed_vis_name = string
+distance_to_corpse = f32
+distant_idle_sound_delay = u32
+distant_idle_sound_range = f32
+eat_freq = f32
+eat_slice = f32
+eat_slice_weight = f32
+eat_sound_delay = u32
+ef_creature_type = u8
+ef_detector_type = u8
+ef_weapon_type = u8
+eye_fov = ?f32
+eye_range = f32
+health_hit_part = f32
+hit_type = { enum = [strike, telepatic, wound] }
+icon = ?string
+idle_sound_delay = u32
+immunities_sect = section
+killer_clsids = string[]
+material = string
+max_hear_dist = f32
+min_wound_size = f32
+monster_type = { enum = [indoor, outdoor], optional = true }
+morale_v = f32
+panic_threshold = ?f32
+power_hit_part = f32
+prediction_factor = ?f32
+protections_sect = ?section
+rank = ?u8
+satiety_critical = f32
+satiety_health_v = f32
+satiety_power_v = f32
+satiety_threshold = f32
+satiety_v = f32
+selector_approach = ?f32[]
+separate_factor = ?f32
+separate_range = ?f32
+sleep_health = f32
+sleep_power = f32
+sleep_psy_health = f32
+sleep_radiation = f32
+sleep_satiety = f32
+smart_terrain_choose_interval = string
+spec_rank = { enum = [novice, regular, normal, experienced, strong, veteran, weak], optional = true }
+species = string
+squad_attack_algorithm = ?u8 ; boolean ; 0 by default
+step_params = string
+terrain = ?string
+vision_danger_section = section
+vision_free_section = section
+visual = string
+weapon_usage = ?u8 ; boolean
+wound_incarnation_v = f32
+* = any
+
+[$monster_vision]
+always_visible_distance = f32
+decrease_value = f32
+luminocity_factor = f32
+max_view_distance = f32
+min_view_distance = f32
+time_quant = f32
+transparency_threshold = f32
+velocity_factor = f32
+visibility_threshold = f32
+
+[$monster_step_params]
+; anim | Cycles | time1 | power1 | time2 | power2 |
+stand_crawl_0 = ?f32[]
+stand_drag_0 = ?f32[]
+stand_run_0 = ?f32[]
+stand_run_dmg_0 = ?f32[]
+stand_run_damaged_0 = ?f32[]
+stand_run_fwd_0 = ?f32[]
+stand_steal_0 = ?f32[]
+stand_walk_0 = ?f32[]
+stand_walk_damaged_0 = ?f32[]
+stand_walk_dmg_0 = ?f32[]
+stand_walk_fwd_0 = ?f32[]
+stand_walk_fwd_dmg_0 = ?f32[]
+
+[$monster_attack_params]
+; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
+jump_ataka_02 = ?f32[]
+jump_attack_1 = ?f32[]
+run_jamp_1 = ?f32[]
+stand_atack_run_0 = ?f32[]
+stand_attack_0 = ?f32[]
+stand_attack_1 = ?f32[]
+stand_attack_2 = ?f32[]
+stand_attack_2_1 = ?f32[]
+stand_attack_3 = ?f32[]
+stand_attack_run_0 = ?f32[]
+stand_attack_run_left_0 = ?f32[]
+stand_attack_run_right_0 = ?f32[]
+stand_run_attack_left_0 = ?f32[]
+stand_run_attack_right_0 = ?f32[]
+stand_stamina_attack_0 = ?f32[]
+vampire_2 = ?f32[]
+
+[$monster_damage]
+; bone_name = <hit_scale>,-1,<wound_scale>
+bip01_head = ?f32[]
+bip01_l_thigh = ?vector
+bip01_l_upperarm = ?vector
+bip01_neck = ?vector
+bip01_pelvis = ?vector
+bip01_r_thigh = ?vector
+bip01_r_upperarm = ?vector
+bip01_spine = ?vector
+bip01_spine1 = ?vector
+bip01_spine2 = ?vector
+bip01_spine3 = ?vector
+chest = ?vector
+default = ?vector
+head = ?f32[]
+hip = ?vector
+neck = ?vector
+spine = ?vector
+tail = ?vector
+
+[$monster_protections]
+skin_armor = f32
+hit_fraction_monster = f32
+
+[$bloodsucker]:$alife_base,$spawn_object,$monster_base,$monster_shared
+EffectDistance = f32
+Invisibility_BlinkMicroInterval = u32
+Invisibility_BlinkTime = u32
+Invisibility_EnergySpeed = f32
+Particle_Invisible = string
+Particles_Invisible_Tracks = string
+Particles_Invisible_Tracks_Freq = u32
+Predator_Visual = string
+Sound_Alien = string
+Sound_Growl = string
+Sound_Invisibility_Change_State = string
+Sound_Vampire_Grasp = string
+Sound_Vampire_Hit = string
+Sound_Vampire_StartHunt = string
+Sound_Vampire_Sucking = string
+Vampire_Delay = u16
+Vampire_Distance = f32
+Vampire_GainHealth = f32
+Vampire_Sufficient_Hits = u8
+Vampire_Want_Speed = f32
+Vampire_Wound = f32
+full_visibility_radius = f32
+invisibility_activate_delay = ?u32
+no_visibility_radius = f32
+partial_visibility_radius = f32
+vampire_effector = string
+visibility_state_change_min_delay = u16
+
+[$boar]:$alife_base,$spawn_object,$monster_base,$monster_shared
+
+[$burer]:$alife_base,$spawn_object,$monster_base,$monster_shared
+Gravi_Cooldown = u32
+Gravi_Hit_Power = f32
+Gravi_Impulse_To_Enemy = f32
+Gravi_Impulse_To_Objects = f32
+Gravi_MaxDist = f32
+Gravi_MinDist = f32
+Gravi_Radius = f32
+Gravi_Speed = f32
+Gravi_Step = f32
+Gravi_Time_To_Hold = u32
+Particle_Gravi_Prepare = string
+Particle_Gravi_Wave = string
+Particle_Shield = string
+Particle_Tele_Object = string
+Tele_Find_Radius = f32
+Tele_Fly_Velocity = f32
+Tele_Max_Distance = f32
+Tele_Max_Handled_Objects = u32
+Tele_Max_Time = u32
+Tele_Min_Distance = f32
+Tele_Object_Height = f32
+Tele_Object_Max_Mass = f32
+Tele_Object_Min_Mass = f32
+Tele_Raise_Speed = f32
+Tele_Time_To_Hold = u32
+anti_aim_animation = string
+anti_aim_detection_gain_speed = f32
+anti_aim_detection_loose_speed = f32
+anti_aim_effectors = string[]
+anti_aim_max_angle = f32
+anti_aim_timeout = f32
+max_runaway_time = u32
+normal_distance = f32
+runaway_distance = f32
+scan_critical_value = f32
+scan_decrease_value = f32
+scan_effector_section = section
+scan_radius = f32
+scan_sound = string
+scan_trace_time_freq = f32
+scan_velocity_threshold = f32
+shield_cooldown = u32
+shield_keep_particle = string
+shield_keep_particle_period = u32
+shield_time = u32
+sound_gravi_attack = string
+sound_gravi_wave = string
+sound_tele_attack = string
+sound_tele_hold = string
+sound_tele_throw = string
+weapon_drop_stamina_k = f32
+weapon_drop_velocity = f32
+weight_to_stamina_hit = f32
+
+[$chimera]:$alife_base,$spawn_object,$monster_base,$monster_shared,$monster_shared_jumper
+attack_jump_timeout = u32
+attack_radius = f32
+default = vector
+head_boss = vector
+hip = vector
+neck_r = vector
+num_attack_jumps = u32
+num_prepare_jumps = u32
+prepare_jump_timeout = u32
+spine = vector
+spine_1 = vector
+stealth_timeout = u32
+
+[$controller]:$alife_base,$spawn_object,$monster_base,$monster_shared
+Control_Hit = string
+Friend_Community_Overrides = string
+Max_Controlled_Count = u8
+control_effector = section
+control_fx_texture = string
+control_fx_texture2 = string
+psy_pp_effector_name = string
+psy_pp_highest_at = f32
+psy_sound = string
+selector_cover = f32[]
+selector_getaway = f32[]
+selector_free_hunting = f32[]
+selector_hear_sound = f32[]
+selector_walk_around = f32[]
+sound_control_hit = string
+sound_control_start = string
+stamina_hit = f32
+tube_at_once = bool
+tube_condition_min_delay = u32
+tube_condition_min_distance = f32
+tube_condition_see_duration = u32
+tube_damage = f32
+
+[$crow]:$spawn_object,$monster_shared_elements
+Health = f32
+MaxHealthValue = f32
+angular_speed = f32
+bleeding_v = f32
+burn_immunity = f32
+chemical_burn_immunity = f32
+corpse_visual = string
+ef_creature_type = i8
+explosion_immunity = f32
+goal_change_delta = f32
+goal_variability = f32[]
+health_hit_part = f32
+idle_sound_delta = f32
+min_height = f32
+min_wound_size = f32
+morale_v = f32
+ph_box0_center = vector
+ph_box0_size = vector
+ph_box1_center = vector
+ph_box1_size = vector
+ph_crash_speed_max = f32
+ph_crash_speed_min = f32
+ph_mass = f32
+power_hit_part = f32
+satiety_critical = f32
+satiety_health_v = f32
+satiety_power_v = f32
+satiety_v = f32
+shock_immunity = f32
+sleep_health = f32
+sleep_power = f32
+sleep_psy_health = f32
+sleep_radiation = f32
+sleep_satiety = f32
+spawn = { enum = [on, off] }
+species = string
+speed = f32
+strike_immunity = f32
+telepatic_immunity = f32
+wound_immunity = f32
+wound_incarnation_v = f32
+
+[$dog]:$alife_base,$spawn_object,$monster_base,$monster_shared,$monster_shared_jumper
+anim_factor = f32
+corpse_use_timeout = u32
+drive_out_time = u32
+max_move_dist = f32
+min_life_time = u32
+min_move_dist = f32
+min_sleep_time = u32
+
+[$flesh]:$alife_base,$spawn_object,$monster_base,$monster_shared
+
+[$gigant]:$alife_base,$spawn_object,$monster_base,$monster_shared,$monster_shared_jumper
+Anomaly_Detect_Radius = f32
+Anomaly_Detect_Time_Remember = u32
+HugeKick_Damage = f32
+HugeKick_MinMaxDelay = u32[] ; todo: tuple?
+HugeKick_MinMaxDist = { tuple = [f32, f32] }
+HugeKick_Particles = string
+HugeKick_Time_SlowDown = u32
+step_effector_amplitude = f32
+step_effector_period_number = f32
+step_effector_time = f32
+threaten_effector = string
+
+[$phantom]:$monster_base,$spawn_object,$monster_shared_sound,$monster_shared_elements
+spawn = { enum = [on, off] }
+rank = u8
+species = string
+visuals = string[]
+speed = f32
+angular_speed = f32
+contact_hit = f32
+ef_creature_type = i8
+particles_birth = string
+particles_fly = string
+particles_contact = string
+particles_shoot = string
+material = string
+visual = ?string
+
+[$poltergeist]:$alife_base,$spawn_object,$monster_base,$monster_shared
+Delay_Flame_Aggressive = u32
+Delay_Flame_Min = u32
+Delay_Flame_Normal = u32
+Delay_Scare_Aggressive = u32
+Delay_Scare_Min = u32
+Delay_Scare_Normal = u32
+Delay_Tele_Aggressive = u32
+Delay_Tele_Min = u32
+Delay_Tele_Normal = u32
+Height_Change_Max_Time = u32
+Height_Change_Min_Time = u32
+Height_Change_Velocity = f32
+Height_Max = f32
+Height_Min = f32
+Hidden_Particles = ?string
+Invisible_Energy_Activate_Value = f32
+Invisible_Energy_Aggressive_Restore_Velocity = f32
+Invisible_Energy_Critical_Value = f32
+Invisible_Energy_Decline_Velocity = f32
+Invisible_Energy_Restore_Velocity = f32
+Particles_Damage = string
+Particles_Death = string
+Particles_Hidden = string
+Particles_Idle = string
+Sound_Idle = ?string
+Tele_Collision_Damage = ?f32
+Tele_Delay_Between_Objects_Raise_Time = ?u32
+Tele_Delay_Between_Objects_Time = ?u32
+Tele_Distance = ?f32
+Tele_Find_Radius = ?f32
+Tele_Fly_Time = ?f32
+Tele_Fly_Velocity = ?f32
+Tele_Hold_Time = ?u32
+Tele_Object_Count = ?u32
+Tele_Object_Height = ?f32
+Tele_Object_Max_Mass = ?f32
+Tele_Object_Min_Mass = ?f32
+Tele_Raise_Speed = ?f32
+Tele_Time_Object_Keep = ?u32
+Tele_Wait_Time = ?u32
+anger_hunger_threshold = f32
+anger_loud_threshold = f32
+detection_far_range = ?f32
+detection_far_range_factor = ?f32
+detection_fly_around_change_direction_time = ?u32
+detection_fly_around_distance = ?f32
+detection_fly_around_level = ?f32
+detection_linear_factor = ?f32
+detection_loose_speed = ?f32
+detection_max_level = ?f32
+detection_near_range_factor = ?f32
+detection_pp_effector_name = ?string
+detection_speed_factor = ?f32
+detection_success_level = ?f32
+flame_aura_radius = ?f32
+flame_fire_time_delay = ?u32
+flame_fire_time_play = ?u32
+flame_hit_delay = ?u32
+flame_hit_value = ?f32
+flame_length = ?f32
+flame_max_dist = ?f32
+flame_max_height = ?f32
+flame_min_dist = ?f32
+flame_min_height = ?f32
+flame_particles_fire = ?string
+flame_particles_prepare = ?string
+flame_particles_stop = ?string
+flame_scan_delay_min_max = ?u32[]
+flame_scan_effector_section = ?section
+flame_scan_radius = ?f32
+flame_scan_sound = ?string
+flame_sound = ?string
+flames_count = ?u32
+flames_delay = ?u32
+pp_effector_name = ?string
+pp_highest_at = f32
+type = { enum = [telekinetic, flamer] }
+
+[$pseudodog]:$alife_base,$spawn_object,$monster_base,$monster_shared,$monster_shared_jumper
+anger_hunger_threshold = f32
+anger_loud_threshold = f32
+sound_psy_attack = string
+
+[$psy_dog]:$pseudodog
+Max_Phantoms_Count = ?u32
+Min_Phantoms_Count = ?u32
+Phantoms_Count = u32
+Time_Phantom_Appear = ?u32
+Time_Phantom_Respawn = u32
+anger_hunger_threshold = f32
+anger_loud_threshold = f32
+aura_effector = string
+sound_psy_attack = string
+
+[$pseudodog_phantom]:$pseudodog
+appear_effector = string
+particles_appear = string
+particles_disappear = string
+attack_params = string
+
+[$snork]:$alife_base,$spawn_object,$monster_base,$monster_shared,$monster_shared_jumper
+
+[$tushkano]:$alife_base,$spawn_object,$monster_base,$monster_shared
+ImpulseMax = f32
+ImpulseMin = f32
+always_visible_distance = f32
+decrease_value = f32
+hit_power = f32
+luminocity_factor = f32
+max_view_distance = f32
+min_view_distance = f32
+time_quant = f32
+transparency_threshold = f32
+velocity_factor = f32
+visibility_threshold = f32

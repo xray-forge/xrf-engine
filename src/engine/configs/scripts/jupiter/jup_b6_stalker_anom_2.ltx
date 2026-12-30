@@ -1,12 +1,10 @@
 [walker@generic]
-$scheme = $walker
 gather_items_enabled = false
 help_wounded_enabled = true
 corpse_detection_enabled = false
 wounded = wounded
 
 [logic@jup_b6_stalker_1_anom_2]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_freedom_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_duty_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_stalker_) -jup_b6_anom_2_count_end} true
 prior = 45
 active = walker@anom_1
@@ -14,11 +12,10 @@ on_death = death
 post_combat_time = 0, 0
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %=dec_counter(jup_b6_anom_2_st_count)%
 
 [walker@anom_1]:walker@generic
-$scheme = $walker
 path_walk = st_1_scan
 path_look = st_1_scan_look
 def_state_moving = run
@@ -38,7 +35,6 @@ on_info8 = {=counter_greater(jup_b6_anom_2_count_4:140) -jup_b6_anom_2_snd_4} %+
 on_info9 = {=counter_greater(jup_b6_anom_2_count_4:70) -jup_b6_anom_2_snd_8} %+jup_b6_anom_2_snd_8 =play_sound(jup_b6_stalker_1_fourth_measurement_in_progress)%
 
 [camper@fighter_1]:walker@generic
-$scheme = $camper
 path_walk = st_1_def
 path_look = st_1_def_look
 radius = 15
@@ -50,7 +46,6 @@ on_info = {!has_enemy -jup_b6_anom_2_alarm} walker@anom_1 %-jup_b6_stalkers_unde
 on_game_timer = 15 | {-jup_b6_stalkers_under_attack} %+jup_b6_stalkers_under_attack =play_sound(jup_b6_stalker_1_monsters_coming_) +jup_b6_anom_2_guard%
 
 [logic@jup_b6_stalker_2_anom_2]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_freedom_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_duty_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_stalker_) -jup_b6_anom_2_count_end} true
 prior = 44
 active = walker@anom_2
@@ -58,7 +53,6 @@ on_death = death
 post_combat_time = 0, 0
 
 [walker@anom_2]:walker@generic
-$scheme = $walker
 path_walk = st_2_scan
 path_look = st_2_scan_look
 def_state_moving = run
@@ -78,7 +72,6 @@ on_info8 = {=counter_greater(jup_b6_anom_2_count_4:140) -jup_b6_anom_2_snd_4} %+
 on_info9 = {=counter_greater(jup_b6_anom_2_count_4:70) -jup_b6_anom_2_snd_8} %+jup_b6_anom_2_snd_8 =play_sound(jup_b6_stalker_1_fourth_measurement_in_progress)%
 
 [camper@fighter_2]:walker@generic
-$scheme = $camper
 path_walk = st_2_def
 path_look = st_2_def_look
 radius = 15
@@ -90,7 +83,6 @@ on_info = {!has_enemy -jup_b6_anom_2_alarm} walker@anom_2 %-jup_b6_stalkers_unde
 on_game_timer = 15 | {-jup_b6_stalkers_under_attack } %+jup_b6_stalkers_under_attack =play_sound(jup_b6_stalker_1_monsters_coming_) +jup_b6_anom_2_guard%
 
 [logic@jup_b6_stalker_3_anom_2]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_freedom_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_duty_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_stalker_) -jup_b6_anom_2_count_end} true
 prior = 43
 active = walker@anom_3
@@ -98,7 +90,6 @@ on_death = death
 post_combat_time = 0, 0
 
 [walker@anom_3]:walker@generic
-$scheme = $walker
 path_walk = st_3_scan
 path_look = st_3_scan_look
 def_state_moving = run
@@ -118,7 +109,6 @@ on_info8 = {=counter_greater(jup_b6_anom_2_count_4:140) -jup_b6_anom_2_snd_4} %+
 on_info9 = {=counter_greater(jup_b6_anom_2_count_4:70) -jup_b6_anom_2_snd_8} %+jup_b6_anom_2_snd_8 =play_sound(jup_b6_stalker_1_fourth_measurement_in_progress)%
 
 [camper@fighter_3]:walker@generic
-$scheme = $camper
 path_walk = st_3_def
 path_look = st_3_def_look
 radius = 15
@@ -130,7 +120,6 @@ on_info = {!has_enemy -jup_b6_anom_2_alarm} walker@anom_3 %-jup_b6_stalkers_unde
 on_game_timer = 15 | {-jup_b6_stalkers_under_attack } %+jup_b6_stalkers_under_attack =play_sound(jup_b6_stalker_1_monsters_coming_) +jup_b6_anom_2_guard%
 
 [logic@jup_b6_stalker_4_anom_2]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_freedom_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_duty_stalker_) -jup_b6_anom_2_count_end} true, {=target_squad_name(jup_b6_stalker_) -jup_b6_anom_2_count_end} true
 prior = 42
 active = walker@anom_4
@@ -138,7 +127,6 @@ on_death = death
 post_combat_time = 0, 0
 
 [walker@anom_4]:walker@generic
-$scheme = $walker
 path_walk = st_4_scan
 path_look = st_4_scan_look
 def_state_moving = run
@@ -159,7 +147,6 @@ on_info9 = {=counter_greater(jup_b6_anom_2_count_4:70) -jup_b6_anom_2_snd_8} %+j
 wounded = wounded
 
 [camper@fighter_4]:walker@generic
-$scheme = $camper
 path_walk = st_4_def
 path_look = st_4_def_look
 radius = 15
@@ -171,14 +158,12 @@ on_info = {!has_enemy -jup_b6_anom_2_alarm} walker@anom_4 %-jup_b6_stalkers_unde
 on_game_timer = 15 | {-jup_b6_stalkers_under_attack } %+jup_b6_stalkers_under_attack =play_sound(jup_b6_stalker_1_monsters_coming_) +jup_b6_anom_2_guard%
 
 [logic@jup_b6_stalker_1_anom_2_def]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_)} true, {=target_squad_name(jup_b6_freedom_stalker_)} true, {=target_squad_name(jup_b6_duty_stalker_)} true, {=target_squad_name(jup_b6_stalker_)} true
 prior = 40
 active = camper@six_cover_1
 post_combat_time = 0, 0
 
 [camper@six_cover_1]:walker@generic
-$scheme = $camper
 path_walk = st_1_def
 path_look = st_1_def_look
 def_state_moving = assault
@@ -187,7 +172,6 @@ on_info = {+jup_b6_anom_2_count_end !has_enemy} camper@ready_to_go_1
 meet = no_meet
 
 [camper@ready_to_go_1]:walker@generic
-$scheme = $camper
 path_walk = st_1_def
 path_look = st_1_def_look
 on_game_timer = 20 | {-jup_b6_anom_2_ready_to_go} %+jup_b6_anom_2_ready_to_go =play_sound(jup_b6_stalker_1_measurements_done)%
@@ -197,14 +181,12 @@ def_state_campering_fire = threat_fire
 combat_ignore_cond = {=fighting_dist_ge(55)} true
 
 [logic@jup_b6_stalker_2_anom_2_def]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_)} true, {=target_squad_name(jup_b6_freedom_stalker_)} true, {=target_squad_name(jup_b6_duty_stalker_)} true, {=target_squad_name(jup_b6_stalker_)} true
 prior = 40
 active = camper@six_cover_2
 post_combat_time = 0, 0
 
 [camper@six_cover_2]:walker@generic
-$scheme = $camper
 path_walk = st_2_def
 path_look = st_2_def_look
 def_state_moving = assault
@@ -213,7 +195,6 @@ on_info = {+jup_b6_anom_2_count_end !has_enemy} camper@ready_to_go_2
 meet = no_meet
 
 [camper@ready_to_go_2]:walker@generic
-$scheme = $camper
 path_walk = st_2_def
 path_look = st_2_def_look
 on_game_timer = 20 | {-jup_b6_anom_2_ready_to_go} %+jup_b6_anom_2_ready_to_go =play_sound(jup_b6_stalker_1_measurements_done)%
@@ -223,14 +204,12 @@ def_state_campering_fire = threat_fire
 combat_ignore_cond = {=fighting_dist_ge(55)} true
 
 [logic@jup_b6_stalker_3_anom_2_def]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_)} true, {=target_squad_name(jup_b6_freedom_stalker_)} true, {=target_squad_name(jup_b6_duty_stalker_)} true, {=target_squad_name(jup_b6_stalker_)} true
 prior = 40
 active = camper@six_cover_3
 post_combat_time = 0, 0
 
 [camper@six_cover_3]:walker@generic
-$scheme = $camper
 path_walk = st_3_def
 path_look = st_3_def_look
 def_state_moving = assault
@@ -239,7 +218,6 @@ meet = no_meet
 combat_ignore_cond = {=fighting_dist_ge(55)} true
 
 [camper@ready_to_go_3]:walker@generic
-$scheme = $camper
 path_walk = st_3_def
 path_look = st_3_def_look
 on_game_timer = 20 | {-jup_b6_anom_2_ready_to_go} %+jup_b6_anom_2_ready_to_go =play_sound(jup_b6_stalker_1_measurements_done)%
@@ -249,14 +227,12 @@ def_state_campering_fire = threat_fire
 combat_ignore_cond = {=fighting_dist_ge(55)} true
 
 [logic@jup_b6_stalker_4_anom_2_def]
-$scheme = $logic
 suitable = {=target_squad_name(jup_b1_stalker_)} true, {=target_squad_name(jup_b6_freedom_stalker_)} true, {=target_squad_name(jup_b6_duty_stalker_)} true, {=target_squad_name(jup_b6_stalker_)} true
 prior = 40
 active = camper@six_cover_4
 post_combat_time = 0, 0
 
 [camper@six_cover_4]:walker@generic
-$scheme = $camper
 path_walk = st_4_def
 path_look = st_4_def_look
 def_state_moving = assault
@@ -265,7 +241,6 @@ meet = no_meet
 combat_ignore_cond = {=fighting_dist_ge(55)} true
 
 [camper@ready_to_go_4]:walker@generic
-$scheme = $camper
 path_walk = st_4_def
 path_look = st_4_def_look
 on_game_timer = 20 | {-jup_b6_anom_2_ready_to_go } %+jup_b6_anom_2_ready_to_go =play_sound(jup_b6_stalker_1_measurements_done)%
@@ -275,7 +250,7 @@ def_state_campering_fire = threat_fire
 combat_ignore_cond = {=fighting_dist_ge(55)} true
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil

@@ -1,17 +1,15 @@
 [logic@jup_a10_bandit_guard_2]
-$scheme = $logic
 suitable = {=target_squad_name(jup_a10_bandit_squad_3) !check_npc_name(jup_a10_bandit_leader)} true
 prior = 100
 active = walker@jup_a10_bandit_guard_2
 
 [walker@jup_a10_bandit_guard_2]
-$scheme = $walker
 path_walk = jup_a10_bandit_guard_2_walk
 path_look = jup_a10_bandit_guard_2_look
 on_actor_dist_le = 20 | {=actor_has_weapon} remark
 
 [remark]
-$scheme = $remark
+$schema = $remark
 anim = backoff2
 target = story | actor
 snd = jup_a10_bandits_warn

@@ -1,12 +1,10 @@
 #include "pas_b400_field_general.ltx"
 
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_psy_antenna@tunnel
 
 [sr_psy_antenna@tunnel]:sr_psy_antenna@def
-$scheme = $sr_psy_antenna
 on_info = {+pas_b400_field_tunnel_off} sr_idle@nil
 
 [sr_idle@nil]
-$scheme = $sr_idle

@@ -1,13 +1,11 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_idle@wait
 
 [sr_idle@wait]
-$scheme = $sr_idle
 on_info = {+pri_a28_update_task_cover_strelok} sr_idle@squad_neutral
 
 [sr_idle@squad_neutral]
-$scheme = $sr_idle
 on_info = {!squad_exist(pri_a16_military_squad)} sr_idle@timeout %+pri_a28_squad_dead +pri_a28_strelok_dead +pri_a28_koval_dead%
 on_info2 = {+pri_a28_actor_enemy} sr_idle@timeout %=set_squad_enemy_to_actor(pri_a16_military_squad) +pri_a28_strelok_dead +pri_a28_koval_dead%
 on_info3 = {=squad_exist(pri_a16_military_squad) =is_squad_enemy_to_actor(pri_a16_military_squad) !counter_greater(pri_a28_friendly_hit:7)} %=set_squad_friend_to_actor(pri_a16_military_squad)%
@@ -19,14 +17,11 @@ on_info8 = {+pri_a28_actor_in_zone_stay} sr_idle@nil, {+pri_a28_actor_in_zone_le
 on_game_timer = 300 | {=squad_exist(pri_a16_military_squad)} sr_idle@heal_a_little_bit
 
 [sr_idle@heal_a_little_bit]
-$scheme = $sr_idle
 on_info = {=squad_exist(pri_a16_military_squad)} %=set_squad_friend_to_actor(pri_a16_military_squad)%
 on_info2 = {=squad_exist(pri_a28_evac_squad)} %=set_squad_friend_to_actor(pri_a28_evac_squad)%
 on_info3 = sr_idle@squad_neutral %=heal_squad(pri_a16_military_squad)%
 
 [sr_idle@timeout]
-$scheme = $sr_idle
 on_game_timer = 150 | sr_idle@nil %+pri_a28_actor_enemy_to_squad +pri_a28_squad_dead%
 
 [sr_idle@nil]
-$scheme = $sr_idle

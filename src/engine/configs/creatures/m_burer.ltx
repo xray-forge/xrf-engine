@@ -1,5 +1,5 @@
 [m_burer_e]:monster_base
-$scheme = $burer
+$schema = $burer
 GroupControlSection = spawn_group
 SpaceRestrictionSection = space_restrictor,zone_mosquito_bald,zone_radioactive
 $spawn = "monsters\burer\burer" ; option for Level Editor
@@ -220,12 +220,12 @@ rank = 19
 spec_rank = normal
 
 [burer_protections]
-$scheme = $monster_protections
+$schema = $monster_protections
 skin_armor = 0.5
 hit_fraction_monster = 0.2
 
 [burer_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 1.0
 strike_immunity = 1.0
 shock_immunity = 1.0
@@ -237,7 +237,7 @@ explosion_immunity = 0.5
 fire_wound_immunity = 0.7
 
 [burer_vision_free]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.6
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -249,7 +249,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [burer_vision_danger]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.6
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -261,7 +261,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [m_burer_attack_params]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 ; Left hand Strike
 stand_attack_0 = 0.4, 0.70, 100, 2.0, 1.0, 0.5, -1.6, 1.6, -1.6, 1.6, 2.5
@@ -287,7 +287,7 @@ neck = 1, -1, 0.5
 head = 2, -1, 0.2
 
 [m_burer_attack_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.1 ; 0.01
 duality_v = 0.01 ; 0.01
 blur = 0.01
@@ -308,7 +308,7 @@ ce_period_number = 2.0
 ce_power = 1.0 ; 0.7 ; power
 
 [m_burer_scan_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.003
 duality_v = 0.002
 blur = 1.5

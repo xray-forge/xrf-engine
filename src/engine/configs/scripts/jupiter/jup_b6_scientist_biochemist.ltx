@@ -1,11 +1,9 @@
 [logic@jup_b6_scientist_biochemist]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b6_scientist_biochemist)} true
 prior = 200
 active = walker@firstmeet
 
 [walker@firstmeet]
-$scheme = $walker
 path_walk = bio_walk
 path_look = bio_look
 def_state_standing = wait_trade
@@ -24,7 +22,7 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_snd_hello = jup_b6_scientist_biochemist_greeting
 close_snd_bye = jup_b6_scientist_biochemist_farewell
 close_anim = nil

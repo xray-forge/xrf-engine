@@ -1,5 +1,4 @@
 [walker@generic]
-$scheme = $walker
 gather_items_enabled = false
 help_wounded_enabled = true
 corpse_detection_enabled = false
@@ -7,7 +6,6 @@ wounded = wounded
 danger = danger
 
 [logic@jup_b1_stalker_3]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b1_stalker_3) !actor_has_item(jup_b1_half_artifact) -jup_b1_task_done} true
 prior = 70
 active = walker@first
@@ -16,14 +14,12 @@ on_combat = combat
 post_combat_time = 0, 0
 
 [walker@first]:walker@generic
-$scheme = $walker
 path_walk = st_3_first_stand
 path_look = st_3_first_look
 on_info = {=actor_has_item(jup_b1_half_artifact)} camper@zombie, {+jup_b1_start} walker@go_to_tunnel
 on_info2 = {+jup_b1_st_go_home} patrol@go_to_base
 
 [walker@go_to_tunnel]:walker@generic
-$scheme = $walker
 def_state_moving1 = assault
 path_walk = st_3_go_1
 path_look = st_3_look_1
@@ -31,7 +27,6 @@ on_info = {+jup_b1_zomb_is_dead +jup_b1_zomb_3_is_dead +jup_b1_zomb_2_is_dead} c
 meet = no_meet
 
 [camper@camp]:walker@generic
-$scheme = $camper
 def_state_moving = sneak_run
 path_walk = st_3_go_2
 path_look = st_3_look_2
@@ -40,14 +35,12 @@ on_signal = at_pos | camper@camp_talk
 meet = no_meet
 
 [camper@camp_talk]:walker@generic
-$scheme = $camper
 path_walk = st_3_go_2
 path_look = st_3_look_2
 on_info = {+jup_b1_zomb_is_dead +jup_b1_zomb_3_is_dead +jup_b1_zomb_2_is_dead} walker@camp
 meet = no_meet
 
 [walker@camp]:walker@generic
-$scheme = $walker
 path_walk = st_3_go_3
 path_look = st_3_look_3
 meet = meet@for_art
@@ -55,14 +48,12 @@ on_info = {+jup_b1_kill_tuskano} remark@shoot_tushkano
 on_info2 = {=dist_to_actor_le(3) -jup_b1_sd_4} %=play_sound(jup_b1_stalkers_first_stay) +jup_b1_sd_4%
 
 [meet@for_art]
-$scheme = $meet
 close_distance = 4
 close_anim = hide
 abuse = false
 use = false
 
 [remark@shoot_tushkano]:walker@generic
-$scheme = $remark
 anim = threat_fire
 target = story | jup_b1_tushkano_target
 on_game_timer = 30 | walker@camp2
@@ -71,14 +62,12 @@ combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
 
 [walker@camp2]:walker@generic
-$scheme = $walker
 def_state_moving1 = patrol
 path_walk = st_3_go_3
 path_look = st_3_look_3
 meet = no_meet
 
 [remark@psy_back]:walker@generic
-$scheme = $remark
 anim = psy_pain
 target = path | jup_b1_st_3_zombie_look, 0
 on_timer = 10000 | remark@thanks
@@ -87,7 +76,6 @@ combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
 
 [remark@thanks]:walker@generic
-$scheme = $remark
 anim = hide_no_wpn
 target = path | jup_b1_st_3_zombie_look, 0
 meet = meet@get_on_air
@@ -97,7 +85,6 @@ in_restr = jup_b1_anomal_place
 on_timer = 15000 | {!talking} walker@on_air
 
 [meet@get_on_air]
-$scheme = $meet
 close_snd_hello = nil
 close_snd_bye = nil
 snd_on_use = nil
@@ -110,7 +97,6 @@ trade_enable = false
 allow_break = false
 
 [walker@on_air]:walker@generic
-$scheme = $walker
 def_state_moving1 = assault
 path_walk = st_3_final_stay
 path_look = st_3_final_look
@@ -119,14 +105,12 @@ meet = no_meet
 on_signal = at_pos | walker@on_air_talk
 
 [walker@on_air_talk]:walker@generic
-$scheme = $walker
 path_walk = st_3_final_stay
 path_look = st_3_final_look
 on_info = {=dist_to_actor_ge(75)} patrol@go_to_base %+jup_b1_go_from_task%, {+jup_b1_go_from_task} patrol@go_to_base
 meet = meet@go_home
 
 [meet@go_home]
-$scheme = $meet
 close_distance = 10
 close_anim = guard
 close_victim = actor
@@ -136,7 +120,6 @@ trade_enable = false
 allow_break = false
 
 [patrol@go_to_base]:walker@generic
-$scheme = $patrol
 path_walk = patrol_to_the_home
 formation = back
 on_signal = at_pos | %-jup_b1_st_mission%
@@ -144,7 +127,6 @@ meet = no_meet
 on_info = {=health_le(0.5) !actor_enemy} %=restore_health%
 
 [logic@jup_b1_zomb_stalker_3]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b1_stalker_3) =actor_has_item(jup_b1_half_artifact)} true
 prior = 70
 active = camper@zombie
@@ -153,7 +135,6 @@ on_combat = combat
 post_combat_time = 0, 0
 
 [camper@zombie]:walker@generic
-$scheme = $camper
 path_walk = st_3_zombie_stay
 path_look = st_3_zombie_look
 on_game_timer = 10 | remark@psy_wounded %+jup_b1_spawn_controller%
@@ -166,7 +147,6 @@ combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
 
 [remark@psy_wounded]:walker@generic
-$scheme = $remark
 anim = psy_pain
 target = path | jup_b1_st_3_zombie_look, 0
 on_info = {=actor_in_zone(jup_b1_zombie_start_zone)} remark@turnin_zombie
@@ -177,7 +157,6 @@ meet = no_meet
 show_spot = false
 
 [remark@turnin_zombie]:walker@generic
-$scheme = $remark
 anim = psy_pain
 target = path | jup_b1_st_3_zombie_look, 0
 on_info = {+jup_b1_controller_is_dead} remark@psy_back %=set_squad_goodwill(jup_b1_stalker_squad:friend)%
@@ -188,7 +167,6 @@ combat_ignore_keep_when_attacked = true
 meet = no_meet
 
 [walker@zombied]:walker@generic
-$scheme = $walker
 path_walk = st_3_zombie_walk
 on_info = {+jup_b1_controller_is_dead} remark@psy_back %=set_squad_goodwill(jup_b1_stalker_squad:friend)%
 on_info2 = {=health_le(0.2)} %=restore_health%
@@ -198,7 +176,7 @@ in_restr = jup_b1_anomal_place
 combat_ignore_cond = {=check_enemy_name(jup_b1_controller)} true
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 ignore_distance_grenade = 0
 ignore_distance_corpse = 0
@@ -206,7 +184,7 @@ ignore_distance_hit = 0
 ignore_distance_sound = 0
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -214,9 +192,9 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [combat]
-$scheme = $combat
+$schema = $combat
 on_info = {=actor_enemy} %+jup_b1_actor_atk_squad%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = {=killed_by_actor -jup_b1_give_task =squad_exist(jup_b1_stalker_squad)} %+jup_b1_actor_atk_squad +jup_1_stalker_squad_killed_before_mission +jup_b1_stalker_3_is_dead =set_squad_enemy_to_actor(jup_b1_stalker_squad) =stop_sound%, {-jup_b1_give_task =squad_exist(jup_b1_stalker_squad)} %+jup_1_stalker_squad_killed_before_mission +jup_b1_stalker_3_is_dead =stop_sound%, {-jup_b1_give_task +jup_b1_stalker_1_is_dead +jup_b1_stalker_2_is_dead +jup_b1_stalker_4_is_dead} %+jup_1_stalker_squad_killed_before_mission +jup_b1_squad_is_dead +jup_b1_stalker_3_is_dead =stop_sound%, {+jup_b1_give_task +jup_b1_stalker_1_is_dead +jup_b1_stalker_2_is_dead +jup_b1_stalker_4_is_dead} %+jup_b1_squad_is_dead +jup_b1_stalker_3_is_dead =stop_sound%, {=killed_by_actor =squad_exist(jup_b1_stalker_squad)} %+jup_b1_stalker_3_is_dead =set_squad_enemy_to_actor(jup_b1_stalker_squad) =stop_sound%, %+jup_b1_stalker_3_is_dead =stop_sound%

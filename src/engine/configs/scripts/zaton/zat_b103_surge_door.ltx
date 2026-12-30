@@ -1,25 +1,21 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_door@open
 
 [ph_door@def]
-$scheme = $ph_door
 on_info = {=surge_started =squad_in_zone_all(zat_b103_lost_merc_squad1:zat_surge_hide_b103)} ph_door@lock
 
 [ph_door@close]:ph_door@def
-$scheme = $ph_door
 locked = false
 closed = true
 on_use = ph_door@open
 
 [ph_door@open]:ph_door@def
-$scheme = $ph_door
 locked = false
 closed = false
 on_use = ph_door@close
 
 [ph_door@lock]
-$scheme = $ph_door
 locked = true
 closed = true
 on_info = {=surge_complete} ph_door@open

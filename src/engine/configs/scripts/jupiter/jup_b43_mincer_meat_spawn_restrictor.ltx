@@ -1,14 +1,11 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_idle@turn_off
 
 [sr_idle@turn_off]
-$scheme = $sr_idle
 on_info = sr_idle@wait %=turn_off(jup_b43_mincer_meat_lamp)%
 
 [sr_idle@wait]
-$scheme = $sr_idle
 on_info = {+jup_b43_contract_brought_first_artefact =dist_to_actor_ge(30)} sr_idle@nil %=spawn_object(jup_b43_af_mincer_meat:jup_b43_mincer_meat_spawn_point) =turn_on(jup_b43_mincer_meat_lamp)%
 
 [sr_idle@nil]
-$scheme = $sr_idle

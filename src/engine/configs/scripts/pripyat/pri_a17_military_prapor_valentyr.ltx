@@ -1,12 +1,10 @@
 [walker@generic]
-$scheme = $walker
 gather_items_enabled = false
 help_wounded_enabled = false
 corpse_detection_enabled = false
 wounded = wounded
 
 [logic@pri_a17_military_prapor_valentyr]
-$scheme = $logic
 suitable = {-pri_a17_actor_leaver =check_npc_name(pri_a17_military_prapor_valentyr)} true
 prior = 70
 active = walker@start
@@ -16,7 +14,6 @@ post_combat_time = 0, 0
 known_info = known_info
 
 [walker@start]:walker@generic
-$scheme = $walker
 path_walk = val_start
 def_state_standing = threat_na
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -25,7 +22,6 @@ on_game_timer = 35 | smartcover@start
 meet = no_meet
 
 [smartcover@start]:walker@generic
-$scheme = $smartcover
 def_state_moving1 = assault
 cover_name = pri_a17_val_cover_start
 cover_state = default_behavior
@@ -34,7 +30,6 @@ on_info = {+pri_a17_mon_ambush_killed} walker@safe, {+pri_a17_patrol_dead} walke
 meet = no_meet
 
 [walker@tocover1]:walker@generic
-$scheme = $walker
 path_walk = val_move_1
 def_state_moving1 = assault
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -42,7 +37,6 @@ on_signal = at_position | smartcover@val_first_cover
 meet = no_meet
 
 [smartcover@val_first_cover]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_val_cover_1
 cover_state = lookout_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -51,7 +45,6 @@ on_info2 = {+pri_a17_recon_go} smartcover@val_second_cover
 meet = no_meet
 
 [smartcover@val_second_cover]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_val_cover_2
 cover_state = default_behavior
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -61,7 +54,6 @@ meet = no_meet
 in_restr = pri_a17_no_way_1
 
 [smartcover@ready_to_attack]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_val_cover_2
 cover_state = default_behavior
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -70,7 +62,6 @@ in_restr = pri_a17_no_way_1
 meet = no_meet
 
 [camper@attack]:walker@generic
-$scheme = $camper
 path_walk = val_fight
 path_look = val_pat_look
 def_state_moving1 = assault
@@ -85,7 +76,6 @@ meet = no_meet
 combat_ignore_cond = {=check_enemy_name(pri_a17_monolith_preacher)} true
 
 [walker@squad_go_check]:walker@generic
-$scheme = $walker
 path_walk = val_chek_sit
 path_look = val_chek_look
 def_state_moving1 = assault
@@ -94,7 +84,6 @@ combat_ignore_cond = {=fighting_dist_ge (25)} true, {=check_enemy_name(pri_a17_m
 meet = no_meet
 
 [walker@defend]:walker@generic
-$scheme = $walker
 path_walk = val_chek_fight
 path_look = val_pat_look
 out_restr = pri_a17_val_chek_fight_zone
@@ -106,14 +95,12 @@ meet = no_meet
 combat_ignore_cond = {=check_enemy_name(pri_a17_monolith_preacher)} true
 
 [walker@safe]:walker@generic
-$scheme = $walker
 path_walk = val_chek_fight
 path_look = val_chek_look
 on_info = {+pri_a17_actor_has_gauss_rifle} walker@fintalk
 meet = meet@get_f_gauss
 
 [meet@get_f_gauss]
-$scheme = $meet
 meet_state = 15| guard
 meet_state_wpn = 15| guard
 victim = 15| actor
@@ -124,7 +111,6 @@ meet_dialog = pri_a17_military_recon_squad_after_scene_dialog
 trade_enable = false
 
 [walker@fintalk]:walker@generic
-$scheme = $walker
 path_walk = val_final_talk
 path_look = val_final_look
 on_game_timer = 80 | {-pri_a17_taras_dead !is_playing_sound !actor_enemy} %=play_sound(pri_a17_recon_squad_prapor_to_commander)%
@@ -133,7 +119,6 @@ on_signal = sound_end | %+pri_a17_val_fin_talk_end%
 meet = no_meet
 
 [patrol@home]:walker@generic
-$scheme = $patrol
 path_walk = patrol_home
 formation = back
 on_signal = path_end | walker@base_1
@@ -143,7 +128,6 @@ out_restr = pri_a16_sr_noweap
 def_state_moving = assault
 
 [walker@base]
-$scheme = $walker
 path_walk = val_base_stay
 path_look = val_base_look
 def_state_standing = ward
@@ -151,7 +135,7 @@ on_info = {=squad_in_zone_all(pri_a17_recon_squad:pri_surge_hide_a16) =check_sma
 out_restr = pri_a16_sr_noweap
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -159,18 +143,17 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [combat]
-$scheme = $combat
+$schema = $combat
 on_info = {=actor_enemy} %+pri_a17_actor_attack_military%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = {=killed_by_actor =squad_exist(pri_a17_recon_squad)} %+pri_a17_actor_attack_military +pri_a17_val_dead =set_squad_enemy_to_actor(pri_a17_recon_squad) =stop_sound%, %+pri_a17_val_dead =stop_sound%
 
 [known_info]
 pri_a17_val_is_dead
 
 [logic@pri_a17_military_prapor_valentyr_dead]
-$scheme = $logic
 suitable = {+pri_a17_actor_leaver =check_npc_name(pri_a17_military_prapor_valentyr)} true
 prior = 70
 active = walker@val_dead
@@ -180,17 +163,14 @@ post_combat_time = 0, 0
 known_info = known_info
 
 [walker@val_dead]:walker@generic
-$scheme = $walker
 path_walk = val_dead
 on_info = walker@val_dead_2 %=teleport_npc(pri_a17_val_dead)%
 meet = no_meet
 
 [walker@val_dead_2]:walker@generic
-$scheme = $walker
 path_walk = val_dead
 on_game_timer = 20 | walker@val_dead_3 %=hit_npc(self:pri_a17_taras_chek_fight:bip01_head:1:33)%
 
 [walker@val_dead_3]:walker@generic
-$scheme = $walker
 path_walk = val_dead
 on_game_timer = 5 | nil %=kill_npc%

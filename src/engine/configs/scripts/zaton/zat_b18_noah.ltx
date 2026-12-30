@@ -1,5 +1,4 @@
 [logic@zat_b18_noah]
-$scheme = $logic
 active = walker@meet
 suitable = {=check_npc_name(zat_b18_noah)}
 prior = 100
@@ -7,7 +6,6 @@ on_hit = hit
 on_death = death
 
 [walker@meet]
-$scheme = $walker
 path_walk = noah_walker_1_walk
 path_look = noah_door_shooting_mark ; noah_walker_1_look
 def_state_standing = guard_na
@@ -28,7 +26,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@no_meet]
-$scheme = $walker
 path_walk = noah_walker_1_walk
 path_look = noah_walker_1_look
 def_state_standing = guard_na
@@ -48,7 +45,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@shoot_door]
-$scheme = $remark
 anim = threat_fire ; threat_fire
 target = path | zat_b18_noah_door_shooting_mark, 0
 meet = no_meet
@@ -65,7 +61,6 @@ corpse_detection_enabled = false
 out_restr = zat_b18_out_restrictor_noah
 
 [walker@stop]
-$scheme = $walker
 path_walk = noah_walker_1_walk
 path_look = noah_door_shooting_mark
 def_state_standing = threat_na
@@ -82,7 +77,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@aim_to_actor]
-$scheme = $remark
 anim = threat_na
 target = story | actor
 on_info = {+zat_b18_noah_remembers -zat_b18_noah_go_away} walker@meet
@@ -101,7 +95,6 @@ corpse_detection_enabled = false
 out_restr = zat_b18_out_restrictor_noah
 
 [remark@fire]
-$scheme = $remark
 anim = threat_na
 target = story | actor
 meet = no_meet
@@ -117,7 +110,6 @@ corpse_detection_enabled = false
 out_restr = zat_b18_out_restrictor_noah
 
 [walker@fire]
-$scheme = $walker
 path_walk = noah_walker_1_walk
 path_look = noah_walker_1_look
 def_state_standing = guard_na
@@ -133,7 +125,7 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = guard_na
 close_victim = actor
 close_distance = 7
@@ -145,7 +137,6 @@ trade_enable = false
 allow_break = false
 
 [meet@weap]
-$scheme = $meet
 close_anim = threat_na
 close_victim = actor
 close_distance = 7
@@ -157,7 +148,7 @@ trade_enable = false
 allow_break = false
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -165,7 +156,7 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 ignore_distance_grenade = 0
 ignore_distance_corpse = 0
@@ -173,16 +164,15 @@ ignore_distance_hit = 0
 ignore_distance_sound = 0
 
 [meet@no_speak]
-$scheme = $meet
 use = false
 snd_on_use = zat_b18_noah_no_talk
 close_anim = guard_na
 close_distance = 20
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -zat_b18_actor_enemy} %+zat_b18_actor_enemy =stop_sound%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+zat_b18_noah_dead =stop_sound%

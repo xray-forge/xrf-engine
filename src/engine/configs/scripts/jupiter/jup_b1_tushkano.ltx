@@ -1,5 +1,4 @@
 [logic@jup_b1_tushkano_1]
-$scheme = $logic
 active = mob_home
 suitable = {=check_npc_name(jup_b1_tushkano_target)} true
 prior = 70
@@ -7,7 +6,7 @@ on_death = mob_death
 monster_job = true
 
 [mob_home]
-$scheme = $mob_home
+$schema = $mob_home
 path_home = tushkano_spawn
 braindead = true
 combat_ignore_cond = true
@@ -17,15 +16,13 @@ on_info = {+jup_b1_actor_atk_squad} mob_home@2
 on_timer = 7500 | %=kill_npc%
 
 [mob_home@2]
-$scheme = $mob_home
 path_home = bad_stalker_spawn
 
 [mob_death]
-$scheme = $mob_death
+$schema = $mob_death
 on_info = %=inc_counter(jup_b1_tushkano_death)%
 
 [logic@jup_b1_tushkano_2]
-$scheme = $logic
 active = mob_home
 suitable = {=is_monster_tushkano !check_npc_name(jup_b1_tushkano_target)} true
 prior = 70
@@ -33,7 +30,6 @@ on_death = mob_death
 monster_job = true
 
 [logic@jup_b1_tushkano_3]
-$scheme = $logic
 active = mob_home
 suitable = {=is_monster_tushkano !check_npc_name(jup_b1_tushkano_target)} true
 prior = 70
@@ -41,7 +37,6 @@ on_death = mob_death
 monster_job = true
 
 [logic@jup_b1_tushkano_4]
-$scheme = $logic
 active = mob_home
 suitable = {=is_monster_tushkano !check_npc_name(jup_b1_tushkano_target)} true
 prior = 70
@@ -49,7 +44,6 @@ on_death = mob_death
 monster_job = true
 
 [logic@jup_b1_tushkano_5]
-$scheme = $logic
 active = mob_home
 suitable = {=is_monster_tushkano !check_npc_name(jup_b1_tushkano_target)} true
 prior = 70

@@ -1,12 +1,10 @@
 [logic@pri_a16_medic]
-$scheme = $logic
 suitable = {-pri_a25_task_start -pri_b305_fifth_cam_end =check_npc_name(pri_a25_base_medic)} true
 prior = 200
 active = animpoint@base
 level_spot = medic
 
 [animpoint@base]
-$scheme = $animpoint
 cover_name = pri_a16_animp_medic
 combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
@@ -19,7 +17,7 @@ corpse_detection_enabled = false
 use_camp = false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_snd_hello = nil
 close_snd_bye = nil
 close_anim = nil

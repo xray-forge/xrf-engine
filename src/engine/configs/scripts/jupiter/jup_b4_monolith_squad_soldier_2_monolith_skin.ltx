@@ -1,5 +1,4 @@
 [logic@jup_b4_monolith_squad_soldier_2_monolith_skin]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b4_monolith_squad_soldier_2_monolith_skin)}
 active = walker@begin
 prior = 100
@@ -7,7 +6,6 @@ on_hit = hit
 on_death = death
 
 [walker@begin]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_2_monolith_skin_begin_walk
 path_look = monolith_squad_soldier_2_monolith_skin_begin_look
@@ -20,7 +18,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dolg_come]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_2_monolith_skin_1_walk
 path_look = monolith_squad_soldier_2_monolith_skin_1_look
@@ -33,7 +30,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dolg_come2]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_2_monolith_skin_1_walk
 path_look = monolith_squad_soldier_2_monolith_skin_1_look
@@ -45,7 +41,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@dolg_come3]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_2_monolith_skin_1_walk
 path_look = monolith_squad_soldier_2_monolith_skin_1_look
@@ -58,7 +53,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@freedom]
-$scheme = $walker
 use_camp = false
 path_walk = monolith_squad_soldier_2_monolith_skin_near_fire_walk
 path_look = monolith_squad_soldier_2_monolith_skin_near_fire_look
@@ -70,11 +64,11 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = %+jup_b4_monolith_squad_hit%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+jup_b4_soldier_2_death +jup_b4_duty_aling2 +jup_b4_recruit_2_serve_duty_sound +jup_b4_freedom_monolit_soldier_2_near_fire%
 
 [meet_speak_boos]

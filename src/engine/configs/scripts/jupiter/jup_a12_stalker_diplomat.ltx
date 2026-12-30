@@ -1,11 +1,9 @@
 [logic@jup_a12_stalker_diplomat]
-$scheme = $logic
 active = animpoint@stand_start
 suitable = {=check_npc_name(jup_a12_stalker_diplomat)} true
 prior = 200
 
 [animpoint@argue]
-$scheme = $animpoint
 cover_name = jup_a6_animp_diplomat
 avail_animations = animpoint_stay_table
 use_camp = false
@@ -25,7 +23,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@stand_start]
-$scheme = $animpoint
 cover_name = jup_a6_animp_diplomat
 avail_animations = animpoint_stay_table
 use_camp = false
@@ -41,7 +38,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@stand_after]
-$scheme = $animpoint
 cover_name = jup_a6_animp_diplomat
 use_camp = false
 meet = meet@stand_start_meet
@@ -53,7 +49,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet@stand_start_meet]
-$scheme = $meet
 close_snd_hello = nil
 close_snd_bye = nil
 close_anim = nil

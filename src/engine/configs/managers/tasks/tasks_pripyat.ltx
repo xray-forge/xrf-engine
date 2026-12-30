@@ -1,5 +1,5 @@
 [pri_a17_task_find_gauss_rifle]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Neizvestnoe_oruzhie
 on_init = %=send_tip(st_resupply_ready:can_resupply) +pri_a22_actor_needs_ammo_supply -pri_a22_actor_needs_ammo_supply_one_done +pri_a22_actor_needs_grenade_supply +pri_a25_actor_needs_medikit_supply +pri_a25_actor_needs_medikit_basic_supply +pri_a25_free_repair%
 prior = 120
@@ -12,7 +12,7 @@ condlist_1 = {=is_dead(pri_a17_military_colonel_kovalski) =story_object_exist(pr
 condlist_2 = {+pri_a28_update_task_cover_strelok} reversed
 
 [pri_a20_check_recon_squad_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Propavshaya_razvedgruppa
 on_init = %=send_tip(st_resupply_ready:can_resupply) +pri_a22_actor_needs_ammo_supply -pri_a22_actor_needs_ammo_supply_one_done +pri_a22_actor_needs_grenade_supply +pri_a25_actor_needs_medikit_supply +pri_a25_actor_needs_medikit_advanced_supply%
 prior = 121
@@ -23,7 +23,7 @@ target = pri_a20_check_recon_squad_task
 condlist_0 = {+pri_a20_talk_with_colonel_complete} complete
 
 [pri_a18_inspect_monolith]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Skoplenie_monolita
 on_init = %=send_tip(st_resupply_ready:can_resupply) +pri_a22_actor_needs_ammo_supply -pri_a22_actor_needs_ammo_supply_one_done +pri_a22_actor_needs_grenade_supply +pri_a25_actor_needs_medikit_supply +pri_a25_actor_needs_medikit_basic_supply%
 prior = 122
@@ -35,7 +35,7 @@ condlist_0 = {+pri_a18_use_idol_done !squad_exist(pri_a18_monolith_idol_squad)} 
 on_complete = %=inc_faction_goodwill_to_actor(army:250)%
 
 [pri_a21_find_sentry_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Propavshiy_chasovoy
 prior = 123
 storyline = true
@@ -46,7 +46,7 @@ condlist_0 = {+pri_a21_sentry_task_done} complete
 on_complete = %+pri_a21_task_end =inc_faction_goodwill_to_actor(army:250)%
 
 [pri_a22_talk_with_kovalski]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Razgovor_s_glazu_na_glaz
 prior = 125
 storyline = true
@@ -57,7 +57,7 @@ condlist_0 = {+pri_a22_talk_with_kovalski_task_compete} complete
 on_complete = %+pri_a21_task_end =inc_faction_goodwill_to_actor(army:250)%
 
 [pri_a22_rfi_source]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Radiopomehi
 on_init = %=send_tip(st_resupply_ready:can_resupply) +pri_a22_actor_needs_ammo_supply -pri_a22_actor_needs_ammo_supply_one_done +pri_a22_actor_needs_grenade_supply +pri_a25_actor_needs_medikit_supply +pri_a25_actor_needs_medikit_basic_supply%
 prior = 126
@@ -68,7 +68,7 @@ target = {+pri_a25_check_freezer_knock} pri_a25_base_medic, {+pri_a25_destroy_an
 condlist_0 = {+pri_a25_rfi_source_eliminated} complete
 
 [pri_b305_check_unknown_signal]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Neizvestniy
 on_init = %=send_tip(st_resupply_ready:can_resupply) +pri_a22_actor_needs_ammo_supply -pri_a22_actor_needs_ammo_supply_one_done +pri_a22_actor_needs_grenade_supply +pri_a25_actor_needs_medikit_supply +pri_a25_actor_needs_medikit_advanced_supply%
 prior = 128
@@ -79,7 +79,7 @@ target = {+pri_b305_third_cam_end} pri_surge_hide_a16, {+pri_b305_kirilov_signal
 condlist_0 = {+pri_b305_quest_completed} complete
 
 [pri_b305_kovalskiy_talk]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Radiopomehi
 prior = 127
 storyline = true
@@ -89,7 +89,7 @@ target = pri_a17_military_colonel_kovalski
 condlist_0 = {+pri_b305_second_cam_end} complete
 
 [pri_a28_evacuation]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Evakuatsiya
 on_init = %=send_tip(st_resupply_ready:can_resupply) +pri_a22_actor_needs_ammo_supply -pri_a22_actor_needs_ammo_supply_one_done +pri_a22_actor_needs_grenade_supply +pri_a25_actor_needs_medikit_supply +pri_a25_actor_needs_medikit_elite_supply%
 prior = 129
@@ -101,7 +101,7 @@ condlist_0 = {+pri_a28_scene_end} complete
 condlist_1 = {+pri_a28_helis_leave} fail %+pri_a28_scene_end%
 
 [pri_a28_recover_medic]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Evakuatsiya
 prior = 128
 storyline = false
@@ -114,7 +114,7 @@ condlist_2 = {+pri_a28_actor_enemy =is_alive(pri_a25_base_medic)} fail %=kill_np
 condlist_3 = {+pri_a28_helis_leave =is_alive(pri_a25_base_medic)} fail %=kill_npc(pri_a25_base_medic)%, {+pri_a28_helis_leave !is_alive(pri_a25_base_medic)} fail
 
 [pri_a19_lab_x8_investigation]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Laboratoriya_X8
 prior = 124
 storyline = true
@@ -124,7 +124,7 @@ target = {!actor_on_level(labx8)} pri_b306_sr_control, {=actor_on_level(labx8) -
 condlist_0 = {!actor_on_level(labx8) +lx8_doc_1} complete
 
 [pri_b35_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Odin_vistrel
 prior = 2
 storyline = false
@@ -137,7 +137,7 @@ condlist_2 = {+pri_a28_update_task_cover_strelok} reversed
 on_complete = %+pri_b35_task_end =inc_faction_goodwill_to_actor(army:250)%
 
 [pri_b306_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Laboratoriya_X8
 prior = 125
 storyline = false

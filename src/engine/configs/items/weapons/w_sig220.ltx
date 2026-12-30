@@ -1,7 +1,7 @@
 [wpn_sig220]:weapon_base,identity_immunities,weapon_probability,default_weapon_params
 $npc = on
 $prefetch = 8
-$scheme = $item_weapon
+$schema = $item_weapon
 $spawn = "weapons\sig220"
 GroupControlSection = spawn_group
 PDM_disp_accel_factor = 1.1
@@ -148,13 +148,13 @@ zoom_enabled = true
 zoom_rotate_time = 0.25
 
 [wpn_sig220_snd_shoot]
-$scheme = $item_weapon_sound_layers
+$schema = $item_weapon_sound_layers
 snd_1_layer = weapons\sig220\sig220_shoot
 snd_2_layer = weapons\_distance_shooting_mid\pm_distant
 snd_3_layer = weapons\_distance_shooting_far\pm_distant
 
 [wpn_sig220_hud]:hud_base
-$scheme = $item_weapon_hud
+$schema = $item_weapon_hud
 aim_hud_offset_pos = -0.098600,0.060100,-0.170000
 aim_hud_offset_pos_16x9 = -0.098600,0.060100,-0.170000
 aim_hud_offset_rot = 0.015100,0.013000,-0.014900
@@ -196,7 +196,7 @@ shell_point = 0,0,0
 zoom_hide_crosshair = true
 
 [wpn_sig220_nimble]:wpn_sig220
-$scheme = $item_weapon
+$schema = $item_weapon
 $spawn = "weapons\wpn_sig220_nimble"
 ammo_mag_size = 10
 condition_queue_shot_dec = 0.0017

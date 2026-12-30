@@ -1,5 +1,4 @@
 [logic@zat_b7_bandit_boss_sultan_b5]
-$scheme = $logic
 active = walker@start
 suitable = {=check_npc_name(zat_b7_duty_illicit_dealer) -zat_b5_trader_death} true
 prior = 100
@@ -8,7 +7,6 @@ on_death = death
 on_hit = hit
 
 [walker@start]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -26,7 +24,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@start_work_bandit]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -45,7 +42,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@start_work_bandit_2]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -64,7 +60,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@timer_to_remark]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -82,7 +77,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@speak_sultan]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_bandit_sultan_2_walk,0
 on_info = %=play_sound(zat_b5_dealer_bandit_speak_1)%
@@ -97,7 +91,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@wait]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -115,7 +108,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@speak_sultan_2]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_bandit_sultan_2_walk,0
 on_info = %=play_sound(zat_b5_dealer_bandit_speak_2)%
@@ -130,7 +122,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@wait_2]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -148,7 +139,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@fire]
-$scheme = $remark
 anim = guard_na
 target = path | zat_b5_smart_terrain_zat_b5_stalker_commander_camper_1_walk,0
 on_info = %=play_sound(zat_b5_dealer_angry)%
@@ -162,7 +152,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@fight_bandit]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 out_restr = zat_b5_smart_terrain_attack
@@ -178,7 +167,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@start_work_dealer]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_11_walk
 path_look = zat_b5_dolg_trader_11_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -195,7 +183,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@wait_actor]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_11_walk
 path_look = zat_b5_dolg_trader_11_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -213,7 +200,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@timer_to_position]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_11_walk
 path_look = zat_b5_dolg_trader_11_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -231,7 +217,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@move_to_position]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_2_walk
 path_look = zat_b5_dolg_trader_2_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -249,7 +234,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@move_to_position_2]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_3_walk
 path_look = zat_b5_dolg_trader_3_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -267,7 +251,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@move_to_position_3]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_4_walk
 path_look = zat_b5_dolg_trader_4_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -285,7 +268,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@on_position]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -303,7 +285,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@start_bandits]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -321,7 +302,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@wait_bandits]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -339,7 +319,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@see_bandits]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -357,7 +336,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@dealer_timer_to_remark]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -375,7 +353,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@dealer_speak_sultan]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_bandit_sultan_2_walk,0
 on_info = %=play_sound(zat_b5_dealer_bandit_speak_1)%
@@ -390,7 +367,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@dealer_wait]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -408,7 +384,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@dealer_speak_sultan_2]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_bandit_sultan_2_walk,0
 on_info = %=play_sound(zat_b5_dealer_bandit_speak_2)%
@@ -423,7 +398,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@dealer_wait_2]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -441,7 +415,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@dealer_fire]
-$scheme = $remark
 anim = caution
 target = path | zat_b5_smart_terrain_zat_b5_stalker_commander_camper_1_walk,0
 on_info = %=play_sound(zat_b5_dealer_angry)%
@@ -457,7 +430,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@dealer_fire_2]
-$scheme = $remark
 anim = guard
 target = path | zat_b5_smart_terrain_zat_b5_stalker_commander_camper_1_walk,0
 on_info = %=play_sound(zat_b5_dealer_kill_bandits)%
@@ -473,7 +445,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@fight_dealer]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 out_restr = zat_b5_smart_terrain_attack
@@ -489,7 +460,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@after_fight]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -505,7 +475,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@go_on]
-$scheme = $walker
 path_walk = walker_7_walk
 path_look = walker_7_look
 ; out_restr = zat_b5_dolg_trader_1_defence
@@ -521,7 +490,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [walker@fight]
-$scheme = $walker
 path_walk = zat_b5_dolg_trader_1_walk
 path_look = zat_b5_dolg_trader_1_look
 out_restr = zat_b5_smart_terrain_attack
@@ -534,7 +502,6 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [remark@see_actor]
-$scheme = $remark
 anim = guard
 target = story | actor
 on_info = %=play_sound(zat_b5_dealer_angry)%
@@ -549,7 +516,7 @@ corpse_detection_enabled = false
 wounded = wounded
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -557,7 +524,7 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = guard_na
 close_victim = actor
 use = true
@@ -568,13 +535,13 @@ meet_dialog = zat_b5_illicit_dealer_dialog
 close_distance = 3
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor -zat_b5_dolg_enemy} %+zat_b5_dolg_enemy +zat_b5_meat%, {-zat_b5_meat +zat_b5_actor_together_dealer +zat_b5_bandit_speak_1_done} %+zat_b5_meat%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+zat_b5_trader_death +zat_b5_meat =inc_counter(killer_death)%

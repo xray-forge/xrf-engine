@@ -1,5 +1,4 @@
 [wounded@no_wound]
-$scheme = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -7,7 +6,6 @@ hp_cover = 0|false
 hp_fight = 0|false
 
 [logic@pri_b35_envoy]
-$scheme = $logic
 active = walker@leader_start
 suitable = {-pri_b35_rendevous_done =check_npc_name(pri_b35_envoy)} true
 prior = 200
@@ -15,12 +13,10 @@ on_death = death
 on_combat = combat
 
 [walker@leader_start]
-$scheme = $walker
 path_walk = envoy_start_walk
 on_info = walker@rendevous
 
 [walker@rendevous]
-$scheme = $walker
 path_walk = envoy_rendevous_walk
 path_look = envoy_rendevous_look
 def_state_moving1 = walk
@@ -34,7 +30,6 @@ on_info6 = {-pri_b35_attack_started =has_actor_enemy} %+pri_b35_attack_started%
 on_signal = path_end | %+pri_b35_rendevous_in_process%
 
 [remark@rendevous]
-$scheme = $remark
 anim = wait_na
 on_game_timer = 100 | %+pri_b35_rendevous_done%
 on_info = {+pri_b35_attack_started} %+pri_b35_rendevous_done%
@@ -42,22 +37,20 @@ on_info2 = {-pri_b35_attack_started =has_actor_enemy} %+pri_b35_attack_started%
 target = story | pri_b35_merc_leader
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+pri_b35_envoy_out +pri_b35_rendevous_done +pri_b35_rendevous_in_process +pri_b35_attack_started%
 
 [combat]
-$scheme = $combat
+$schema = $combat
 on_info = {-pri_b35_attack_started =has_actor_enemy} %+pri_b35_attack_started%
 
 [logic@pri_b35_envoy_after]
-$scheme = $logic
 active = walker@envoy_after
 suitable = {+pri_b35_rendevous_done =check_npc_name(pri_b35_envoy)} true
 prior = 200
 on_death = death
 
 [walker@envoy_after]
-$scheme = $walker
 path_walk = envoy_after_walk
 combat_ignore_cond = true
 combat_ignore_keep_when_attacked = true
@@ -67,21 +60,18 @@ wounded = wounded@no_wound
 on_info = {=npc_in_zone(pri_b35_sr_envoy_escape)} %=destroy_object +pri_b35_envoy_escape%
 
 [logic@pri_b35_envoy_squad_1]
-$scheme = $logic
 active = walker@envoy_squad_after_no_attack
 suitable = {+pri_b35_rendevous_done !check_npc_name(pri_b35_envoy) =target_squad_name(pri_b35_envoy_squad)} true
 prior = 200
 on_combat = combat
 
 [logic@pri_b35_envoy_squad_2]
-$scheme = $logic
 active = walker@envoy_squad_after_no_attack
 suitable = {+pri_b35_rendevous_done !check_npc_name(pri_b35_envoy) =target_squad_name(pri_b35_envoy_squad)} true
 prior = 200
 on_combat = combat
 
 [walker@envoy_squad_after]
-$scheme = $walker
 path_walk = envoy_after_walk
 out_restr = pri_b35_sr_envoy_escape
 combat_ignore_cond = true
@@ -92,7 +82,6 @@ on_info = {=npc_in_zone(pri_b35_sr_envoy_escape)} %=destroy_object%
 on_info2 = {!actor_in_zone(pri_b35_sr_actor_position)} %=destroy_object%
 
 [walker@envoy_squad_after_no_attack]
-$scheme = $walker
 path_walk = envoy_after_walk
 out_restr = pri_b35_sr_envoy_escape
 on_info = {+pri_b35_attack_started} walker@envoy_squad_after
@@ -103,37 +92,31 @@ def_state_moving = patrol
 wounded = wounded@no_wound
 
 [logic@pri_b35_envoy_1]
-$scheme = $logic
 active = walker@envoy_1_start
 suitable = {-pri_b35_rendevous_done !check_npc_name(pri_b35_envoy) =target_squad_name(pri_b35_envoy_squad)} true
 prior = 200
 on_combat = combat
 
 [walker@envoy_1_start]
-$scheme = $walker
 path_walk = envoy_start_walk
 on_info = walker@envoy_1
 
 [walker@envoy_1]
-$scheme = $walker
 path_walk = envoy_1_walk
 path_look = envoy_1_look
 combat_ignore_cond = true
 
 [logic@pri_b35_envoy_2]
-$scheme = $logic
 active = walker@envoy_2_start
 suitable = {-pri_b35_rendevous_done !check_npc_name(pri_b35_envoy) =target_squad_name(pri_b35_envoy_squad)} true
 prior = 200
 on_combat = combat
 
 [walker@envoy_2_start]
-$scheme = $walker
 path_walk = envoy_start_walk
 on_info = walker@envoy_2
 
 [walker@envoy_2]
-$scheme = $walker
 path_walk = envoy_2_walk
 path_look = envoy_2_look
 combat_ignore_cond = true

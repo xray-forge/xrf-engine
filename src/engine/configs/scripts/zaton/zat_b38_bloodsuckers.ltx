@@ -1,5 +1,4 @@
 [logic@bloodsucker_1]
-$scheme = $logic
 active = mob_walker@wait1
 on_death = death@1
 on_hit = hit@1
@@ -8,16 +7,13 @@ suitable = {=check_npc_name(zat_b38_bloodsucker_1)}
 monster_job = true
 
 [death@1]
-$scheme = $death
 on_info = %+zat_b38_bloodscuker_1_death -zat_b38_fight_started%
 
 [hit@1]
-$scheme = $hit
 on_info = %+zat_b38_fight_started%
 on_info2 = {=hit_by_actor} %+zat_b38_attacker_wake_1%
 
 [mob_walker@wait1]
-$scheme = $mob_walker
 path_walk = bloodsucker_1_wait_walk
 path_look = bloodsucker_1_wait_look
 combat_ignore_cond = true
@@ -29,7 +25,6 @@ on_actor_in_zone = zat_b38 | mob_home@angry2 %=teleport_npc(zat_b38_bloodsucker_
 out_restr = zat_b38_vnz_out_restr
 
 [mob_home@actor1]
-$scheme = $mob_home
 path_home = bloodsucker_1_wait_walk
 home_min_radius = 30
 home_max_radius = 40
@@ -39,7 +34,6 @@ combat_ignore_cond = {=check_enemy_name(zat_b38_stalker_cop) =actor_in_zone(zat_
 out_restr = zat_b38_vnz_out_restr
 
 [mob_home@angry1]
-$scheme = $mob_home
 path_home = bloodsucker_1_home
 aggressive = true
 combat_ignore_cond = {=check_enemy_name(zat_b38_stalker_cop) =actor_in_zone(zat_b38_vnz_out_restr)} true
@@ -47,7 +41,6 @@ out_restr = zat_b38_vnz_out_restr
 on_info = {-zat_b38_fight_started} %+zat_b38_fight_started%
 
 [logic@bloodsucker_2]
-$scheme = $logic
 active = mob_walker@wait2
 on_death = death@2
 on_hit = hit@2
@@ -56,16 +49,13 @@ suitable = {=check_npc_name(zat_b38_bloodsucker_2)}
 monster_job = true
 
 [death@2]
-$scheme = $death
 on_info = %+zat_b38_bloodscuker_2_death -zat_b38_fight_started%
 
 [hit@2]
-$scheme = $hit
 on_info = %+zat_b38_fight_started%
 on_info2 = {=hit_by_actor} %+zat_b38_attacker_wake_2%
 
 [mob_walker@wait2]
-$scheme = $mob_walker
 path_walk = bloodsucker_2_wait_walk
 path_look = bloodsucker_2_wait_look
 combat_ignore_cond = true
@@ -76,7 +66,6 @@ on_actor_in_zone = zat_b38 | %+zat_b38_stalker_cop_see_bloodsucker_2 =hit_npc_fr
 out_restr = zat_b38_vnz_out_restr
 
 [mob_home@actor2]
-$scheme = $mob_home
 path_home = bloodsucker_2_wait_walk
 aggressive = true
 on_info = {-zat_b38_fight_started} %+zat_b38_fight_started%
@@ -86,7 +75,6 @@ home_max_radius = 40
 out_restr = zat_b38_vnz_out_restr
 
 [mob_home@angry2]
-$scheme = $mob_home
 path_home = bloodsucker_2_home
 aggressive = true
 combat_ignore_cond = {=check_enemy_name(zat_b38_stalker_cop) =actor_in_zone(zat_b38_vnz_out_restr)} true

@@ -1,11 +1,9 @@
 [logic@pri_a16_tarasov]
-$scheme = $logic
 suitable = {-pri_b305_fifth_cam_end =check_npc_name(pri_a17_military_captain_tarasov)} true
 prior = 200
 active = walker@home_1
 
 [walker@home_1]
-$scheme = $walker
 def_state_standing = wait_na
 def_state_moving = walk_noweap
 path_walk = taras_base_stay
@@ -23,7 +21,6 @@ on_info2 = {-pri_a17_actor_taras_hello =dist_to_actor_le(3)} remark@salut %+pri_
 use_camp = false
 
 [remark@salut]
-$scheme = $remark
 target = story | actor
 anim = salut_free
 on_game_timer = 5 | walker@home_1
@@ -38,7 +35,6 @@ meet = no_meet
 use_camp = false
 
 [walker@home_2]
-$scheme = $walker
 def_state_standing = wait_na
 def_state_moving = walk_noweap
 path_walk = taras_base_stay
@@ -54,7 +50,6 @@ corpse_detection_enabled = false
 use_camp = false
 
 [meet@recon_squad_ambush_dialog_1]
-$scheme = $meet
 close_snd_hello = nil
 close_snd_bye = nil
 meet_dialog = pri_a17_military_recon_squad_ambush_dialog
@@ -66,7 +61,6 @@ allow_break = false
 use = {=actor_enemy} false, true
 
 [meet@recon_squad_ambush_dialog_2]
-$scheme = $meet
 close_snd_hello = nil
 close_snd_bye = nil
 meet_dialog = pri_a17_military_recon_squad_ambush_dialog_second

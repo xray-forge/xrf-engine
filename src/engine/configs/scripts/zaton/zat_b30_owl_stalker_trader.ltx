@@ -1,5 +1,4 @@
 [logic@zat_b30_owl_stalker_trader]
-$scheme = $logic
 active = animpoint@base
 suitable = {=check_npc_name(zat_b30_owl_stalker_trader)}
 prior = 200
@@ -8,7 +7,6 @@ can_select_weapon = false
 level_spot = trader
 
 [animpoint@base]
-$scheme = $animpoint
 cover_name = zat_a2_sc_trader
 avail_animations = animpoint_stay_table
 meet = meet@trade
@@ -24,7 +22,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet@trade]
-$scheme = $meet
 close_snd_hello = zat_b30_owl_stalker_trader_greeting
 close_snd_bye = zat_b30_owl_stalker_trader_farewell
 close_anim = nil

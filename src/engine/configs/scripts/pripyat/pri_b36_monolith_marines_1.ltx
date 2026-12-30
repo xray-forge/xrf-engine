@@ -1,11 +1,9 @@
 [logic@marine_1]
-$scheme = $logic
 active = walker@start
 suitable = {=check_npc_name(monolith)}
 prior = 100
 
 [walker@start]
-$scheme = $walker
 path_walk = guard_1_walk
 path_look = guard_1_look
 def_state_standing = wait
@@ -24,7 +22,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@walk]
-$scheme = $walker
 path_walk = marine_1_2_walk
 path_look = marine_1_2_look
 out_restr = pri_b36_sr_half_out_restr
@@ -35,7 +32,6 @@ corpse_detection_enabled = false
 combat_ignore_cond = {=check_enemy_name(sim_default)} true
 
 [camper@walk]
-$scheme = $camper
 path_walk = marine_1_2_walk
 path_look = marine_1_2_look
 out_restr = pri_b36_sr_half_out_restr
@@ -52,5 +48,5 @@ corpse_detection_enabled = false
 combat_ignore_cond = {=check_enemy_name(sim_default)} true
 
 [danger]
-$scheme = $danger
+$schema = $danger
 ignore_distance = 0

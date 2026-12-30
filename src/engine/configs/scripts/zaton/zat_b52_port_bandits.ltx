@@ -1,5 +1,4 @@
 [logic@port_bandit_1_leader]
-$scheme = $logic
 active = walker@wait
 suitable = {=check_npc_name(zat_b52_port_bandit_1) -zat_b52_actor_go_offline} true, {=is_squad_commander +zat_b52_bandit_leader_is_dead =target_squad_name(zat_b52_port_bandits) -zat_b52_actor_go_offline} true
 prior = 100
@@ -7,7 +6,6 @@ on_death = death
 post_combat_time = 0, 0
 
 [walker@wait]
-$scheme = $walker
 path_walk = port_bandit_1_walk_1
 path_look = port_bandit_1_look_1
 def_state_moving1 = walk
@@ -17,7 +15,6 @@ combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop
 meet = no_meet
 
 [remark@tell_actor]
-$scheme = $remark
 target = story | actor
 anim = hello_wpn
 meet = no_meet
@@ -26,7 +23,6 @@ combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop
 on_info2 = {!actor_enemy =dist_to_actor_ge(40)} walker@wait
 
 [remark@wait_actor]
-$scheme = $remark
 target = story | actor
 anim = wait_na
 meet = no_meet
@@ -35,7 +31,6 @@ on_info2 = {!actor_enemy =dist_to_actor_ge(40)} walker@wait
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [walker@robbery]
-$scheme = $walker
 path_walk = port_bandit_1_walk_1
 path_look = port_bandit_1_look_1
 meet = meet@robbery
@@ -44,7 +39,6 @@ on_info2 = {+zat_b52_robbery_no} walker@fight %=set_squad_enemy_to_actor(zat_b52
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [meet@robbery]
-$scheme = $meet
 close_victim = actor
 far_victim = actor
 close_distance = 6
@@ -57,14 +51,12 @@ trade_enable = false
 meet_dialog = {!actor_enemy} zat_b52_robbery_port_bandits_1
 
 [walker@fight]
-$scheme = $walker
 path_walk = port_bandit_1_walk_1
 path_look = port_bandit_1_look_1
 combat_ignore_cond = {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 meet = no_meet
 
 [remark@guard_first_sound]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 snd_anim_sync = true
@@ -75,7 +67,6 @@ on_signal = sound_end | remark@guard_second_sound_wait
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [remark@guard_second_sound_wait]
-$scheme = $remark
 target = story | actor
 anim = backoff
 snd_anim_sync = true
@@ -85,7 +76,6 @@ on_info2 = {=dist_to_actor_ge(120)} walker@wait %+zat_b52_actor_go_offline%
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [remark@guard_second_sound]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 snd_anim_sync = true
@@ -96,7 +86,6 @@ on_info2 = {=dist_to_actor_ge(120)} walker@wait %+zat_b52_actor_go_offline%
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [remark@guard_last_sound_wait]
-$scheme = $remark
 target = story | actor
 anim = backoff
 snd_anim_sync = true
@@ -106,7 +95,6 @@ on_info2 = {=dist_to_actor_ge(120)} walker@wait %+zat_b52_actor_go_offline%
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [remark@guard_last_sound]
-$scheme = $remark
 target = story | actor
 anim = backoff2
 snd_anim_sync = true
@@ -117,7 +105,6 @@ on_info2 = {=dist_to_actor_ge(120)} walker@wait %+zat_b52_actor_go_offline%
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [remark@end]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 snd_anim_sync = true
@@ -125,18 +112,16 @@ meet = no_meet
 on_game_timer = 50 | walker@fight %=set_squad_enemy_to_actor(zat_b52_port_bandits)%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = %+zat_b52_bandit_leader_is_dead%
 
 [logic@port_bandit_2]
-$scheme = $logic
 active = walker@wait_bandit_2
 suitable = {!check_npc_name(zat_b52_port_bandit_1) =target_squad_name(zat_b52_port_bandits) -zat_b52_actor_go_offline} true
 prior = 90
 post_combat_time = 0, 0
 
 [walker@wait_bandit_2]
-$scheme = $walker
 path_walk = port_bandit_2_walk_1
 path_look = port_bandit_2_look_1
 on_info = {+zat_b52_robbery_start -zat_b52_robbery_done} remark@wait_bandit_2_robbery
@@ -144,7 +129,6 @@ combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop
 meet = no_meet
 
 [remark@wait_bandit_2_robbery]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 meet = no_meet
@@ -153,14 +137,12 @@ on_info2 = {+zat_b52_robbery_no} walker@wait_bandit_2
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [logic@port_bandit_3]
-$scheme = $logic
 active = walker@wait_bandit_3
 suitable = {!check_npc_name(zat_b52_port_bandit_1) =target_squad_name(zat_b52_port_bandits) -zat_b52_actor_go_offline} true
 prior = 90
 post_combat_time = 0, 0
 
 [walker@wait_bandit_3]
-$scheme = $walker
 path_walk = port_bandit_3_walk_1
 path_look = port_bandit_3_look_1
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
@@ -168,7 +150,6 @@ on_info = {+zat_b52_robbery_start -zat_b52_robbery_done} remark@wait_bandit_3_ro
 meet = no_meet
 
 [remark@wait_bandit_3_robbery]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 meet = no_meet
@@ -177,14 +158,12 @@ on_info2 = {+zat_b52_robbery_no} walker@wait_bandit_3
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [logic@port_bandit_4]
-$scheme = $logic
 active = walker@wait_bandit_4
 suitable = {!check_npc_name(zat_b52_port_bandit_1) =target_squad_name(zat_b52_port_bandits) -zat_b52_actor_go_offline} true
 prior = 90
 post_combat_time = 0, 0
 
 [walker@wait_bandit_4]
-$scheme = $walker
 path_walk = port_bandit_4_walk_1
 path_look = port_bandit_4_look_1
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
@@ -192,7 +171,6 @@ on_info = {+zat_b52_robbery_start -zat_b52_robbery_done} remark@wait_bandit_4_ro
 meet = no_meet
 
 [remark@wait_bandit_4_robbery]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 meet = no_meet
@@ -201,14 +179,12 @@ on_info2 = {+zat_b52_robbery_no} walker@wait_bandit_4
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
 
 [logic@port_bandit_5]
-$scheme = $logic
 active = walker@wait_bandit_5
 suitable = {!check_npc_name(zat_b52_port_bandit_1) =target_squad_name(zat_b52_port_bandits) -zat_b52_actor_go_offline} true
 prior = 90
 post_combat_time = 0, 0
 
 [walker@wait_bandit_5]
-$scheme = $walker
 path_walk = port_bandit_5_walk_1
 path_look = port_bandit_5_look_1
 combat_ignore_cond = {!actor_enemy} true, {=check_enemy_name(zat_b38_stalker_cop_dead)} true, {=check_enemy_name(zat_b22_stalker_medic)} true, false
@@ -216,7 +192,6 @@ on_info = {+zat_b52_robbery_start -zat_b52_robbery_done} remark@wait_bandit_5_ro
 meet = no_meet
 
 [remark@wait_bandit_5_robbery]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 meet = no_meet

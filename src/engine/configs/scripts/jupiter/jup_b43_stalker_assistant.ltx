@@ -1,11 +1,9 @@
 [logic@jup_b43_stalker_assistant]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b43_stalker_assistant)} true
 prior = 200
 active = animpoint@stand
 
 [animpoint@stand]
-$scheme = $animpoint
 cover_name = jup_b41_animp_garick
 use_camp = false
 meet = meet
@@ -21,7 +19,7 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = nil
 close_victim = nil
 far_anim = nil
@@ -34,14 +32,12 @@ trade_enable = false
 meet_on_talking = false
 
 [logic@jup_b43_stalker_assistant_yanov]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b43_stalker_assistant)} true
 prior = 300
 active = animpoint@yanov
 level_spot = guider
 
 [animpoint@yanov]
-$scheme = $animpoint
 cover_name = jup_a6_animpoint_garick
 use_camp = false
 meet = meet

@@ -1,12 +1,10 @@
 [logic@burer_work]
-$scheme = $logic
 suitable = {=is_monster_burer}
 prior = 200
 monster_job = true
 active = mob_walker@passive
 
 [mob_walker@passive]
-$scheme = $mob_walker
 path_walk = burer_02_walk
 path_look = burer_02_look
 combat_ignore_cond = true
@@ -16,7 +14,6 @@ out_restr = jup_b205_burer_zone
 aggressive = true
 
 [mob_home@active]
-$scheme = $mob_home
 path_home = burer_01_walk
 home_min_radius = 5
 home_max_radius = 60

@@ -1,5 +1,4 @@
 [logic@jup_b1_controller]
-$scheme = $logic
 active = mob_walker
 suitable = {=check_npc_name(jup_b1_controller)} true
 prior = 70
@@ -7,18 +6,18 @@ on_death = mob_death
 monster_job = true
 
 [mob_walker]
-$scheme = $mob_walker
+$schema = $mob_walker
 path_walk = controller_walk
 npc_friendly = true
 on_game_timer = 165 | mob_home
 
 [mob_home]
-$scheme = $mob_home
+$schema = $mob_home
 path_home = controller_walk
 npc_friendly = true
 home_min_radius = 15
 home_max_radius = 20
 
 [mob_death]
-$scheme = $mob_death
+$schema = $mob_death
 on_info = %+jup_b1_controller_is_dead%

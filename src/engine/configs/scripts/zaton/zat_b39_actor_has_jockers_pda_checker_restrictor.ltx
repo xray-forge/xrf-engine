@@ -1,18 +1,14 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_idle@check_actor_has_jokers_pda
 
 [sr_idle@check_actor_has_jokers_pda]
-$scheme = $sr_idle
 on_info = {=actor_has_item(zat_b39_joker_pda)} sr_idle@timer_before_play_snd
 
 [sr_idle@timer_before_play_snd]
-$scheme = $sr_idle
 on_game_timer = 10 | sr_idle@play_jockers_note_pda_snd
 
 [sr_idle@play_jockers_note_pda_snd]
-$scheme = $sr_idle
 on_info = sr_idle@nil %=play_sound(zat_b39_joker_pda_record) +zat_b39_tech_buddies_joker_found%
 
 [sr_idle@nil]
-$scheme = $sr_idle

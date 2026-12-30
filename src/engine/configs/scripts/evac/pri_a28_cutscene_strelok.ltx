@@ -1,5 +1,4 @@
 [walker@ignore]
-$scheme = $walker
 wounded = wounded@no_wound
 def_state_standing = threat_na
 def_state_moving = assault
@@ -14,7 +13,6 @@ corpse_detection_enabled = false
 ; Wounded - no wounds
 
 [wounded@no_wound]
-$scheme = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -22,11 +20,10 @@ hp_cover = 0|false
 hp_fight = 0|false
 
 [logic]
-$scheme = $logic
+$schema = $logic
 active = smartcover@strelok
 
 [smartcover@strelok]:walker@ignore
-$scheme = $smartcover
 cover_name = pri_a28_heli_cover_32
 combat_ignore_cond = true
 meet = no_meet
@@ -34,7 +31,6 @@ on_info = {+pri_a28_team_heli_run} walker@strelok_run
 on_info2 = {+pri_a28_strelok_dead} %=destroy_object%
 
 [walker@strelok_run]:walker@ignore
-$scheme = $walker
 path_walk = pri_a28_cutscene_strelok_away
 def_state_moving = sneak_run
 meet = no_meet

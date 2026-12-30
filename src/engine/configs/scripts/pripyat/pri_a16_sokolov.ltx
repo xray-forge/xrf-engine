@@ -1,11 +1,9 @@
 [logic@pri_a16_sokolov]
-$scheme = $logic
 active = animpoint@pri_a16_sokolov
 suitable = {-pri_b305_fifth_cam_end =check_npc_name(sokolov) =npc_in_zone(pri_surge_hide_a16)} true
 prior = 200
 
 [animpoint@pri_a16_sokolov]
-$scheme = $animpoint
 cover_name = pri_a16_animp_sokolov
 use_camp = false
 meet = meet@pri_a16_sokolov
@@ -20,7 +18,6 @@ corpse_detection_enabled = false
 reach_movement = walk
 
 [meet@pri_a16_sokolov]
-$scheme = $meet
 close_anim = nil
 close_victim = nil
 far_anim = nil
@@ -35,7 +32,6 @@ allow_break = false
 meet_on_talking = false
 
 [walker@a20_stand_base]
-$scheme = $walker
 meet = no_meet
 path_walk = pri_a20_sokolov_walk
 path_look = pri_a20_sokolov_look
@@ -55,7 +51,6 @@ corpse_detection_enabled = false
 use_camp = false
 
 [walker@a20_stand_base_2]
-$scheme = $walker
 meet = no_meet
 path_walk = pri_a20_sokolov_walk
 path_look = pri_a20_sokolov_look

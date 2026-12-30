@@ -1,6 +1,6 @@
 [zone_field_radioactive]:zone_base
 $def_sphere = 15
-$scheme = $zone
+$schema = $zone
 ; $prefetch = 16
 GroupControlSection = spawn_group_zone
 accamulate_time = 100
@@ -28,38 +28,38 @@ shape_edge_color = 32, 32, 32, 255
 shape_transp_color = 200, 200, 0, 60
 
 [zone_field_radioactive_weak]:zone_field_radioactive
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\field_radioactive_weak"
 max_start_power = 0.015
 
 [zone_field_radioactive_average]:zone_field_radioactive
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\field_radioactive_average"
 max_start_power = 0.02
 
 [zone_field_radioactive_strong]:zone_field_radioactive
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\field_radioactive_strong"
 max_start_power = 0.03
 
 [zone_radioactive]:zone_field_radioactive
 $def_sphere = 1
-$scheme = $zone
+$schema = $zone
 GroupControlSection = spawn_group_zone
 attenuation = 0.1
 class = Z_RADIO
 
 [zone_radioactive_weak]:zone_radioactive
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\radioactive_weak"
 max_start_power = 0.011
 
 [zone_radioactive_average]:zone_radioactive
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\radioactive_average"
 max_start_power = 0.031
 
 [zone_radioactive_strong]:zone_radioactive
-$scheme = $zone
+$schema = $zone
 $spawn = "zones\mp\radioactive_strong"
 max_start_power = 0.061

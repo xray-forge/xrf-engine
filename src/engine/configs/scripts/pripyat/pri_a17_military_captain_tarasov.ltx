@@ -1,12 +1,10 @@
 [walker@generic]
-$scheme = $walker
 gather_items_enabled = false
 help_wounded_enabled = false
 corpse_detection_enabled = false
 wounded = wounded
 
 [logic@pri_a17_military_captain_tarasov]
-$scheme = $logic
 suitable = {-pri_a17_actor_leaver =check_npc_name(pri_a17_military_captain_tarasov)} true
 prior = 70
 active = walker@firstmeet
@@ -16,7 +14,6 @@ post_combat_time = 0, 0
 known_info = known_info
 
 [walker@firstmeet]:walker@generic
-$scheme = $walker
 path_walk = taras_stay_idle
 path_look = taras_look_idle
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -28,7 +25,6 @@ combat_ignore_keep_when_attacked = true
 invulnerable = true
 
 [walker@teleported]:walker@generic
-$scheme = $walker
 path_walk = taras_stay_idle
 path_look = taras_look_idle
 def_state_standing = talk_default
@@ -37,7 +33,6 @@ on_game_timer = 50 | {=dist_to_actor_le(5) -pri_a17_taras_give_orders_1} remark@
 meet = no_meet
 
 [remark@give_orders]:walker@generic
-$scheme = $remark
 target = story | actor
 anim = idle
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -45,7 +40,6 @@ on_game_timer = 32 | walker@sneak
 meet = no_meet
 
 [walker@sneak]:walker@generic
-$scheme = $walker
 path_walk = taras_go1
 path_look = taras_golook1
 def_state_moving1 = assault
@@ -55,7 +49,6 @@ on_signal = at_position | walker@get_at_pos
 meet = no_meet
 
 [walker@get_at_pos]:walker@generic
-$scheme = $walker
 path_walk = taras_attack
 path_look = taras_pat_look
 def_state_moving1 = assault
@@ -64,7 +57,6 @@ on_info = {=npc_in_zone(pri_a17_taras_hide_cover_zone) !actor_enemy} smartcover@
 meet = no_meet
 
 [smartcover@ready_to_attack]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_taras_ready_to_attack
 cover_state = idle_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -74,7 +66,6 @@ meet = no_meet
 in_restr = pri_a17_val_chek_fight_zone
 
 [smartcover@ready_to_attack1]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_taras_ready_to_attack
 cover_state = idle_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -85,7 +76,6 @@ on_signal = sound_end | {+pri_a17_mon_pat_sound1} smartcover@ready_to_attack2
 meet = no_meet
 
 [smartcover@ready_to_attack1_actor_dont_hide]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_taras_ready_to_attack
 cover_state = idle_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -94,7 +84,6 @@ on_signal = sound_end | smartcover@ready_to_attack1
 meet = no_meet
 
 [smartcover@ready_to_attack2]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_taras_ready_to_attack
 cover_state = idle_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -104,7 +93,6 @@ on_signal = sound_end | smartcover@ready_to_attack3
 meet = no_meet
 
 [smartcover@ready_to_attack3]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_taras_ready_to_attack
 cover_state = idle_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -114,7 +102,6 @@ on_signal = sound_end | smartcover@ready_to_attack4
 meet = no_meet
 
 [smartcover@ready_to_attack4]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_taras_ready_to_attack
 cover_state = lookout_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -124,7 +111,6 @@ on_signal = sound_end | smartcover@ready_to_attack5
 meet = no_meet
 
 [smartcover@ready_to_attack5]:walker@generic
-$scheme = $smartcover
 cover_name = pri_a17_taras_ready_to_attack
 cover_state = lookout_target
 combat_ignore_cond = {=fighting_dist_ge (15)} true
@@ -135,7 +121,6 @@ on_signal = sound_end | camper@attack
 meet = no_meet
 
 [camper@attack]:walker@generic
-$scheme = $camper
 path_walk = taras_attack ; _2
 path_look = taras_pat_look
 def_state_moving1 = assault
@@ -152,7 +137,6 @@ meet = no_meet
 combat_ignore_cond = {=check_enemy_name(pri_a17_monolith_preacher)} true
 
 [walker@go_check_1]:walker@generic
-$scheme = $walker
 path_walk = taras_attack
 path_look = taras_pat_look
 def_state_standing = caution
@@ -163,7 +147,6 @@ meet = no_meet
 combat_ignore_cond = {=fighting_dist_ge (25)} true, {=check_enemy_name(pri_a17_monolith_preacher)} true
 
 [walker@go_check_2]:walker@generic
-$scheme = $walker
 path_walk = taras_chek_stay
 path_look = taras_chek_look
 def_state_moving1 = assault
@@ -172,7 +155,6 @@ meet = no_meet
 combat_ignore_cond = {=fighting_dist_ge (20)} true, {=check_enemy_name(pri_a17_monolith_preacher)} true
 
 [walker@squad_go_check]:walker@generic
-$scheme = $walker
 path_walk = taras_chek_sit
 path_look = taras_chek_look
 def_state_moving1 = assault
@@ -181,7 +163,6 @@ meet = no_meet
 combat_ignore_cond = {=fighting_dist_ge (20)} true, {=check_enemy_name(pri_a17_monolith_preacher)} true
 
 [remark@taras_shocked]:walker@generic
-$scheme = $remark
 anim = bloodsucker_search
 target = path | pri_a17_taras_chek_look, 0
 on_signal = anim_end | walker@defend %+pri_a17_get_in_cover%
@@ -191,7 +172,6 @@ combat_ignore_keep_when_attacked = true
 meet = no_meet
 
 [walker@defend]:walker@generic
-$scheme = $walker
 path_walk = taras_chek_fight
 path_look = taras_pat_look
 out_restr = pri_a17_taras_chek_fight_zone
@@ -204,7 +184,6 @@ meet = no_meet
 combat_ignore_cond = {=check_enemy_name(pri_a17_monolith_preacher)} true
 
 [walker@safe]:walker@generic
-$scheme = $walker
 path_walk = taras_chek_fight
 path_look = taras_chek_look
 on_info = {+pri_a17_actor_has_gauss_rifle !is_playing_sound !actor_enemy !has_enemy} %=play_sound(pri_a17_recon_squad_after_monolith_clear)%
@@ -212,7 +191,6 @@ on_signal = sound_end | walker@fintalk
 meet = meet@get_f_gauss
 
 [meet@get_f_gauss]
-$scheme = $meet
 meet_dialog = pri_a17_military_recon_squad_after_scene_dialog
 trade_enable = false
 close_distance = 15
@@ -222,7 +200,6 @@ abuse = false
 use = true
 
 [walker@fintalk]:walker@generic
-$scheme = $walker
 path_walk = taras_final_talk
 path_look = taras_final_look
 on_info = {+pri_a17_val_fin_talk_end !is_playing_sound !actor_enemy} %=play_sound(pri_a17_recon_squad_commander_to_prapor)%, {+pri_a17_val_dead} patrol@home, {=dist_to_actor_ge(140)} patrol@home %+pri_a17_go_home%
@@ -230,7 +207,6 @@ on_signal = sound_end | patrol@home %+pri_a17_go_home%
 meet = no_meet
 
 [patrol@home]:walker@generic
-$scheme = $patrol
 path_walk = patrol_home
 commander = true
 formation = back
@@ -241,7 +217,6 @@ out_restr = pri_a16_sr_noweap
 def_state_moving = assault
 
 [walker@base]:walker@generic
-$scheme = $walker
 path_walk = taras_base_stay
 path_look = taras_base_look
 def_state_standing = wait
@@ -249,7 +224,7 @@ on_info = {=squad_in_zone_all(pri_a17_recon_squad:pri_surge_hide_a16) =check_sma
 out_restr = pri_a16_sr_noweap
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -257,18 +232,17 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [combat]
-$scheme = $combat
+$schema = $combat
 on_info = {=actor_enemy} %+pri_a17_actor_attack_military%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = {=killed_by_actor =squad_exist(pri_a17_recon_squad)} %+pri_a17_actor_attack_military +pri_a17_taras_dead =set_squad_enemy_to_actor(pri_a17_recon_squad) =stop_sound%, %+pri_a17_taras_dead =stop_sound%
 
 [known_info]
 pri_a17_taras_is_dead
 
 [logic@pri_a17_military_captain_tarasov_dead]
-$scheme = $logic
 suitable = {+pri_a17_actor_leaver =check_npc_name(pri_a17_military_captain_tarasov)} true
 prior = 70
 active = walker@taras_dead
@@ -278,17 +252,14 @@ post_combat_time = 0, 0
 known_info = known_info
 
 [walker@taras_dead]:walker@generic
-$scheme = $walker
 path_walk = taras_dead
 on_info = walker@taras_dead_2 %=teleport_npc(pri_a17_taras_dead)%
 meet = no_meet
 
 [walker@taras_dead_2]:walker@generic
-$scheme = $walker
 path_walk = taras_dead
 on_game_timer = 20 | walker@taras_dead_3 %=hit_npc(self:pri_a17_mon_sni_3:bip01_head:1:23)%
 
 [walker@taras_dead_3]:walker@generic
-$scheme = $walker
 path_walk = taras_dead
 on_game_timer = 5 | nil %=kill_npc%

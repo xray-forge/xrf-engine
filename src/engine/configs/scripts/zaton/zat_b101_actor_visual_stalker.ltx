@@ -1,10 +1,9 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = animpoint@zat_b101_heli_search
 on_hit = hit
 
 [animpoint@zat_b101_heli_search]
-$scheme = $animpoint
 avail_animations = zat_b101_heli_5_serch
 cover_name = zat_b101_heli_search_animpoint
 on_info = {+zat_b101_heli_5_searched} %=destroy_object%
@@ -18,5 +17,5 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = %+zat_b101_actor_hit =destroy_object%

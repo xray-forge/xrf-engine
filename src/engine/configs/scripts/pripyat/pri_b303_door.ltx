@@ -1,9 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_door@open
 
 [ph_door@open]
-$scheme = $ph_door
 locked = false
 closed = false
 tip_close = tip_door_close
@@ -11,7 +10,6 @@ on_use = {-pri_b303_door_must_be_opened} ph_door@closed
 on_info = {+pri_b303_door_closed} %-pri_b303_door_closed%
 
 [ph_door@closed]
-$scheme = $ph_door
 locked = false
 closed = true
 tip_close = tip_door_open

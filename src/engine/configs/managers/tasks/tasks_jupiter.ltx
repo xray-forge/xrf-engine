@@ -1,5 +1,5 @@
 [jup_a9_way_to_pripyat_power_info]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Put_v_pripyat
 prior = 112
 storyline = true
@@ -10,7 +10,7 @@ on_init = %+jup_a9_way_to_pripyat_power_info_started%
 condlist_0 = {+jup_a9_power_info} complete
 
 [jup_a9_way_to_pripyat_search]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Put_v_pripyat
 prior = 109
 storyline = true
@@ -22,7 +22,7 @@ condlist_0 = {+jup_a9_way_info} complete
 condlist_1 = {+jup_a9_way_to_pripyat_way_info_started} reversed
 
 [jup_a9_way_to_pripyat_gas_info]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Put_v_pripyat
 prior = 111
 storyline = true
@@ -33,7 +33,7 @@ on_init = %+jup_a9_way_to_pripyat_gas_info_started%
 condlist_0 = {+jup_a9_conservation_info} complete
 
 [jup_a9_way_to_pripyat_way_info]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Put_v_pripyat
 prior = 110
 storyline = true
@@ -44,7 +44,7 @@ on_init = %+jup_a9_way_to_pripyat_way_info_started%
 condlist_0 = {+jup_a9_way_info} complete
 
 [jup_a9_way_to_pripyat_tech]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Put_v_pripyat
 prior = 113
 storyline = true
@@ -55,7 +55,7 @@ on_init = %+jup_a9_way_to_pripyat_tech_started%
 condlist_0 = {+jup_a9_tech_way_info} complete
 
 [jup_b8_heli_4_crash]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Skat_4
 prior = 102
 storyline = true
@@ -66,7 +66,7 @@ condlist_0 = {+jup_b8_heli_4_searched +zat_b101_both_heli_info} complete
 condlist_1 = {+pri_b305_actor_wondered_done} complete
 
 [jup_b9_heli_1_crash]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Skat_1
 prior = 105
 storyline = true
@@ -77,7 +77,7 @@ target = {+jup_b9_heli_1_searched}jup_b217_stalker_tech, jup_b9_heli_1
 condlist_0 = {+jup_b9_blackbox_decrypted} complete
 
 [jup_b218_pripyat_group]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Pripyat_1
 prior = 114
 storyline = true
@@ -87,7 +87,7 @@ target = {+jup_b218_pripyat_group_gathering} nil, jup_b15_zulus
 condlist_0 = {+jup_b218_gather_squad_complete} complete
 
 [jup_b218_stalker]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Pripyat_1
 prior = 116
 storyline = true
@@ -98,7 +98,7 @@ condlist_0 = {+jup_b218_gather_squad_complete} reversed
 condlist_1 = {+jup_a10_vano_agree_go_und_done} complete
 
 [jup_b218_soldier]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Pripyat_1
 prior = 115
 storyline = true
@@ -109,7 +109,7 @@ condlist_0 = {+jup_b218_gather_squad_complete} reversed
 condlist_1 = {+jup_b15_zulus_group_soldier_start_told} complete
 
 [jup_b218_monolith]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Pripyat_1
 prior = 117
 storyline = true
@@ -120,7 +120,7 @@ condlist_0 = {+jup_b218_gather_squad_complete} reversed
 condlist_1 = {+jup_b15_zulus_group_monolith_start_told} complete
 
 [jup_b218_actor_outfit]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Pripyat_1
 prior = 118
 storyline = true
@@ -130,7 +130,7 @@ condlist_0 = {=actor_has_item(scientific_outfit)} complete
 on_complete = %-jup_b218_actor_outfit_task +jup_b218_actor_can_go_pass%
 
 [pas_b400_pripyat]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Pripyat_1
 prior = 119
 storyline = true
@@ -140,7 +140,7 @@ target = {+pas_b400_way_button_pressed} pas_b400_fwd, {-pas_b400_way_button_pres
 condlist_0 = {=actor_on_level(pripyat)} complete
 
 [jup_b208_burers_hunt]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Ohota_na_Burerov
 prior = 1
 storyline = false
@@ -151,7 +151,7 @@ condlist_0 = {+jup_b208_burers_hunt_done} complete
 on_complete = %=inc_faction_goodwill_to_actor(stalker:200) =inc_faction_goodwill_to_actor(dolg:250) =inc_faction_goodwill_to_actor(freedom:250)%
 
 [jup_b206_anomalous_grove]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Anomalnoe_rastenie
 prior = 1
 storyline = false
@@ -162,7 +162,7 @@ condlist_0 = {+jup_b206_anomalous_grove_done} complete
 on_complete = %+jup_b206_task_done =inc_counter(jup_b1_sci_task_controller_count) =inc_faction_goodwill_to_actor(ecolog:250)%
 
 [jup_b212_jupiter_chimera_hunt]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Nochnaya_ohota
 prior = 1
 storyline = false
@@ -174,7 +174,7 @@ on_complete = %=inc_faction_goodwill_to_actor(stalker:200) =inc_faction_goodwill
 reward_money = 10000
 
 [jup_a10_actor_agree_back_vano_duties]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Dolgi
 prior = 1
 storyline = false
@@ -186,7 +186,7 @@ condlist_0 = {+jup_a10_vano_give_task_end} complete
 ; condlist_1 = {+jup_a10_fals} fail
 
 [jup_b16_oasis]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Oazis
 prior = 1
 storyline = false
@@ -197,7 +197,7 @@ condlist_0 = {+jup_b16_oasis_artefact_to_scientist} complete
 on_complete = %+jup_b16_task_done =inc_counter(jup_b1_sci_task_controller_count) =inc_faction_goodwill_to_actor(ecolog:250)%
 
 [jup_b200_tech_materials]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Radiotechnika
 prior = 1
 storyline = false
@@ -207,7 +207,7 @@ target = {+jup_b200_counter_found_all} jup_b217_stalker_tech, {-jup_b200_counter
 condlist_0 = {+jup_b200_tech_materials_brought_all} complete, {+jup_b200_tech_materials_brought_some} complete
 
 [jup_b10_ufo]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Bespilotniy_razvedchik
 prior = 1
 storyline = false
@@ -217,7 +217,7 @@ target = {-jup_b10_ufo_memory_repairing +jup_b10_ufo_memory_at_nitros} jup_b217_
 condlist_0 = {+jup_b10_ufo_memory_repaired} complete
 
 [jup_b4_monolith_squad_help]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Vizhivshiy_monolit
 prior = 2
 storyline = false
@@ -230,7 +230,7 @@ condlist_2 = {+jup_b4_monolith_squad_out} fail %+jup_b4_task_end%
 on_complete = %+jup_b4_task_end%
 
 [jup_b209_hypotheses]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -242,7 +242,7 @@ reward_money = 3000
 on_complete = %+jup_b209_task_done =inc_counter(jup_b1_sci_task_controller_count) =inc_faction_goodwill_to_actor(ecolog:250)%
 
 [jup_b1_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Peremennoe_psi_izluchenie
 prior = 2
 storyline = false
@@ -254,7 +254,7 @@ condlist_1 = {-jup_b1_give_task} reversed
 on_complete = %+jup_b1_task_done =inc_counter(jup_b1_sci_task_controller_count) =inc_faction_goodwill_to_actor(ecolog:250)%
 
 [jup_b6_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Issledovanie_anomaliy
 prior = 2
 storyline = false
@@ -267,7 +267,7 @@ condlist_2 = {=is_squad_enemy_to_actor(jup_b1_stalker_squad) +jup_b6_give_task -
 on_complete = %+jup_b6_task_done =inc_counter(jup_b1_sci_task_controller_count) =inc_faction_goodwill_to_actor(ecolog:250)%
 
 [jup_b6_employ_stalkers]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Issledovatelskaya_gruppa
 prior = 2
 storyline = false
@@ -279,7 +279,7 @@ condlist_1 = {=is_squad_enemy_to_actor(jup_b6_stalker_freedom_squad) +jup_b6_fre
 reward_money = 3000
 
 [jup_b25_revenge_senya]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Vozmezdie
 prior = 1
 storyline = false
@@ -289,7 +289,7 @@ target = {+jup_b25_story_artefact_played -jup_b25_story_zaton_played}jup_b25_fre
 condlist_0 = {+jup_b25_flint_blame_done_to_freedom} complete, {+jup_b25_flint_blame_done_to_duty} complete, {+zat_b106_found_soroka_done} complete
 
 [jup_b25_accuse_flint]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Chuzhie_zaslugi
 prior = 1
 storyline = false
@@ -299,7 +299,7 @@ target = {+jup_b25_second_story -jup_b25_second_blame -jup_b25_story_artefact_pl
 condlist_0 = {+jup_b25_flint_blame_done_to_freedom} complete, {+jup_b25_flint_blame_done_to_duty} complete, {+zat_b106_found_soroka_done} complete
 
 [jup_a12_free_prisoner]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Zalozhnik
 prior = 1
 storyline = false
@@ -311,7 +311,7 @@ condlist_1 = {+jup_a12_stalker_prisoner_dead} fail %+jup_a12_task_done%, {=quest
 on_complete = {-jup_a12_actor_enemy_to_bandits} %+jup_a12_wo_shooting +jup_a12_task_done +jup_a12_stalker_prisoner_helped%, %+jup_a12_task_done +jup_a12_stalker_prisoner_helped%
 
 [jup_b202_actor_items_stolen]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Krazha
 prior = 1
 storyline = false
@@ -321,7 +321,7 @@ target = {+jup_b202_actor_items_stolen +jup_b52_medic_testimony -jup_b202_talked
 condlist_0 = {+jup_b202_actor_items_stolen +jup_b202_actor_items_returned} complete
 
 [jup_b19_airing_to_kopatci]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Kopachi
 prior = 1
 storyline = false
@@ -334,7 +334,7 @@ condlist_1 = {+jup_b19_yar_enemy_or_dead} fail %+jup_b19_fail%
 condlist_2 = {=is_squad_enemy_to_actor(jup_b19_freedom_yar_squad)} fail %+jup_b19_fail +jup_b19_yar_enemy_or_dead%
 
 [jup_b43_stalker_assistant_contract]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Kontrakt_s_uchenimi
 prior = 1
 storyline = false
@@ -345,7 +345,7 @@ condlist_0 = {+jup_b43_contract_brought_first_artefact +jup_b43_contract_brought
 condlist_1 = {+pri_a16_stalker_guide_met} reversed
 
 [jup_b46_spatial_bubble]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Anomalnaya_aktivnost
 prior = 1
 storyline = false
@@ -357,7 +357,7 @@ condlist_0 = {+jup_b46_spatial_bubble_ruptured} complete
 on_complete = %+jup_b46_task_done%
 
 [jup_b32_get_scanners_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -368,7 +368,7 @@ condlist_0 = {+jup_b32_scanners_tranferred} complete
 condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 
 [jup_b32_task_1]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -380,7 +380,7 @@ condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 on_complete = {-jup_b32_scanner_2_placed} %=set_active_task(jup_b32_task_2)%, {-jup_b32_scanner_3_placed} %=set_active_task(jup_b32_task_3)%
 
 [jup_b32_task_2]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -392,7 +392,7 @@ condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 on_complete = {-jup_b32_scanner_1_placed} %=set_active_task(jup_b32_task_1)%, {-jup_b32_scanner_3_placed} %=set_active_task(jup_b32_task_3)%
 
 [jup_b32_task_3]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -404,7 +404,7 @@ condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 on_complete = {-jup_b32_scanner_1_placed} %=set_active_task(jup_b32_task_1)%, {-jup_b32_scanner_2_placed} %=set_active_task(jup_b32_task_2)%
 
 [jup_b32_task_reward]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -416,7 +416,7 @@ condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 on_complete = %+jup_b32_task_done =inc_counter(jup_b1_sci_task_controller_count) =inc_faction_goodwill_to_actor(ecolog:250) =jup_b32_pda_check%
 
 [jup_b32_get_scanners_addon_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -427,7 +427,7 @@ condlist_0 = {+jup_b32_scanners_tranferred} complete
 condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 
 [jup_b32_addon_task_1]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -439,7 +439,7 @@ condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 on_complete = {-jup_b32_scanner_5_placed} %=set_active_task(jup_b32_addon_task_2) =jup_b32_pda_check%, %=jup_b32_pda_check%
 
 [jup_b32_addon_task_2]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Gipoteza
 prior = 2
 storyline = false
@@ -451,7 +451,7 @@ condlist_1 = {=is_squad_enemy_to_actor(jup_b6_scientist_group)} fail
 on_complete = {-jup_b32_scanner_4_placed} %=set_active_task(jup_b32_addon_task_1) =jup_b32_pda_check%, %=jup_b32_pda_check%
 
 [zat_b207_morgan_depot_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Sklad_dolga
 prior = 1
 storyline = false
@@ -461,7 +461,7 @@ target = jup_b207_sr_depot
 condlist_0 = {+jup_b207_morgan_ambush} reversed
 
 [zat_b207_depot_reward_task]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Sklad_dolga
 prior = 1
 storyline = false
@@ -473,7 +473,7 @@ condlist_1 = {+jup_b207_duty_knows_about_depot =is_squad_enemy_to_actor(jup_b207
 on_complete = %+jup_b207_task_end%
 
 [jup_b46_duty_founder_pda]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Istoriya_dolga
 prior = 1
 storyline = false
@@ -485,7 +485,7 @@ condlist_0 = {+jup_b46_duty_founder_pda_complete} complete
 ; reward_item = {+jup_b46_duty_founder_pda_to_freedom} wpn_sig550:ammo_5.56x45_ss190:ammo_5.56x45_ss190:ammo_5.56x45_ss190:ammo_5.56x45_ss190, {+jup_b46_duty_founder_pda_to_duty} exo_outfit:wpn_groza:ammo_9x39_pab9:ammo_9x39_pab9:ammo_9x39_pab9:ammo_9x39_pab9:ammo_vog-25:ammo_vog-25
 
 [jup_b217_tech_instruments]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Instrumenti
 prior = 1
 storyline = false
@@ -515,7 +515,7 @@ condlist_0 = {+jup_b47_bunker_guards_complite} complete
 condlist_1 = {+jup_b41_bunker_guards_dead} fail
 
 [jup_b211_swamp_bloodsuckers_hunt]
-$scheme = $task
+$schema = $task
 icon = ui_inGame2_Ohota_na_Krovososov
 prior = 1
 storyline = false

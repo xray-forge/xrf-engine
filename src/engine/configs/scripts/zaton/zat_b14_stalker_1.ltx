@@ -1,5 +1,4 @@
 [logic@b14_stalker_1]
-$scheme = $logic
 suitable = {=check_npc_name(zat_b14_stalker_1)} true
 prior = 200
 active = walker@go
@@ -8,15 +7,14 @@ on_death = death
 post_combat_time = 0, 0
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = {!killed_by_actor} %+zat_b14_stalker_death =stop_sound%, {=killed_by_actor =squad_exist(zat_b14_stalkers)} %+zat_b14_stalker_killed_by_actor =set_squad_enemy_to_actor(zat_b14_stalkers) =stop_sound%, %=stop_sound%
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {=hit_by_actor =actor_has_item(af_quest_b14_twisted) =is_alive} %=play_sound(zat_b14_robbery_kill_actor_snd) +zat_b14_actor_enemy%
 
 [walker@go]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_1
 path_look = zat_b14_stalker_1_look_1
 on_actor_dist_le_nvis = 5 | {!actor_in_zone(zat_b14_not_give_item_zone)} remark@ready
@@ -37,7 +35,6 @@ ignore_distance_hit = 0
 ignore_distance_sound = 0
 
 [remark@ready]
-$scheme = $remark
 anim = wait_na
 target = story | actor
 meet = meet@story
@@ -49,7 +46,6 @@ wounded = wounded
 danger = danger_condition@go
 
 [meet@story]
-$scheme = $meet
 close_anim = nil
 close_snd_hello = nil
 close_snd_bye = nil
@@ -60,7 +56,6 @@ allow_break = false
 meet_dialog = zat_b14_stalker_start
 
 [walker@item]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_sprint_1
 def_state_moving1 = run
 on_game_timer = 30 | walker@item_sprint_1
@@ -69,7 +64,6 @@ wounded = wounded
 meet = no_meet
 
 [walker@item_sprint_1]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_sprint_1
 def_state_moving1 = sprint
 on_signal = path_end | walker@item_sprint_2
@@ -78,7 +72,6 @@ wounded = wounded
 meet = no_meet
 
 [walker@item_sprint_2]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_sprint_2
 def_state_moving1 = sprint
 on_signal = path_end | walker@item_sprint_3
@@ -87,7 +80,6 @@ wounded = wounded
 meet = no_meet
 
 [walker@item_sprint_3]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_sprint_3
 def_state_moving1 = sprint
 on_signal = path_end | walker@item_2
@@ -96,7 +88,6 @@ wounded = wounded
 meet = no_meet
 
 [walker@item_2]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_3
 path_look = zat_b14_stalker_1_look_3
 def_state_moving1 = sprint
@@ -108,7 +99,6 @@ meet = no_meet
 out_restr = zat_a2_sr_noweap
 
 [walker@item_3]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_4
 path_look = zat_b14_stalker_1_look_4
 def_state_moving1 = run
@@ -121,7 +111,6 @@ meet = no_meet
 out_restr = zat_a2_sr_noweap
 
 [walker@item_4]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_4
 path_look = zat_b14_stalker_1_look_4
 combat_ignore_cond = true
@@ -131,7 +120,6 @@ meet = no_meet
 out_restr = zat_a2_sr_noweap
 
 [walker@no_item]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_2
 path_look = zat_b14_stalker_1_look_2
 on_signal = zat_b14_stalker_sit | animpoint@offence
@@ -143,7 +131,6 @@ wounded = wounded
 meet = no_meet
 
 [animpoint@offence]
-$scheme = $animpoint
 cover_name = zat_b14_stalker_1_anim
 avail_animations = zat_b14_stay_wall
 use_camp = false
@@ -156,7 +143,6 @@ wounded = wounded
 meet = meet@stand
 
 [meet@stand]
-$scheme = $meet
 close_distance = 1
 far_distance = 1
 close_anim = nil
@@ -166,7 +152,6 @@ use = true
 trade_enable = false
 
 [walker@prerobbery]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_1
 path_look = zat_b14_stalker_1_look_1_1
 on_signal = end | remark@robbery
@@ -177,7 +162,6 @@ wounded = wounded
 meet = no_meet
 
 [remark@robbery]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 snd_anim_sync = true
@@ -189,7 +173,6 @@ wounded = wounded
 meet = no_meet
 
 [companion@robbery]
-$scheme = $companion
 on_actor_dist_le_nvis = 2 | remark@robbery_artefact
 meet = no_meet
 in_restr = zat_b14_not_give_item_zone
@@ -198,7 +181,6 @@ combat_ignore_cond = {!actor_enemy} true
 danger = danger_condition@go
 
 [remark@robbery_artefact]
-$scheme = $remark
 target = story | actor
 anim = threat_na
 snd_anim_sync = true
@@ -211,7 +193,6 @@ combat_ignore_cond = {!actor_enemy} true
 danger = danger_condition@go
 
 [remark@punch]
-$scheme = $remark
 target = story | actor
 anim = punch
 on_timer = 1000 | {-zat_b14_robbery_punch_play_sound} walker@fight %=actor_punch =hit_npc_from_actor(zat_b14_stalker_1) =play_sound(zat_b14_robbery_punch) +zat_b14_robbery_punch_play_sound%
@@ -221,7 +202,6 @@ combat_ignore_cond = {!actor_enemy} true
 danger = danger_condition@go
 
 [meet@robbery]
-$scheme = $meet
 close_distance = 2
 close_anim = threat_na
 close_victim = actor
@@ -231,7 +211,7 @@ allow_break = false
 meet_dialog = zat_b14_stalker_robbery
 
 [wounded]
-$scheme = $wounded
+$schema = $wounded
 hp_state = 0|wounded_heavy@help_heavy
 hp_state_see = 0|wounded_heavy@help_heavy
 hp_victim = 0|nil
@@ -239,7 +219,6 @@ hp_fight = 0|false
 hp_cover = 0|false
 
 [walker@fight]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_2
 path_look = zat_b14_stalker_1_look_2
 in_restr = zat_b14_not_give_item_zone
@@ -247,7 +226,6 @@ wounded = wounded
 meet = no_meet
 
 [walker@fight_2]
-$scheme = $walker
 path_walk = zat_b14_stalker_1_walk_3
 path_look = zat_b14_stalker_1_look_3
 wounded = wounded

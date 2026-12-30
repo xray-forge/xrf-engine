@@ -1,9 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = sr_idle@1
 
 [sr_idle@1]
-$scheme = $sr_idle
 on_info = {-jup_b200_tech_materials_brought_counter_1 =counter_equal(jup_b200_tech_materials_brought_counter:1)} %+jup_b200_tech_materials_brought_counter_1%
 on_info2 = {-jup_b200_tech_materials_brought_counter_2 =counter_equal(jup_b200_tech_materials_brought_counter:2)} %-jup_b200_tech_materials_brought_counter_1 +jup_b200_tech_materials_brought_counter_2%
 on_info3 = {-jup_b200_tech_materials_brought_counter_3 =counter_equal(jup_b200_tech_materials_brought_counter:3)} %-jup_b200_tech_materials_brought_counter_1 -jup_b200_tech_materials_brought_counter_2 +jup_b200_tech_materials_brought_counter_3%
@@ -17,7 +16,6 @@ on_info10 = {=counter_greater(jup_b200_tech_materials_brought_counter:0)} sr_idl
 on_info11 = {+jup_b200_tech_materials_brought_counter_run} sr_idle@2 %+jup_b200_tech_materials_brought_counter_1%
 
 [sr_idle@2]
-$scheme = $sr_idle
 on_info = {-jup_b200_tech_materials_brought_counter_1 =counter_equal(jup_b200_tech_materials_brought_counter:1)} %+jup_b200_tech_materials_brought_counter_1%
 on_info2 = {-jup_b200_tech_materials_brought_counter_2 =counter_equal(jup_b200_tech_materials_brought_counter:2)} %-jup_b200_tech_materials_brought_counter_1 +jup_b200_tech_materials_brought_counter_2%
 on_info3 = {-jup_b200_tech_materials_brought_counter_3 =counter_equal(jup_b200_tech_materials_brought_counter:3)} %-jup_b200_tech_materials_brought_counter_1 -jup_b200_tech_materials_brought_counter_2 +jup_b200_tech_materials_brought_counter_3%

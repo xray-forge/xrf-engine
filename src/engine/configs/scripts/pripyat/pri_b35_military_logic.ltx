@@ -1,17 +1,14 @@
 [logic@pri_a22_army_signaller]
-$scheme = $logic
 active = walker@stand
 suitable = {=check_npc_name(pri_a22_army_signaller) +pri_b35_actor_is_guided -pri_b35_actor_rest -pri_a25_rfi_source_eliminated} true
 prior = 200
 
 [walker@stand]
-$scheme = $walker
 path_walk = spawn
 path_look = look
 meet = meet@self
 
 [meet@self]
-$scheme = $meet
 close_snd_hello = nil
 close_snd_bye = nil
 close_distance = 10

@@ -1,5 +1,4 @@
 [logic@jup_b4_freedom_help]
-$scheme = $logic
 suitable = {=check_npc_name(jup_b4_freedom_help)}
 active = walker@1
 prior = 100
@@ -7,7 +6,6 @@ on_hit = hit
 on_death = death
 
 [walker@1]
-$scheme = $walker
 path_walk = freedom_help_1_walk
 path_look = freedom_help_1_look
 combat_ignore_cond = {-jup_b4_monolith_squad_out} true
@@ -19,7 +17,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [walker@2]
-$scheme = $walker
 path_walk = freedom_help_1_walk
 path_look = freedom_help_1_look
 combat_ignore_cond = {-jup_b4_monolith_squad_out} true
@@ -29,13 +26,13 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 meet_dialog = jup_b4_freedom_squad_start_dialog
 
 [hit]
-$scheme = $hit
+$schema = $hit
 on_info = {-jup_b4_monolith_squad_in_freedom =hitted_by(actor)} %+jup_b4_monolith_squad_out%
 
 [death]
-$scheme = $death
+$schema = $death
 on_info = {-jup_b4_monolith_squad_in_freedom} %+jup_b4_monolith_squad_out%

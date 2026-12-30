@@ -1,11 +1,10 @@
 [logic@jup_b218_army_sokolov]
-$scheme = $logic
 suitable = {=check_npc_name(pri_a15_sokolov)} true
 active = animpoint@stand
 prior = 200
 
 [walker]
-$scheme = $walker
+$schema = $walker
 path_walk = pri_a15_sokolov_walk
 path_look = pri_a15_sokolov_look
 meet = meet
@@ -18,7 +17,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [animpoint@stand]
-$scheme = $animpoint
 cover_name = jup_b41_animp_sokolov
 use_camp = false
 meet = meet
@@ -32,7 +30,7 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [meet]
-$scheme = $meet
+$schema = $meet
 close_anim = nil
 close_victim = nil
 far_anim = nil

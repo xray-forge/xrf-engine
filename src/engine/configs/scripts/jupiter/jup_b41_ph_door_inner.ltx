@@ -1,9 +1,8 @@
 [logic]
-$scheme = $logic
+$schema = $logic
 active = ph_door@closed
 
 [ph_door@closed]
-$scheme = $ph_door
 closed = true
 locked = false
 on_use = ph_door@open %+jup_b41_inner_door_open%
@@ -15,7 +14,6 @@ snd_close_start = trader_door_close_start
 snd_close_stop = trader_door_close_stop
 
 [ph_door@open]
-$scheme = $ph_door
 closed = false
 locked = false
 on_use = ph_door@closed %-jup_b41_inner_door_open%
@@ -27,7 +25,6 @@ snd_close_stop = trader_door_close_stop
 on_game_timer = 40 | ph_door@closed %-jup_b41_inner_door_open%
 
 [ph_door@locked]
-$scheme = $ph_door
 closed = true
 locked = true
 on_info = {-jup_b41_outer_door_open} ph_door@closed
@@ -37,7 +34,6 @@ snd_open_start = trader_door_locked
 tip_open = st_jup_b41_door_locked
 
 [ph_door@locked_alarm]
-$scheme = $ph_door
 closed = true
 locked = true
 on_info = {=check_smart_alarm_status(jup_b41:normal)} ph_door@closed
@@ -46,7 +42,6 @@ snd_open_start = trader_door_locked
 tip_open = tip_door_closed_hide_weapon
 
 [ph_door@locked_base_alarm]
-$scheme = $ph_door
 closed = true
 locked = true
 on_info = {=check_smart_alarm_status(jup_b41:normal)} ph_door@closed
@@ -55,7 +50,6 @@ snd_open_start = trader_door_locked
 tip_open = tip_door_closed_base_alarm
 
 [ph_door@surge]
-$scheme = $ph_door
 closed = false
 locked = false
 on_info = {!check_smart_alarm_status(jup_b41:normal)} ph_door@locked %-jup_b41_inner_door_open%

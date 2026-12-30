@@ -1,5 +1,5 @@
 [m_boar_e]:monster_base
-$scheme = $boar
+$schema = $boar
 GroupControlSection = spawn_group
 SpaceRestrictionSection = space_restrictor,zone_mosquito_bald
 ; $spawn = "monsters\boars\boar_base" ; option for Level Editor
@@ -212,7 +212,7 @@ spec_rank = strong
 community = boar
 
 [boar_vision_free]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.51
 max_view_distance = 1.01
 visibility_threshold = 100.01
@@ -224,7 +224,7 @@ luminocity_factor = 0.51
 transparency_threshold = 0.251
 
 [boar_vision_danger]
-$scheme = $monster_vision
+$schema = $monster_vision
 min_view_distance = 0.5
 max_view_distance = 1.0
 visibility_threshold = 100.0
@@ -236,7 +236,7 @@ luminocity_factor = 0.5
 transparency_threshold = 0.25
 
 [m_boar_attack_params]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 ; Bite
 stand_attack_0 = 0.30, 0.65, 150, 0.0, 0.5, 0.5, -0.6, 0.6, -0.6, 0.6, 3.2
@@ -249,7 +249,7 @@ stand_attack_run_left_0 = 0.40, 0.65, 1800, 0.0, 1.0, 2.0, -1.4, 1.4, -1.4, 1.4,
 stand_attack_run_right_0 = 0.40, 0.65, 1800, 0.0, 1.0, 2.0, -1.4, 1.4, -1.4, 1.4, 3.2
 
 [m_boar_attack_effector]
-$scheme = $effector_params
+$schema = $effector_params
 duality_h = 0.05 ; 0.01
 duality_v = 0.02 ; 0.01
 blur = 0.01
@@ -352,7 +352,7 @@ stand_steal_0 = 1, 0.2, 1, 0.25, 0.7, 0.7, 1.0, 0.7, 1.0
 stand_drag_0 = 1, 0.2, 1, 0.25, 0.7, 0.7, 1.0, 0.7, 1.0
 
 [boar_immunities]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 1.0
 strike_immunity = 0.8
 shock_immunity = 0.8
@@ -364,12 +364,12 @@ explosion_immunity = 0.15
 fire_wound_immunity = 0.8
 
 [boar_protections]
-$scheme = $monster_protections
+$schema = $monster_protections
 skin_armor = 0.5
 hit_fraction_monster = 0.3
 
 [boar_immunities_normal]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.2
 strike_immunity = 0.2
 shock_immunity = 0.2
@@ -381,7 +381,7 @@ explosion_immunity = 0.3
 fire_wound_immunity = 0.85
 
 [boar_attack_params_normal]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 ; Bite
 stand_attack_0 = 0.30, 0.65, 50, 0.0, 0.5, 0.5, -1.0, 1.0, -1.0, 1.0, 2.3
@@ -394,7 +394,7 @@ stand_attack_run_left_0 = 0.40, 0.65, 1800, 0.0, 1.0, 2.0, -1.0, 1.0, -1.0, 1.0,
 stand_attack_run_right_0 = 0.40, 0.65, 1800, 0.0, 1.0, 2.0, -1.0, 1.0, -1.0, 1.0, 3.2
 
 [boar_immunities_strong]
-$scheme = $immunities
+$schema = $immunities
 burn_immunity = 0.1
 strike_immunity = 0.1
 shock_immunity = 0.1
@@ -406,7 +406,7 @@ explosion_immunity = 0.3
 fire_wound_immunity = 0.7
 
 [boar_attack_params_strong]
-$scheme = $monster_attack_params
+$schema = $monster_attack_params
 ; anim | time[0..1] | hit_power | impulse | impulse_dir (x,y,z) | Field of hit_test (left,right, bottom, top ) | Test Dist
 ; Bite
 stand_attack_0 = 0.20, 0.7, 50, 0.0, 0.5, 0.5, -1.0, 1.0, -1.0, 1.0, 2.3

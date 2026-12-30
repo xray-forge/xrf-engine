@@ -1,12 +1,11 @@
 [logic@polter]
-$scheme = $logic
 active = mob_home
 suitable = {=check_npc_name(lx8_poltergeist)} true
 prior = 100
 monster_job = true
 
 [mob_home]
-$scheme = $mob_home
+$schema = $mob_home
 path_home = polter_home
 actor_friendly = false
 home_min_radius = 30
@@ -19,7 +18,6 @@ on_info2 = {-lx8_polter_ignore = actor_in_zone(lx8_sr_toilet_burer_out_restr) =i
 on_info3 = {+lx8_polter_ignore !actor_in_zone(lx8_sr_burer_out_restr) !actor_in_zone(lx8_sr_toilet_burer_out_restr)} %-lx8_polter_ignore =polter_actor_ignore(false)%
 
 [mob_home@hold]
-$scheme = $mob_home
 path_home = polter_home
 actor_friendly = true ; false
 home_min_radius = 30

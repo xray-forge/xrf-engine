@@ -1,11 +1,9 @@
 [logic@jup_a6_freedom_leader]
-$scheme = $logic
 suitable = {=check_npc_name(jup_a6_freedom_leader)}
 prior = 200
 active = walker@freedom_leader
 
 [animpoint@freedom_leader]
-$scheme = $animpoint
 cover_name = jup_a6_animpint_freedom_leader
 avail_animations = animpoint_sit_normal_no_rnd
 use_camp = false
@@ -21,7 +19,6 @@ gather_items_enabled = false
 help_wounded_enabled = false
 
 [walker@freedom_leader]
-$scheme = $walker
 path_walk = freedom_leader_walk
 path_look = freedom_leader_look
 def_state_standing = wait_na
@@ -39,7 +36,6 @@ help_wounded_enabled = false
 use_camp = false
 
 [meet@stand_base]
-$scheme = $meet
 close_snd_hello = jup_a6_freedom_leader_greeting
 close_snd_bye = jup_a6_freedom_leader_farewell
 close_anim = nil
@@ -55,13 +51,11 @@ trade_enable = false
 meet_on_talking = false
 
 [meet@walker]:meet@stand_base
-$scheme = $meet
 close_anim = wait_na
 close_victim = actor
 close_distance = 3
 
 [remark@jup_b207_radio_talk]
-$scheme = $remark
 target = story | actor
 anim = wait_rac
 on_signal = anim_end | %=play_sound(jup_b207_freedom_leader_about_depot)%
@@ -77,7 +71,6 @@ help_wounded_enabled = false
 corpse_detection_enabled = false
 
 [remark@jup_b207_radio_talk_done]
-$scheme = $remark
 target = story | actor
 anim = wait_na
 on_signal = anim_end | %=play_sound(jup_b207_freedom_leader_about_depot_after)%
