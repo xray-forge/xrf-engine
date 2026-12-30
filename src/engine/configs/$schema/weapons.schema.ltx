@@ -203,7 +203,10 @@ snd_4_layer = { tuple = [?string, ?f32, ?f32], optional = true }
 [$item_weapon_attachable]
 grenade_class = ?string
 grenade_launcher_name = ?string
-grenade_launcher_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 1 - permanent, 2 - attachable
+grenade_launcher_status = { enum = [0, 1, 2], optional = true }
+grenade_launcher_status.enum_descriptions.0 = "Takes no such addon."
+grenade_launcher_status.enum_descriptions.1 = "Always on the weapon."
+grenade_launcher_status.enum_descriptions.2 = "Can be put on and taken off."
 grenade_launcher_x = ?u32
 grenade_launcher_y = ?u32
 grenade_vel = ?f32
@@ -211,7 +214,10 @@ launch_speed = { type = f32, minimum = 0, optional = true }
 rpm = { type = u32, minimum = 1, optional = true }
 rpm_empty_click = { type = u32, minimum = 1, optional = true }
 scope_name = ?string
-scope_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 1 - permanent, 2 - attachable
+scope_status = { enum = [0, 1, 2], optional = true }
+scope_status.enum_descriptions.0 = "Takes no such addon."
+scope_status.enum_descriptions.1 = "Always on the weapon."
+scope_status.enum_descriptions.2 = "Can be put on and taken off."
 scope_x = ?i32
 scope_y = ?i32
 scopes_sect = ?string[]
@@ -226,7 +232,10 @@ silencer_light_var_color = ?f32
 silencer_light_var_range = { type = f32, minimum = 0, optional = true }
 silencer_name = ?string
 silencer_smoke_particles = { enum = [weapons\generic_shoot_00], optional = true }
-silencer_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 1 - permanent, 2 - attachable
+silencer_status = { enum = [0, 1, 2], optional = true }
+silencer_status.enum_descriptions.0 = "Takes no such addon."
+silencer_status.enum_descriptions.1 = "Always on the weapon."
+silencer_status.enum_descriptions.2 = "Can be put on and taken off."
 silencer_x = ?u32
 silencer_y = ?i32
 time_to_aim = { type = f32, minimum = 0, optional = true }

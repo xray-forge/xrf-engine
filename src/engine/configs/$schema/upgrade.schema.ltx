@@ -31,12 +31,18 @@ rpm = ?f32
 scope_alive_detector = ?string
 scope_dynamic_zoom = { enum = [on, off], optional = true }
 scope_nightvision = ?string
-scope_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 1 - permanent, 2 - attachable
+scope_status = { enum = [0, 1, 2], optional = true }
+scope_status.enum_descriptions.0 = "Takes no such addon."
+scope_status.enum_descriptions.1 = "Always on the weapon."
+scope_status.enum_descriptions.2 = "Can be put on and taken off."
 scope_zoom_factor = ?f32
 scopes_sect = ?string
 silencer_name = ?string
 silencer_smoke_particles = { enum = [weapons\generic_shoot_00], optional = true }
-silencer_status = { enum = [0, 1, 2], optional = true } ; 0 - no addon, 1 - permanent, 2 - attachable
+silencer_status = { enum = [0, 1, 2], optional = true }
+silencer_status.enum_descriptions.0 = "Takes no such addon."
+silencer_status.enum_descriptions.1 = "Always on the weapon."
+silencer_status.enum_descriptions.2 = "Can be put on and taken off."
 silencer_x = ?i32
 silencer_y = ?i32
 snd_silncer_shot = ?string

@@ -283,7 +283,7 @@ grenade_vel = f32
 explosive = bool
 
 [$ammo]:$default_weapon_params,$item
-allow_ricochet = ?bool ; true by default
+allow_ricochet = { type = bool, default = true }
 box_size = { type = u8, minimum = 1 }
 buck_shot = u8 ; bool
 can_be_unlimited = ?bool
@@ -301,7 +301,7 @@ kill_msg_height = ?u32
 kill_msg_width = ?u32
 kill_msg_x = ?u32
 kill_msg_y = ?u32
-magnetic_beam_shot = ?bool ; true by default
+magnetic_beam_shot = { type = bool, default = false }
 tracer = { enum = [on, off], optional = true }
 tracer_color_ID = ?u8
 wallmark_section = ?section
